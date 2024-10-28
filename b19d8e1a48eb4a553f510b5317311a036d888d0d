@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "13f7bf51_c4328239",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1161379
+      },
+      "writtenOn": "2024-10-28T17:47:15Z",
+      "side": 1,
+      "message": "Could you submit this CL? I don\u0027t have permission to do that.",
+      "revId": "b19d8e1a48eb4a553f510b5317311a036d888d0d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
