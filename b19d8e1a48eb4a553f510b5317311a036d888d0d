@@ -16,6 +16,24 @@
       "message": "Could you submit this CL? I don\u0027t have permission to do that.",
       "revId": "b19d8e1a48eb4a553f510b5317311a036d888d0d",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "56d24680_3cf24197",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1001934
+      },
+      "writtenOn": "2024-10-28T17:52:54Z",
+      "side": 1,
+      "message": "Done. You may need to do a manual DEPS roll in Chromium to pick up this change. Happy to review that as well.",
+      "parentUuid": "13f7bf51_c4328239",
+      "revId": "b19d8e1a48eb4a553f510b5317311a036d888d0d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ],
   "submitRequirementResults": [
