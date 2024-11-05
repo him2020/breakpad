@@ -105,6 +105,24 @@
       "parentUuid": "ccccf2aa_41b19d15",
       "revId": "1cf5ac5abf11815051ebd57b308ccef067eb03fb",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fc81e76a_47fa1461",
+        "filename": "src/common/windows/string_utils.cc",
+        "patchSetId": 1
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2024-11-05T20:18:05Z",
+      "side": 1,
+      "message": "That RE was wrong, there’s a lot of `\u003cconfig.h\u003e`.\n\n```\nmark@arm-and-hammer zsh% git grep -E \u0027^#include \u003cc.*[^h]\u003e\u0027 | wc -l\n      59\nmark@arm-and-hammer zsh% git grep \u0027^#include \u003cc.*\\.h\u003e\u0027 | wc -l\n     271\n```",
+      "parentUuid": "97626ebd_ee9e577e",
+      "revId": "1cf5ac5abf11815051ebd57b308ccef067eb03fb",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
