@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "dc6239c7_7f8eb2c0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1001629
+      },
+      "writtenOn": "2024-11-05T17:42:47Z",
+      "side": 1,
+      "message": "Please CQ, don\u0027t have any permissions here.",
+      "revId": "1cf5ac5abf11815051ebd57b308ccef067eb03fb",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
