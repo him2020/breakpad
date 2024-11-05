@@ -87,6 +87,24 @@
       "parentUuid": "2d4125ab_c291041b",
       "revId": "1cf5ac5abf11815051ebd57b308ccef067eb03fb",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "97626ebd_ee9e577e",
+        "filename": "src/common/windows/string_utils.cc",
+        "patchSetId": 1
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2024-11-05T20:13:31Z",
+      "side": 1,
+      "message": "\u003e 3. Local consistency is cool, and breakpad likes including the cfoo headers and using the symbols therein without std:: prefix: \n\n```\nmark@arm-and-hammer zsh% git grep \u0027^#include \u003cc\u0027 | wc -l\n     330\nmark@arm-and-hammer zsh% git grep \u0027^#include \u003c.*\\.h\u003e$\u0027 | wc -l\n    1066\n```\n\nIf you’re correcting something, correct it to be definitely correct, not merely incidentally correct.",
+      "parentUuid": "ccccf2aa_41b19d15",
+      "revId": "1cf5ac5abf11815051ebd57b308ccef067eb03fb",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
