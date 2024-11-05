@@ -33,6 +33,24 @@
       "message": "`\u003cstdlib.h\u003e`, please.",
       "revId": "1cf5ac5abf11815051ebd57b308ccef067eb03fb",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f6c9546b_57004192",
+        "filename": "src/common/windows/string_utils.cc",
+        "patchSetId": 1
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1001629
+      },
+      "writtenOn": "2024-11-05T18:19:09Z",
+      "side": 1,
+      "message": "That\u0027s inconsistent with the cassert two lines up.",
+      "parentUuid": "74acf8a9_bd09c8fb",
+      "revId": "1cf5ac5abf11815051ebd57b308ccef067eb03fb",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
