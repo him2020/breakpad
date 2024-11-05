@@ -69,6 +69,24 @@
       "parentUuid": "f6c9546b_57004192",
       "revId": "1cf5ac5abf11815051ebd57b308ccef067eb03fb",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ccccf2aa_41b19d15",
+        "filename": "src/common/windows/string_utils.cc",
+        "patchSetId": 1
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1001629
+      },
+      "writtenOn": "2024-11-05T19:57:00Z",
+      "side": 1,
+      "message": "In this house we believe:\n\n1. In theory, the cfoo headers export the contents of foo.h in namespace std, and it is right to treat them that way\n\n2. In practice, they export them both in namespace std and in the global namespace. (It\u0027s hard to not do this for technical reasons, and also the world depends on it, so it\u0027s hard to change for logistical reasons even if the technical reasons are figured out.)\n\n3. Local consistency is cool, and breakpad likes including the cfoo headers and using the symbols therein without std:: prefix: https://source.chromium.org/search?q\u003dbreakpad%2Fbreakpad%20include%5C%20%5C%3Cc%5B%5E.%5D*%3E (concrete examples from those hits: https://source.chromium.org/chromium/chromium/src/+/main:third_party/breakpad/breakpad/src/client/linux/handler/minidump_descriptor.h;l\u003d115?q\u003dbreakpad%2Fbreakpad%20include%5C%20%5C%3Cc%5B%5E.%5D*%3E , https://source.chromium.org/chromium/chromium/src/+/main:third_party/breakpad/breakpad/src/tools/windows/symupload/symupload.cc;l\u003d102?q\u003dbreakpad%2Fbreakpad%20include%5C%20%5C%3Cc%5B%5E.%5D*%3E)\n\n4. 3 \u003e 1\n\n5. Also, given 2, maybe this isn\u0027t worth spending a lot of time on?\n\n6. \"In this house\" lists should be written as \u003col\u003es, to enable points like 4.",
+      "parentUuid": "2d4125ab_c291041b",
+      "revId": "1cf5ac5abf11815051ebd57b308ccef067eb03fb",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
