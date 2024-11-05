@@ -51,6 +51,24 @@
       "parentUuid": "74acf8a9_bd09c8fb",
       "revId": "1cf5ac5abf11815051ebd57b308ccef067eb03fb",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2d4125ab_c291041b",
+        "filename": "src/common/windows/string_utils.cc",
+        "patchSetId": 1
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2024-11-05T18:33:42Z",
+      "side": 1,
+      "message": "\u003e That\u0027s inconsistent with the cassert two lines up.\n\nYou can fix `\u003ccassert\u003e` too, then. But you don’t have to.\n\n`\u003ccassert\u003e` is the rare C++ forwarding header that’s safe, because it only defines a macro, which is unnamespaced.\n\nUnless you want to write `std::mbstowcs_s` (and you don’t), use `\u003cstdlib.h\u003e`.",
+      "parentUuid": "f6c9546b_57004192",
+      "revId": "1cf5ac5abf11815051ebd57b308ccef067eb03fb",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
