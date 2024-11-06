@@ -123,6 +123,24 @@
       "parentUuid": "97626ebd_ee9e577e",
       "revId": "1cf5ac5abf11815051ebd57b308ccef067eb03fb",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "57cb04f4_828a7a7d",
+        "filename": "src/common/windows/string_utils.cc",
+        "patchSetId": 1
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1001629
+      },
+      "writtenOn": "2024-11-06T19:20:26Z",
+      "side": 1,
+      "message": "(I\u0027m not sure what the message from these regexes is. There are 262 config.h includes, my link -- which doesn\u0027t count config.h since it looks for no `.` in the name -- shows 37 \u003ccfoo\u003e includes. There\u0027s also many includes that use the c-style foo.h headers instead. All cfoo-using files I\u0027ve looked at seem to be self-consistent. You\u0027ve e.g. approved https://groups.google.com/g/google-breakpad-dev/c/B9iUVXjj2sM?pli\u003d1 yourself, which added a bunch -- but by far not all -- of them.)",
+      "parentUuid": "fc81e76a_47fa1461",
+      "revId": "1cf5ac5abf11815051ebd57b308ccef067eb03fb",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
