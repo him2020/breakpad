@@ -194,6 +194,24 @@
       "parentUuid": "57cb04f4_828a7a7d",
       "revId": "1cf5ac5abf11815051ebd57b308ccef067eb03fb",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dc728281_a6b8fc62",
+        "filename": "src/common/windows/string_utils.cc",
+        "patchSetId": 1
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1001629
+      },
+      "writtenOn": "2024-11-13T15:03:10Z",
+      "side": 1,
+      "message": "The codebase also mixes \u003ccxyz\u003e and \u003cxyz.h\u003e in no files so far, as far as I can tell.\n\nSwitching \u003ccassert\u003e to \u003cassert.h\u003e and using \u003cstdlib.h\u003e or adding std:: prefixes both are reasonable changes in itself. Both are unrelated to what this CL here aims to do: Add a missing include, following the local style in this file.\n\nChannel your inner Elsa and embrace this exciting opportunity for personal growth by smashing that approve button! Deep down inside you know it\u0027s the right thing to do!",
+      "parentUuid": "ee249209_bd84fa1d",
+      "revId": "1cf5ac5abf11815051ebd57b308ccef067eb03fb",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
