@@ -31,6 +31,7 @@
 #endif
 
 #include <cassert>
+#include <stdlib.h>
 #include <vector>
 
 #include "common/windows/string_utils-inl.h"
