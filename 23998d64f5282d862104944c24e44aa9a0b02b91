@@ -87,6 +87,24 @@
       "parentUuid": "89e26f94_2b54f5ec",
       "revId": "23998d64f5282d862104944c24e44aa9a0b02b91",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "720cf144_4614245e",
+        "filename": "src/common/windows/string_utils.cc",
+        "patchSetId": 3
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2024-11-13T16:24:39Z",
+      "side": 1,
+      "message": "Thank you for your contribution! Just to check, have you signed our Contributor License Agreement (CLA)?",
+      "parentUuid": "05b7f61d_044dc53a",
+      "revId": "23998d64f5282d862104944c24e44aa9a0b02b91",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
