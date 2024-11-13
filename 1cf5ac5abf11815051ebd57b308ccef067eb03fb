@@ -230,6 +230,24 @@
       "parentUuid": "dc728281_a6b8fc62",
       "revId": "1cf5ac5abf11815051ebd57b308ccef067eb03fb",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ca4cc871_6f914f32",
+        "filename": "src/common/windows/string_utils.cc",
+        "patchSetId": 1
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2024-11-13T15:34:35Z",
+      "side": 1,
+      "message": "\u003e (As in: Moving breakpad to use foo.h instead of cfoo is a reasonable thing to do, but it\u0027s not the state it\u0027s currently in, it\u0027s not what this CL here is doing, and you\u0027ve approved CLs that add cfoo headers in the past – even for completely new files.)\n\nYou cited a code review from 2007 in code that added support for a platform that Google ever provided direct support for or tested. I can find far more recent cases in this repository where I’ve asked that new #includes use \u003cabc.h\u003e over \u003ccabc\u003e, as I’m doing here. So I don’t find your position on this point compelling, but I assure you that I’m not being arbitrary or picking on you.\n\nBut I don’t want to argue, so I won’t. I described what we do in this codebase and requested a trivial change to achieve conformity. I’m still waiting on that change. I don’t expect you to touch the other offenders. I agree that we can address existing offenders separately.",
+      "parentUuid": "41f50d6c_f9253155",
+      "revId": "1cf5ac5abf11815051ebd57b308ccef067eb03fb",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
