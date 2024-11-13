@@ -35,6 +35,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "3f9cebdd_e982bb2e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2024-11-13T13:33:51Z",
+      "side": 1,
+      "message": "\u003e What is the status of this CL?\n\nIt’s waiting on the requested change being made.",
+      "parentUuid": "a985069b_1a26de54",
+      "revId": "1cf5ac5abf11815051ebd57b308ccef067eb03fb",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "74acf8a9_bd09c8fb",
@@ -156,6 +174,24 @@
       "side": 1,
       "message": "(I\u0027m not sure what the message from these regexes is. There are 262 config.h includes, my link -- which doesn\u0027t count config.h since it looks for no `.` in the name -- shows 37 \u003ccfoo\u003e includes. There\u0027s also many includes that use the c-style foo.h headers instead. All cfoo-using files I\u0027ve looked at seem to be self-consistent. You\u0027ve e.g. approved https://groups.google.com/g/google-breakpad-dev/c/B9iUVXjj2sM?pli\u003d1 yourself, which added a bunch -- but by far not all -- of them.)",
       "parentUuid": "fc81e76a_47fa1461",
+      "revId": "1cf5ac5abf11815051ebd57b308ccef067eb03fb",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ee249209_bd84fa1d",
+        "filename": "src/common/windows/string_utils.cc",
+        "patchSetId": 1
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2024-11-13T13:33:51Z",
+      "side": 1,
+      "message": "\u003e (I\u0027m not sure what the message from these regexes is.\n\nThis codebase uses \u003cxyz.h\u003e in preference to \u003ccxyz\u003e by a ratio of about 20:1.",
+      "parentUuid": "57cb04f4_828a7a7d",
       "revId": "1cf5ac5abf11815051ebd57b308ccef067eb03fb",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
