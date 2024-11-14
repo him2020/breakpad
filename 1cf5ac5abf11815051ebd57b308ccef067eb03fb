@@ -266,6 +266,24 @@
       "parentUuid": "ca4cc871_6f914f32",
       "revId": "1cf5ac5abf11815051ebd57b308ccef067eb03fb",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "42e098db_b043d6ea",
+        "filename": "src/common/windows/string_utils.cc",
+        "patchSetId": 1
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2024-11-14T16:26:28Z",
+      "side": 1,
+      "message": "\u003e \u003e As in: Moving breakpad to use foo.h instead of cfoo is a reasonable thing to do\n\u003e\n\u003e I agree that we can address existing offenders separately.\n\nhttps://chromium-review.googlesource.com/c/6023410",
+      "parentUuid": "be4d4a82_b5eec1c8",
+      "revId": "1cf5ac5abf11815051ebd57b308ccef067eb03fb",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
