@@ -35,6 +35,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "71cf9a40_b50172ad",
+        "filename": "src/tools/mac/upload_system_symbols/upload_system_symbols.go",
+        "patchSetId": 1
+      },
+      "lineNbr": 237,
+      "author": {
+        "id": 1171114
+      },
+      "writtenOn": "2024-12-02T17:44:33Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "296ed7d8_3adcb417",
+      "revId": "bcc7ec39709c05b0cc0c86eff663c6db1d8ab857",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "c54cf9e9_afb58877",
@@ -76,6 +94,54 @@
         "startChar": 66,
         "endLine": 244,
         "endChar": 70
+      },
+      "revId": "bcc7ec39709c05b0cc0c86eff663c6db1d8ab857",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6757a459_d24c8b5f",
+        "filename": "src/tools/mac/upload_system_symbols/upload_system_symbols.go",
+        "patchSetId": 1
+      },
+      "lineNbr": 244,
+      "author": {
+        "id": 1171114
+      },
+      "writtenOn": "2024-12-02T17:44:33Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d6a27f89_10f276e5",
+      "range": {
+        "startLine": 244,
+        "startChar": 66,
+        "endLine": 244,
+        "endChar": 70
+      },
+      "revId": "bcc7ec39709c05b0cc0c86eff663c6db1d8ab857",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5ff69a44_6235c6ed",
+        "filename": "src/tools/mac/upload_system_symbols/upload_system_symbols.go",
+        "patchSetId": 1
+      },
+      "lineNbr": 244,
+      "author": {
+        "id": 1171114
+      },
+      "writtenOn": "2024-12-02T17:44:33Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c54cf9e9_afb58877",
+      "range": {
+        "startLine": 244,
+        "startChar": 33,
+        "endLine": 244,
+        "endChar": 42
       },
       "revId": "bcc7ec39709c05b0cc0c86eff663c6db1d8ab857",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
