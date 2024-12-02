@@ -16,6 +16,69 @@
       "message": "PTAL :)",
       "revId": "bcc7ec39709c05b0cc0c86eff663c6db1d8ab857",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "296ed7d8_3adcb417",
+        "filename": "src/tools/mac/upload_system_symbols/upload_system_symbols.go",
+        "patchSetId": 1
+      },
+      "lineNbr": 237,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2024-12-02T16:59:11Z",
+      "side": 1,
+      "message": "You probably want to have some high maximum on the number of tries before you give up and just let the `EEXIST` pass back to the caller.",
+      "revId": "bcc7ec39709c05b0cc0c86eff663c6db1d8ab857",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c54cf9e9_afb58877",
+        "filename": "src/tools/mac/upload_system_symbols/upload_system_symbols.go",
+        "patchSetId": 1
+      },
+      "lineNbr": 244,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2024-12-02T16:59:11Z",
+      "side": 1,
+      "message": "I don’t think you need to read it while it’s open. `os.O_WRONLY`.",
+      "range": {
+        "startLine": 244,
+        "startChar": 33,
+        "endLine": 244,
+        "endChar": 42
+      },
+      "revId": "bcc7ec39709c05b0cc0c86eff663c6db1d8ab857",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d6a27f89_10f276e5",
+        "filename": "src/tools/mac/upload_system_symbols/upload_system_symbols.go",
+        "patchSetId": 1
+      },
+      "lineNbr": 244,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2024-12-02T16:59:11Z",
+      "side": 1,
+      "message": "`0644`",
+      "range": {
+        "startLine": 244,
+        "startChar": 66,
+        "endLine": 244,
+        "endChar": 70
+      },
+      "revId": "bcc7ec39709c05b0cc0c86eff663c6db1d8ab857",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
