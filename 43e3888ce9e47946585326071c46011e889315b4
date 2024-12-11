@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f5d576ff_d4b30876",
+        "filename": "DIR_METADATA",
+        "patchSetId": 1
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2024-12-11T19:31:14Z",
+      "side": 1,
+      "message": "nit: please move above \u0026 delete the monorail section",
+      "revId": "43e3888ce9e47946585326071c46011e889315b4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
