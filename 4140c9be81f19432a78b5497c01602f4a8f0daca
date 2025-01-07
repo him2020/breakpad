@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f0d07b66_aa5ef8d7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1161379
+      },
+      "writtenOn": "2025-01-07T00:46:39Z",
+      "side": 1,
+      "message": "Could you submit this as I don\u0027t have permission?",
+      "revId": "4140c9be81f19432a78b5497c01602f4a8f0daca",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
