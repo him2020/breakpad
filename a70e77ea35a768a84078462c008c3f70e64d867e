@@ -34,6 +34,24 @@
       "parentUuid": "95f5fdc7_014f3d31",
       "revId": "a70e77ea35a768a84078462c008c3f70e64d867e",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b42a9edb_434ba30d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2025-01-15T15:39:13Z",
+      "side": 1,
+      "message": "that fixed a build error.  i\u0027m talking about failing unittests.  please run `make check` to see.",
+      "parentUuid": "03fe82e6_f7d37fdb",
+      "revId": "a70e77ea35a768a84078462c008c3f70e64d867e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
