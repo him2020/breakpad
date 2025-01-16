@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2bcbc7ca_1d206abd",
+        "filename": "src/processor/proc_maps_linux.cc",
+        "patchSetId": 2
+      },
+      "lineNbr": 102,
+      "author": {
+        "id": 1001934
+      },
+      "writtenOn": "2025-01-16T23:25:49Z",
+      "side": 1,
+      "message": "IWYU: \u003cutility\u003e",
+      "revId": "d6309289c0c57b568b295434bded1fbb20bedffe",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
