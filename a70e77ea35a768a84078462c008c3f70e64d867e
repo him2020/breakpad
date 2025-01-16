@@ -70,6 +70,24 @@
       "parentUuid": "b42a9edb_434ba30d",
       "revId": "a70e77ea35a768a84078462c008c3f70e64d867e",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "537d0188_07c4e860",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2025-01-16T02:47:35Z",
+      "side": 1,
+      "message": "the unittest clearly checks the output and fails because there\u0027s new output.  did you run the tests ?  i am, and they\u0027re failing because of this.\n\n```\n$ make check VERBOSE\u003d1\n...\nFAIL: src/processor/minidump_stackwalk_test\n\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\n...\n--- ../src/src/processor/testdata/minidump2.stackwalk.out       2017-10-23 14:35:06.231136755 -0400\n+++ -   2025-01-15 21:46:09.302695195 -0500\n@@ -8,6 +8,9 @@\n\n Crash reason:  EXCEPTION_ACCESS_VIOLATION_WRITE\n Crash address: 0x45\n+Crash parameters:\n+    value: 1   description:\n+    value: 69  description:\n Process uptime: 0 seconds\n\n Thread 0 (crashed)\nFAIL src/processor/minidump_stackwalk_test (exit status: 1)\n```",
+      "parentUuid": "098f9057_8308ea7f",
+      "revId": "a70e77ea35a768a84078462c008c3f70e64d867e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
