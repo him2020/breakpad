@@ -107,7 +107,9 @@ struct FastSourceLineResolver::Inline : public SourceLineResolverBase::Inline {
 
   // De-serialize the memory data of a Inline.
   void CopyFrom(const char* raw) {
-    DESERIALIZE(raw, has_call_site_file_id);
+    // Do not use reintepret_cast DESERIALIZE for bools.
+    has_call_site_file_id = (*raw != 0);
+    raw += sizeof(bool);
     DESERIALIZE(raw, inline_nest_level);
     DESERIALIZE(raw, call_site_line);
     DESERIALIZE(raw, call_site_file_id);
@@ -132,7 +134,9 @@ struct FastSourceLineResolver::InlineOrigin
 
   // De-serialize the memory data of a Line.
   void CopyFrom(const char* raw) {
-    DESERIALIZE(raw, has_file_id);
+    // Do not use reintepret_cast DESERIALIZE for bools.
+    has_file_id = (*raw != 0);
+    raw += sizeof(bool);
     DESERIALIZE(raw, source_file_id);
     name = raw;
   }
