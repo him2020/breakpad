@@ -34,6 +34,24 @@
       "parentUuid": "0480d755_8fd64ef7",
       "revId": "4b5ff11637f956d5400989b3cc37028b5bb15ecc",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "28b21824_c4c82504",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2025-01-30T19:23:39Z",
+      "side": 1,
+      "message": "\u003e yup,I will push external prodcuts to adopt crashpad. btw, I noticed Crashpad doesn’t include signal_trusted[0]. Does that mean it’s not that critical?”\n\u003e \n\u003e [0] https://github.com/chromium/crashpad/blob/04bcaa9372536e524012e8f11cfb714dc4a7b502/util/linux/scoped_pr_set_dumpable.cc#L23\n\nJoshua might be able to help with this question.",
+      "parentUuid": "f27b7edc_7c681688",
+      "revId": "4b5ff11637f956d5400989b3cc37028b5bb15ecc",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
