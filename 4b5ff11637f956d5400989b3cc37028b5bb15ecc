@@ -88,6 +88,24 @@
       "parentUuid": "c7c57697_8cf381ea",
       "revId": "4b5ff11637f956d5400989b3cc37028b5bb15ecc",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d00d6a7e_b0a22991",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1172779
+      },
+      "writtenOn": "2025-02-03T18:32:02Z",
+      "side": 1,
+      "message": "This change LGTM.",
+      "parentUuid": "4500cbf4_fd1ccfda",
+      "revId": "4b5ff11637f956d5400989b3cc37028b5bb15ecc",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
