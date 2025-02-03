@@ -70,6 +70,24 @@
       "parentUuid": "28b21824_c4c82504",
       "revId": "4b5ff11637f956d5400989b3cc37028b5bb15ecc",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4500cbf4_fd1ccfda",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1388596
+      },
+      "writtenOn": "2025-02-03T17:30:50Z",
+      "side": 1,
+      "message": "Thanks for the detailed info! Would you prefer removing the entire signal_trusted check altogether, or keeping it in the legacy Breakpad client and then appending SI_QUEUE so the Breakpad client still works on Android?",
+      "parentUuid": "c7c57697_8cf381ea",
+      "revId": "4b5ff11637f956d5400989b3cc37028b5bb15ecc",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
