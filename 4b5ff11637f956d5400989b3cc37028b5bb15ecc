@@ -52,6 +52,24 @@
       "parentUuid": "f27b7edc_7c681688",
       "revId": "4b5ff11637f956d5400989b3cc37028b5bb15ecc",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c7c57697_8cf381ea",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1172779
+      },
+      "writtenOn": "2025-02-03T16:03:42Z",
+      "side": 1,
+      "message": "This code does not seem very valuable to me. It is checking that the signal looks like it has been delivered by either the kernel or this process, presumably out of concern that an attacker is trying to use this code to make the process dumpable. If an attacker was trying to do that, I don\u0027t think it\u0027d be terribly hard to just trigger a real crash instead. Whether or not an application is expecting to receive crash signals from other processes doesn\u0027t seem like something Crashpad can know e.g. the motivation for this patch. If an application wanted to include some additional consideration of the signal before making itself dumpable, I think it could optionally do that with Crashpad\u0027s CrashpadClient::SetFirstChanceExceptionHandler().",
+      "parentUuid": "28b21824_c4c82504",
+      "revId": "4b5ff11637f956d5400989b3cc37028b5bb15ecc",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
