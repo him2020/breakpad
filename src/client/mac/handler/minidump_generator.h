@@ -31,8 +31,8 @@
 #ifndef CLIENT_MAC_GENERATOR_MINIDUMP_GENERATOR_H__
 #define CLIENT_MAC_GENERATOR_MINIDUMP_GENERATOR_H__
 
+#include <AvailabilityMacros.h>
 #include <mach/mach.h>
-#include <TargetConditionals.h>
 
 #include <string>
 
