@@ -43,7 +43,6 @@ extern "C" { // needed to compile on Leopard
 #include <dlfcn.h>
 #include <mach/task_info.h>
 #include <sys/sysctl.h>
-#include <TargetConditionals.h>
 #include <unistd.h>
 
 #include <algorithm>
@@ -245,7 +244,7 @@ bool FindTextSection(DynamicImage& image) {
   typedef typename MachBits::mach_header_type mach_header_type;
   typedef typename MachBits::mach_segment_command_type
       mach_segment_command_type;
-  
+
   const mach_header_type* header =
       reinterpret_cast<const mach_header_type*>(&image.header_[0]);
 
