@@ -68,6 +68,24 @@
       "parentUuid": "c5dd6b86_bf2744a2",
       "revId": "e02016e887300c34cdce3cca22dc0e04c9583969",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4e0347d9_ca6bf91b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1260221
+      },
+      "writtenOn": "2025-02-07T21:36:58Z",
+      "side": 1,
+      "message": "We don\u0027t use the Breakpad client, we use the library for catching crashes and generating minidumps. This seems to work well on arm64 macOS 11+.",
+      "parentUuid": "932b71c2_e38a7997",
+      "revId": "e02016e887300c34cdce3cca22dc0e04c9583969",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
