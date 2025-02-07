@@ -50,6 +50,24 @@
       "message": "What are you doing that still uses this code and results in a broken build?\n\nThis is dead code that is hopelessly broken on any modern version of macOS. The Breakpad client for macOS hasn’t worked properly since macOS 10.10, and has never been updated for arm64. It’s essentially here for archival purposes only, and on the off chance that someone might have an ancient product that doesn’t run on modern macOS versions that still depends on it.\n\nModern macOS applications should migrate to the Crashpad client for crash reporting. https://crashpad.chromium.org/.",
       "revId": "e02016e887300c34cdce3cca22dc0e04c9583969",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "932b71c2_e38a7997",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2025-02-07T20:33:38Z",
+      "side": 1,
+      "message": "\u003e Hi - let\u0027s review breakpad build fix on macOS 15 arm64.\n\nAs I mentioned elsewhere, the Breakpad macOS client doesn’t work past macOS 10.10 (even if it builds, it’d be broken), and never worked for mac-arm64 (and I doubt it would even build at all, never tried, not gonna).",
+      "parentUuid": "c5dd6b86_bf2744a2",
+      "revId": "e02016e887300c34cdce3cca22dc0e04c9583969",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
