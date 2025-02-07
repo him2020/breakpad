@@ -16,6 +16,23 @@
       "message": "Hi - let\u0027s review breakpad build fix on macOS 15 arm64.",
       "revId": "e02016e887300c34cdce3cca22dc0e04c9583969",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b783b3e2_bb9fa049",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1171114
+      },
+      "writtenOn": "2025-02-07T20:21:03Z",
+      "side": 1,
+      "message": "Looks like the immediate issue is HAS_PPC_SUPPORT being defined since MAC_OS_X_VERSION_MAX_ALLOWED needs AvailabilityMacros? If that\u0027s right, can you spell that out in the description?\n\nIMO:\n- Probably best to do whitespace changes separately for revertability\n- Removing PPC support entirely would make sense to me at this point. Up to mark@ of course",
+      "revId": "e02016e887300c34cdce3cca22dc0e04c9583969",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
