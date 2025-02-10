@@ -86,6 +86,24 @@
       "parentUuid": "932b71c2_e38a7997",
       "revId": "e02016e887300c34cdce3cca22dc0e04c9583969",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "68b42121_68963ff6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1260221
+      },
+      "writtenOn": "2025-02-10T17:19:33Z",
+      "side": 1,
+      "message": "\u003e Probably best to do whitespace changes separately for revertability\n\nDone. It\u0027s my editior configured to remove blank chars at line ends.\n\n\u003e Removing PPC support entirely would make sense to me at this point. Up to mark@ of course\n\nI also would like to remove the outdated PPC spport, HAS_PPC_SUPPORT.",
+      "parentUuid": "b783b3e2_bb9fa049",
+      "revId": "e02016e887300c34cdce3cca22dc0e04c9583969",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
