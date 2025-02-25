@@ -151,6 +151,24 @@
       "parentUuid": "03f52e91_ac206e9c",
       "revId": "a197360789a39cd93c29d6197367ee51f4ebf9df",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "11b24518_aab64f36",
+        "filename": "src/common/memory_allocator.h",
+        "patchSetId": 6
+      },
+      "lineNbr": 79,
+      "author": {
+        "id": 1260221
+      },
+      "writtenOn": "2025-02-25T23:17:18Z",
+      "side": 1,
+      "message": "\u003e  every Alloc call i see is stored in a uint8_t*\n\nThis does not happen always.\n```c++\n    struct Buffers {\n      Buffers* next;\n      size_t len;\n      uint8_t data[kBufSize];\n    }* buffers \u003d reinterpret_cast\u003cBuffers*\u003e(Alloc(sizeof(Buffers)));\n```\n`Buffers* next` should be aligned properly. I assume it\u0027s better if `Alloc` behaves like C `malloc`, returns a pointer to the allocated memory, *which is suitably aligned for any type* that fits into the requested size or less.",
+      "parentUuid": "83741e1f_e33cc1bf",
+      "revId": "a197360789a39cd93c29d6197367ee51f4ebf9df",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

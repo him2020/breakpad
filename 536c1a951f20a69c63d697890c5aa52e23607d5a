@@ -16,6 +16,24 @@
       "message": "unrelated style change -- leave it where it was",
       "revId": "536c1a951f20a69c63d697890c5aa52e23607d5a",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "aad1daaa_25c68122",
+        "filename": "src/client/linux/minidump_writer/directory_reader.h",
+        "patchSetId": 7
+      },
+      "lineNbr": 101,
+      "author": {
+        "id": 1260221
+      },
+      "writtenOn": "2025-02-25T23:17:18Z",
+      "side": 1,
+      "message": "This is done for moving the padding in the middle of the class layout to the end. If you don\u0027t mind, I move this change to the other commit.",
+      "parentUuid": "6180df7b_f512763e",
+      "revId": "536c1a951f20a69c63d697890c5aa52e23607d5a",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
