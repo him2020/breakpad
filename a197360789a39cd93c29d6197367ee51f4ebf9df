@@ -20,6 +20,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "d54b2a9a_5fd67e8f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1260221
+      },
+      "writtenOn": "2025-02-25T06:55:12Z",
+      "side": 1,
+      "message": "We don\u0027t use the clients. We use the library. Are you saying it\u0027s not alive? But https://github.com/google/breakpad/commits/main/ looks like alive.",
+      "parentUuid": "3a4a3f46_3b2268f6",
+      "revId": "a197360789a39cd93c29d6197367ee51f4ebf9df",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "abc4c1ae_275a3fe0",
         "filename": "src/client/linux/minidump_writer/minidump_writer.cc",
         "patchSetId": 6
