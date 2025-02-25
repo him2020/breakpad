@@ -133,6 +133,24 @@
       },
       "revId": "a197360789a39cd93c29d6197367ee51f4ebf9df",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "83741e1f_e33cc1bf",
+        "filename": "src/common/memory_allocator.h",
+        "patchSetId": 6
+      },
+      "lineNbr": 79,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2025-02-25T08:01:18Z",
+      "side": 1,
+      "message": "if we go by the users, we don\u0027t require alignment.  every Alloc call i see is stored in a uint8_t* pointer.  that means anyone assuming alignment about it is doing it wrong, and we should look at fixing that instead.",
+      "parentUuid": "03f52e91_ac206e9c",
+      "revId": "a197360789a39cd93c29d6197367ee51f4ebf9df",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

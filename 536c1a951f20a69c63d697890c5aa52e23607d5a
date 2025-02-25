@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6180df7b_f512763e",
+        "filename": "src/client/linux/minidump_writer/directory_reader.h",
+        "patchSetId": 7
+      },
+      "lineNbr": 101,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2025-02-25T08:01:18Z",
+      "side": 1,
+      "message": "unrelated style change -- leave it where it was",
+      "revId": "536c1a951f20a69c63d697890c5aa52e23607d5a",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
