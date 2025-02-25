@@ -55,6 +55,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "193c5458_08edd418",
+        "filename": "src/client/linux/minidump_writer/minidump_writer.cc",
+        "patchSetId": 6
+      },
+      "lineNbr": 775,
+      "author": {
+        "id": 1260221
+      },
+      "writtenOn": "2025-02-25T07:11:12Z",
+      "side": 1,
+      "message": "crash_exception_info.data() is nullptr when crash_exception_info.empty() is true. memcpy requires `src` to be a valid pointer otherwise it results in undefined behavior.",
+      "parentUuid": "abc4c1ae_275a3fe0",
+      "revId": "a197360789a39cd93c29d6197367ee51f4ebf9df",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "03f52e91_ac206e9c",
         "filename": "src/common/memory_allocator.h",
         "patchSetId": 6
@@ -83,6 +101,30 @@
       "writtenOn": "2025-02-07T19:32:19Z",
       "side": 1,
       "message": "Add backticks around variable names.",
+      "range": {
+        "startLine": 79,
+        "startChar": 14,
+        "endLine": 79,
+        "endChar": 26
+      },
+      "revId": "a197360789a39cd93c29d6197367ee51f4ebf9df",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "54b55b3d_05d09126",
+        "filename": "src/common/memory_allocator.h",
+        "patchSetId": 6
+      },
+      "lineNbr": 79,
+      "author": {
+        "id": 1260221
+      },
+      "writtenOn": "2025-02-25T07:11:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f334d133_b9452eda",
       "range": {
         "startLine": 79,
         "startChar": 14,
