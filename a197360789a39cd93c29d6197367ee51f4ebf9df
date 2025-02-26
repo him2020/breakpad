@@ -169,6 +169,24 @@
       "parentUuid": "83741e1f_e33cc1bf",
       "revId": "a197360789a39cd93c29d6197367ee51f4ebf9df",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "df11eb4b_e56f1cb3",
+        "filename": "src/common/memory_allocator.h",
+        "patchSetId": 6
+      },
+      "lineNbr": 79,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2025-02-26T02:34:20Z",
+      "side": 1,
+      "message": "thanks, i was grepping for `.Alloc(` which covered direct calls to src/common/memory_allocator.h:Alloc, but that missed the indirection from minidump_writer.cc\u0027s internal Alloc wrapper.\n\n\u003e  I assume it\u0027s better if Alloc behaves like C malloc, returns a pointer to the allocated memory, which is suitably aligned for any type that fits into the requested size or less.\n\nthat is not how C malloc works.  here\u0027s the POSIX spec:\n\u003e https://pubs.opengroup.org/onlinepubs/9799919799/functions/malloc.html\n\u003e The pointer returned if the allocation succeeds shall be suitably aligned so that it may be assigned to a pointer to any type of object with a fundamental alignment requirement and then used to access such an object in the space allocated.\n\ni don\u0027t know where \"fundamental alignment requirement\" is defined (might be keyed off of max_align_t?), but i suspect it\u0027s defined in the C spec, and i don\u0027t have time to dig deeper.\n\npoint being that it is entirely possible to malloc() a large array and not get the ailgnment needed for some ISA extensions.\n\nimo it\u0027d be better to add another API to memory_allocator.h like \"AllocAlign\" where the alignment can be specified, and do the pointer math there.  or, it being C++, extend \"Alloc\" API to take an optional alignment argument that defaults to 1, and then for the few specific callers that need more than 1 byte alignment, they can use that API.\n\n```\n  void* Alloc(size_t bytes, size_t alignment \u003d 1) {\n```",
+      "parentUuid": "11b24518_aab64f36",
+      "revId": "a197360789a39cd93c29d6197367ee51f4ebf9df",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
