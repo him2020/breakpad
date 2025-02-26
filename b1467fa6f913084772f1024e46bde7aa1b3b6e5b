@@ -1,6 +1,7 @@
 {
   "comments": [
     {
+      "unresolved": true,
       "key": {
         "uuid": "abbb2915_dc3ec355",
         "filename": "src/client/linux/minidump_writer/minidump_writer.cc",
@@ -20,10 +21,10 @@
         "endChar": 54
       },
       "revId": "b1467fa6f913084772f1024e46bde7aa1b3b6e5b",
-      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
-      "unresolved": true
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": true,
       "key": {
         "uuid": "3522a704_62b35f5d",
         "filename": "src/client/linux/minidump_writer/minidump_writer.cc",
@@ -44,10 +45,10 @@
         "endChar": 54
       },
       "revId": "b1467fa6f913084772f1024e46bde7aa1b3b6e5b",
-      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
-      "unresolved": true
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": true,
       "key": {
         "uuid": "1d76acc5_db024313",
         "filename": "src/client/linux/minidump_writer/minidump_writer.cc",
@@ -61,10 +62,10 @@
       "side": 1,
       "message": "This comment is not valuable.",
       "revId": "b1467fa6f913084772f1024e46bde7aa1b3b6e5b",
-      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
-      "unresolved": true
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
       "key": {
         "uuid": "917eeb82_1e43fa60",
         "filename": "src/client/linux/minidump_writer/minidump_writer.cc",
@@ -79,10 +80,10 @@
       "message": "Done",
       "parentUuid": "1d76acc5_db024313",
       "revId": "b1467fa6f913084772f1024e46bde7aa1b3b6e5b",
-      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
-      "unresolved": false
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": true,
       "key": {
         "uuid": "45e469d0_40b9d474",
         "filename": "src/client/linux/minidump_writer/minidump_writer.cc",
@@ -96,10 +97,10 @@
       "side": 1,
       "message": "This winds up always capturing the bottom-most portion of the stack (highest addresses), but that’s not the most useful portion of the stack. The top-most portion (lowest addresses) are much more valuable, because that’s got all of the valuable information about what was going on when the crash occurred, and in fact has all of the return addresses and saved frame pointers necessary to even walk the stack at all given a crash context.",
       "revId": "b1467fa6f913084772f1024e46bde7aa1b3b6e5b",
-      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
-      "unresolved": true
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": true,
       "key": {
         "uuid": "e936190e_b736f7be",
         "filename": "src/client/linux/minidump_writer/minidump_writer.cc",
@@ -114,10 +115,10 @@
       "message": "Thanks for your reminder. It is not considered here that on some systems the stack grows from a low address to a high address. I have tested my code on several Android phones. Because the stack grows from a high address to a low address on Android, I can get the correct results. I think I can learn from the code of src/src/testing/googletest/src/gtest-death-test.cc:1006 (function StackGrowsDown) to detect the direction the stack grows and then resubmit the code. Do you agree with me?",
       "parentUuid": "45e469d0_40b9d474",
       "revId": "b1467fa6f913084772f1024e46bde7aa1b3b6e5b",
-      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
-      "unresolved": true
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": true,
       "key": {
         "uuid": "67172091_eb279cdc",
         "filename": "src/client/linux/minidump_writer/minidump_writer.cc",
@@ -132,10 +133,10 @@
       "message": "\u003e Thanks for your reminder. It is not considered here that on some systems the stack grows from a low address to a high address. I have tested my code on several Android phones. Because the stack grows from a high address to a low address on Android, I can get the correct results.\n\nPerhaps you should clarify what you expect the “correct results” to be.",
       "parentUuid": "e936190e_b736f7be",
       "revId": "b1467fa6f913084772f1024e46bde7aa1b3b6e5b",
-      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
-      "unresolved": true
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": true,
       "key": {
         "uuid": "4b847c26_1165888d",
         "filename": "src/client/linux/minidump_writer/minidump_writer.cc",
@@ -150,8 +151,170 @@
       "message": "The correct result is that by analyzing this result minidump_stackwalk can get more stack frames than by analyzing the previous result with the same ‘max_stack_len\u0027. \n\nIn my opinion, if the stack grows from a high address to a low address, the most useful data for stack-walking is those whose address is greater than or equal to ’stack_pointer\u0027, and if the stack grows from a low address to a high address, the most useful data is those whose address is less than or equal to ’stack_pointer’. \n\nThe last change of here code is at git version f25a4112004efca7065068e87155757ef821d1e9 fixing the bug https://bugs.chromium.org/p/google-breakpad/issues/detail?id\u003d695.  I have read the changes and descriptions there many times. I think my modification is correct.\n\nCould you please explain to me more clearer...",
       "parentUuid": "67172091_eb279cdc",
       "revId": "b1467fa6f913084772f1024e46bde7aa1b3b6e5b",
-      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
-      "unresolved": true
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ],
+  "submitRequirementResults": [
+    {
+      "submitRequirement": {
+        "name": "Code-Review",
+        "description": {
+          "value": "Submit requirement for the \u0027Code-Review\u0027 label"
+        },
+        "applicabilityExpression": {},
+        "submittabilityExpression": {
+          "expressionString": "label:Code-Review\u003dMAX,user\u003dnon_uploader -label:Code-Review\u003dMIN"
+        },
+        "overrideExpression": {
+          "value": {
+            "expressionString": "label:Bot-Commit\u003d+1 AND -label:Code-Review\u003dMIN"
+          }
+        },
+        "allowOverrideInChildProjects": true
+      },
+      "applicabilityExpressionResult": {},
+      "submittabilityExpressionResult": {
+        "value": {"expression":{"expressionString":"label:Code-Review=MAX,user=non_uploader -label:Code-Review=MIN"},"status":"FAIL","errorMessage":{"value":null},"passingAtoms":[],"failingAtoms":["label:Code-Review=MAX,user=non_uploader","label:Code-Review=MIN"]}
+      },
+      "overrideExpressionResult": {
+        "value": {"expression":{"expressionString":"label:Bot-Commit=+1 AND -label:Code-Review=MIN"},"status":"FAIL","errorMessage":{"value":null},"passingAtoms":[],"failingAtoms":["label:Bot-Commit=+1","label:Code-Review=MIN"]}
+      },
+      "patchSetCommitId": "b1467fa6f913084772f1024e46bde7aa1b3b6e5b",
+      "legacy": {
+        "value": false
+      },
+      "forced": {},
+      "hidden": {}
+    },
+    {
+      "submitRequirement": {
+        "name": "Commit-Queue",
+        "description": {
+          "value": "Submit requirement for the \u0027Commit-Queue\u0027 label"
+        },
+        "applicabilityExpression": {
+          "value": {
+            "expressionString": "is:false"
+          }
+        },
+        "submittabilityExpression": {
+          "expressionString": "is:true"
+        },
+        "overrideExpression": {},
+        "allowOverrideInChildProjects": true
+      },
+      "applicabilityExpressionResult": {
+        "value": {"expression":{"expressionString":"is:false"},"status":"FAIL","errorMessage":{"value":null},"passingAtoms":[],"failingAtoms":["is:false"]}
+      },
+      "submittabilityExpressionResult": {
+        "value": {"expression":{"expressionString":"is:true"},"status":"NOT_EVALUATED","errorMessage":{"value":null},"passingAtoms":[],"failingAtoms":[]}
+      },
+      "overrideExpressionResult": {},
+      "patchSetCommitId": "b1467fa6f913084772f1024e46bde7aa1b3b6e5b",
+      "legacy": {
+        "value": false
+      },
+      "forced": {},
+      "hidden": {}
+    },
+    {
+      "submitRequirement": {
+        "name": "No-Unresolved-Comments",
+        "description": {
+          "value": "Changes that have unresolved comments are not submittable. Unless overridden with Unresolved-Comment-Reason: \u003creason\u003e line in change message."
+        },
+        "applicabilityExpression": {
+          "value": {
+            "expressionString": "has:unresolved"
+          }
+        },
+        "submittabilityExpression": {
+          "expressionString": "-has:unresolved"
+        },
+        "overrideExpression": {
+          "value": {
+            "expressionString": "message:\"^.*Unresolved-Comment-Reason:.*\""
+          }
+        },
+        "allowOverrideInChildProjects": false
+      },
+      "applicabilityExpressionResult": {
+        "value": {"expression":{"expressionString":"has:unresolved"},"status":"PASS","errorMessage":{"value":null},"passingAtoms":["has:unresolved"],"failingAtoms":[]}
+      },
+      "submittabilityExpressionResult": {
+        "value": {"expression":{"expressionString":"-has:unresolved"},"status":"FAIL","errorMessage":{"value":null},"passingAtoms":["has:unresolved"],"failingAtoms":[]}
+      },
+      "overrideExpressionResult": {
+        "value": {"expression":{"expressionString":"message:\"^.*Unresolved-Comment-Reason:.*\""},"status":"FAIL","errorMessage":{"value":null},"passingAtoms":[],"failingAtoms":["message:\"^.*Unresolved-Comment-Reason:.*\""]}
+      },
+      "patchSetCommitId": "b1467fa6f913084772f1024e46bde7aa1b3b6e5b",
+      "legacy": {
+        "value": false
+      },
+      "forced": {},
+      "hidden": {}
+    },
+    {
+      "submitRequirement": {
+        "name": "Review-Enforcement",
+        "description": {
+          "value": "Two Google employees must approve the change. Uploading the change or voting positively on Code-Review count as approval. Using a trusted device is required, see go/gerrit-onboarding#review-enforcement."
+        },
+        "applicabilityExpression": {
+          "value": {
+            "expressionString": "is:review-enforced_gerrit"
+          }
+        },
+        "submittabilityExpression": {
+          "expressionString": "is:review-enforcement-satisfied_gerrit"
+        },
+        "overrideExpression": {},
+        "allowOverrideInChildProjects": false
+      },
+      "applicabilityExpressionResult": {
+        "value": {"expression":{"expressionString":"is:review-enforced_gerrit"},"status":"PASS","errorMessage":{"value":null},"passingAtoms":["is:review-enforced_gerrit"],"failingAtoms":[]}
+      },
+      "submittabilityExpressionResult": {
+        "value": {"expression":{"expressionString":"is:review-enforcement-satisfied_gerrit"},"status":"FAIL","errorMessage":{"value":null},"passingAtoms":[],"failingAtoms":["is:review-enforcement-satisfied_gerrit"]}
+      },
+      "overrideExpressionResult": {},
+      "patchSetCommitId": "b1467fa6f913084772f1024e46bde7aa1b3b6e5b",
+      "legacy": {
+        "value": false
+      },
+      "forced": {},
+      "hidden": {}
+    },
+    {
+      "submitRequirement": {
+        "name": "Verified",
+        "description": {
+          "value": "Submit requirement for the \u0027Verified\u0027 label"
+        },
+        "applicabilityExpression": {
+          "value": {
+            "expressionString": "is:false"
+          }
+        },
+        "submittabilityExpression": {
+          "expressionString": "is:true"
+        },
+        "overrideExpression": {},
+        "allowOverrideInChildProjects": true
+      },
+      "applicabilityExpressionResult": {
+        "value": {"expression":{"expressionString":"is:false"},"status":"FAIL","errorMessage":{"value":null},"passingAtoms":[],"failingAtoms":["is:false"]}
+      },
+      "submittabilityExpressionResult": {
+        "value": {"expression":{"expressionString":"is:true"},"status":"NOT_EVALUATED","errorMessage":{"value":null},"passingAtoms":[],"failingAtoms":[]}
+      },
+      "overrideExpressionResult": {},
+      "patchSetCommitId": "b1467fa6f913084772f1024e46bde7aa1b3b6e5b",
+      "legacy": {
+        "value": false
+      },
+      "forced": {},
+      "hidden": {}
     }
   ]
 }
