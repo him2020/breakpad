@@ -205,6 +205,24 @@
       "parentUuid": "df11eb4b_e56f1cb3",
       "revId": "a197360789a39cd93c29d6197367ee51f4ebf9df",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d5982552_28e58b63",
+        "filename": "src/common/memory_allocator.h",
+        "patchSetId": 6
+      },
+      "lineNbr": 79,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2025-02-27T21:57:59Z",
+      "side": 1,
+      "message": "`new` is a diff question than our bespoke API\n\n1. our custom `new` should behave the same as the standard since we\u0027re overriding that standard API.  so the fact we\u0027re only providing 1-byte alignment for `new` instead of `__STDCPP_DEFAULT_NEW_ALIGNMENT__` is a bug in our code.\n2. `new` already has APIs that include specific alignment as arguments.\n\nhttps://en.cppreference.com/w/cpp/memory/new/operator_new\n\nwrt adding more tests, yes, we should always do that when expanding functionality.  i don\u0027t see that as a negative.",
+      "parentUuid": "452a052d_a1a67815",
+      "revId": "a197360789a39cd93c29d6197367ee51f4ebf9df",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
