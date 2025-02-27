@@ -52,6 +52,24 @@
       "parentUuid": "aad1daaa_25c68122",
       "revId": "536c1a951f20a69c63d697890c5aa52e23607d5a",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4ee738cd_9b02c9b6",
+        "filename": "src/client/linux/minidump_writer/directory_reader.h",
+        "patchSetId": 7
+      },
+      "lineNbr": 101,
+      "author": {
+        "id": 1260221
+      },
+      "writtenOn": "2025-02-27T21:33:26Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "61a3011b_fa1ec652",
+      "revId": "536c1a951f20a69c63d697890c5aa52e23607d5a",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

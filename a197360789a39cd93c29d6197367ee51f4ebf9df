@@ -187,6 +187,24 @@
       "parentUuid": "11b24518_aab64f36",
       "revId": "a197360789a39cd93c29d6197367ee51f4ebf9df",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "452a052d_a1a67815",
+        "filename": "src/common/memory_allocator.h",
+        "patchSetId": 6
+      },
+      "lineNbr": 79,
+      "author": {
+        "id": 1260221
+      },
+      "writtenOn": "2025-02-27T21:33:26Z",
+      "side": 1,
+      "message": "If we want to do that then we should to extend it onto the overloaded `void* operator new(size_t nbytes, google_breakpad::PageAllocator\u0026 allocator)`, fix the calls `new (allocator_) T` and add a unit test `TEST(PageAllocatorTest, Alignment)`. Do we really want it?",
+      "parentUuid": "df11eb4b_e56f1cb3",
+      "revId": "a197360789a39cd93c29d6197367ee51f4ebf9df",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
