@@ -69,6 +69,20 @@ TEST(PageAllocatorTest, LargeObject) {
   }
 }
 
+TEST(PageAllocatorTest, Alignment) {
+  PageAllocator allocator;
+
+  EXPECT_EQ(0U, allocator.pages_allocated());
+  void* p = allocator.Alloc(1);  // [0x...0, 0x...1)
+  EXPECT_EQ(reinterpret_cast<uintptr_t>(p) % alignof(std::max_align_t), 0);
+  p = allocator.Alloc(2);  // [0x...1, 0x...3)
+  EXPECT_EQ(reinterpret_cast<uintptr_t>(p) % 2, 1);
+  for (unsigned align = 2; align <= alignof(std::max_align_t); align *= 2) {
+    p = allocator.Alloc(1, align);
+    EXPECT_EQ(reinterpret_cast<uintptr_t>(p) % align, 0);
+  }
+}
+
 namespace {
 typedef testing::Test WastefulVectorTest;
 }
