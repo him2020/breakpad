@@ -223,6 +223,24 @@
       "parentUuid": "452a052d_a1a67815",
       "revId": "a197360789a39cd93c29d6197367ee51f4ebf9df",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "141ac86a_50a561c2",
+        "filename": "src/common/memory_allocator.h",
+        "patchSetId": 6
+      },
+      "lineNbr": 79,
+      "author": {
+        "id": 1260221
+      },
+      "writtenOn": "2025-02-28T21:10:51Z",
+      "side": 1,
+      "message": "Added `alignment` to `Alloc` functions.\nFixed `operator new` and `PageStdAllocator::allocate`",
+      "parentUuid": "d5982552_28e58b63",
+      "revId": "a197360789a39cd93c29d6197367ee51f4ebf9df",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
