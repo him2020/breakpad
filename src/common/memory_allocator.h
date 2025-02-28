@@ -29,6 +29,7 @@
 #ifndef GOOGLE_BREAKPAD_COMMON_MEMORY_ALLOCATOR_H_
 #define GOOGLE_BREAKPAD_COMMON_MEMORY_ALLOCATOR_H_
 
+#include <cstddef>
 #include <stdint.h>
 #include <stdlib.h>
 #include <unistd.h>
@@ -58,6 +59,8 @@ namespace google_breakpad {
 // destroyed.
 class PageAllocator {
  public:
+  static constexpr size_t kDefaultAllocAlignment = 1;
+
   PageAllocator()
       : page_size_(getpagesize()),
         last_(NULL),
@@ -70,13 +73,16 @@ class PageAllocator {
     FreeAll();
   }
 
-  void* Alloc(size_t bytes) {
-    if (!bytes)
+  void* Alloc(size_t bytes, size_t alignment = kDefaultAllocAlignment) {
+    if (!bytes || alignment < 1 || alignment > alignof(std::max_align_t))
       return NULL;
 
-    if (current_page_ && page_size_ - page_offset_ >= bytes) {
-      uint8_t* const ret = current_page_ + page_offset_;
-      page_offset_ += bytes;
+    // Aligned page offset.
+    const size_t page_offset =
+        (page_offset_ + (alignment - 1)) & (~alignment + 1);
+    if (current_page_ && page_size_ - page_offset >= bytes) {
+      uint8_t* const ret = current_page_ + page_offset;
+      page_offset_ = page_offset + bytes;
       if (page_offset_ == page_size_) {
         page_offset_ = 0;
         current_page_ = NULL;
@@ -149,6 +155,10 @@ class PageAllocator {
     PageHeader* next;  // pointer to the start of the next set of pages.
     size_t num_pages;  // the number of pages in this set.
   };
+
+  static_assert(
+      sizeof(PageHeader) % alignof(std::max_align_t) == 0,
+      "The first byte after `PageHeader` must be properly aligned.");
 
   const size_t page_size_;
   PageHeader* last_;
@@ -245,7 +255,7 @@ class auto_wasteful_vector : public wasteful_vector<T> {
 
 inline void* operator new(size_t nbytes,
                           google_breakpad::PageAllocator& allocator) {
-  return allocator.Alloc(nbytes);
+  return allocator.Alloc(nbytes, __STDCPP_DEFAULT_NEW_ALIGNMENT__);
 }
 
 #endif  // GOOGLE_BREAKPAD_COMMON_MEMORY_ALLOCATOR_H_
