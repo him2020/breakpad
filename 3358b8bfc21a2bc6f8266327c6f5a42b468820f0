@@ -1,0 +1,49 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "70c07e90_d22c121a",
+        "filename": "src/common/memory_allocator.h",
+        "patchSetId": 13
+      },
+      "lineNbr": 82,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2025-03-01T03:26:37Z",
+      "side": 1,
+      "message": "i\u0027m inclined to make this an inline helper func called \"align_up\"",
+      "fixSuggestions": [
+        {
+          "fixId": "6b910cd4_b305a841",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "src/common/memory_allocator.h",
+              "range": {
+                "startLine": 75,
+                "startChar": 0,
+                "endLine": 75,
+                "endChar": 0
+              },
+              "replacement": "\n  static inline size_t align_up(size_t size, size_t alignment) {\n    return (size + (alignment - 1)) \u0026 (~alignment + 1);\n  }\n"
+            },
+            {
+              "path": "src/common/memory_allocator.h",
+              "range": {
+                "startLine": 81,
+                "startChar": 0,
+                "endLine": 83,
+                "endChar": 0
+              },
+              "replacement": "    const size_t page_offset \u003d align_up(page_offset_, alignment);\n"
+            }
+          ]
+        }
+      ],
+      "revId": "3358b8bfc21a2bc6f8266327c6f5a42b468820f0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

@@ -71,6 +71,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "6de586af_8d34b4fa",
+        "filename": "src/client/linux/minidump_writer/minidump_writer.cc",
+        "patchSetId": 6
+      },
+      "lineNbr": 775,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2025-03-01T03:26:37Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "193c5458_08edd418",
+      "revId": "a197360789a39cd93c29d6197367ee51f4ebf9df",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "03f52e91_ac206e9c",
@@ -239,6 +257,24 @@
       "side": 1,
       "message": "Added `alignment` to `Alloc` functions.\nFixed `operator new` and `PageStdAllocator::allocate`",
       "parentUuid": "d5982552_28e58b63",
+      "revId": "a197360789a39cd93c29d6197367ee51f4ebf9df",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "87d940ca_bc114d12",
+        "filename": "src/common/memory_allocator.h",
+        "patchSetId": 6
+      },
+      "lineNbr": 79,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2025-03-01T03:26:37Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "141ac86a_50a561c2",
       "revId": "a197360789a39cd93c29d6197367ee51f4ebf9df",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
