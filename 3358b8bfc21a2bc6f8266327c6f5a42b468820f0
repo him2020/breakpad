@@ -44,6 +44,24 @@
       ],
       "revId": "3358b8bfc21a2bc6f8266327c6f5a42b468820f0",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dd4788ed_d433ff3c",
+        "filename": "src/common/memory_allocator.h",
+        "patchSetId": 13
+      },
+      "lineNbr": 82,
+      "author": {
+        "id": 1260221
+      },
+      "writtenOn": "2025-03-01T03:38:31Z",
+      "side": 1,
+      "message": "Good catch - I saw such alignment up in the other code parts, `align_up()` seems can be reused there too. Will update it a bit later.",
+      "parentUuid": "70c07e90_d22c121a",
+      "revId": "3358b8bfc21a2bc6f8266327c6f5a42b468820f0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
