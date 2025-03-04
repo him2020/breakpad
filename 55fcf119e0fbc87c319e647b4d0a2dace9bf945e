@@ -54,6 +54,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "32464086_0e925b99",
+        "filename": "src/common/memory_allocator.h",
+        "patchSetId": 14
+      },
+      "lineNbr": 76,
+      "author": {
+        "id": 1260221
+      },
+      "writtenOn": "2025-03-04T19:09:08Z",
+      "side": 1,
+      "message": "Maybe it worth to make it a template for cheking `alignment` at compile time if it\u0027s a power of two?\n```\ntemplate \u003csize_t alignment\u003e\nsize_t AlignApp(size_t size) {\n  static_assert((alignment \u003e 0) \u0026\u0026\n                (alignment \u003c\u003d sizeof(std::max_align_t)) \u0026\u0026\n                ((alighnemtn \u0026 (alignment - 1)) \u003d\u003d 0);\n  return (size + (alignment - 1)) \u0026 ~(alignment - 1);\n}\n```",
+      "parentUuid": "0e05a78e_9af65cf0",
+      "revId": "55fcf119e0fbc87c319e647b4d0a2dace9bf945e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "d2280935_bf74509d",
         "filename": "src/common/memory_allocator_unittest.cc",
         "patchSetId": 14
