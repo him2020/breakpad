@@ -1,0 +1,72 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b5cbff62_b072c4a6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 14
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2025-03-04T18:40:58Z",
+      "side": 1,
+      "message": "AlignUp looks generally useful enough to be a sep commit.  it\u0027ll make it less likely we need to revert in case the allocator changes are buggy.",
+      "revId": "55fcf119e0fbc87c319e647b4d0a2dace9bf945e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ec990421_fc532695",
+        "filename": "src/client/linux/minidump_writer/directory_reader.h",
+        "patchSetId": 14
+      },
+      "lineNbr": 97,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2025-03-04T18:40:58Z",
+      "side": 1,
+      "message": "the current set of members isn\u0027t sorted by their sizes.  sizeof(fd_) \u003c sizeof(buf_), and sizeof(hit_eof_) is smaller than everything.\n\ni would just generalize and say ordering is intended to minimize padding.",
+      "revId": "55fcf119e0fbc87c319e647b4d0a2dace9bf945e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0e05a78e_9af65cf0",
+        "filename": "src/common/memory_allocator.h",
+        "patchSetId": 14
+      },
+      "lineNbr": 76,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2025-03-04T18:40:58Z",
+      "side": 1,
+      "message": "please add a comment explaining the usage/API",
+      "revId": "55fcf119e0fbc87c319e647b4d0a2dace9bf945e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d2280935_bf74509d",
+        "filename": "src/common/memory_allocator_unittest.cc",
+        "patchSetId": 14
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2025-03-04T18:40:58Z",
+      "side": 1,
+      "message": "can you add some quick tests for AlignUp ?",
+      "revId": "55fcf119e0fbc87c319e647b4d0a2dace9bf945e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
