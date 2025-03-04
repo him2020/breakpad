@@ -72,6 +72,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "979f617c_7a964baf",
+        "filename": "src/common/memory_allocator.h",
+        "patchSetId": 14
+      },
+      "lineNbr": 76,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2025-03-04T20:09:53Z",
+      "side": 1,
+      "message": "i\u0027m fine with adding an assert here.  not sure static_assert would work in every case (if compiler is unable to track exact sizes across multiple units/APIs), so if need be, plain assert would be OK too.",
+      "parentUuid": "32464086_0e925b99",
+      "revId": "55fcf119e0fbc87c319e647b4d0a2dace9bf945e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "d2280935_bf74509d",
         "filename": "src/common/memory_allocator_unittest.cc",
         "patchSetId": 14
