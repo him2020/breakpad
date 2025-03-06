@@ -35,6 +35,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f830fb84_7b03cc1d",
+        "filename": "src/client/linux/minidump_writer/directory_reader.h",
+        "patchSetId": 14
+      },
+      "lineNbr": 97,
+      "author": {
+        "id": 1260221
+      },
+      "writtenOn": "2025-03-06T17:54:59Z",
+      "side": 1,
+      "message": "Yes, this is becuase `sizeof(buf_)` is not even and can\u0027t go on top. Fixed.",
+      "parentUuid": "ec990421_fc532695",
+      "revId": "55fcf119e0fbc87c319e647b4d0a2dace9bf945e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "0e05a78e_9af65cf0",
@@ -88,6 +106,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "bdee2eee_1a2a116d",
+        "filename": "src/common/memory_allocator.h",
+        "patchSetId": 14
+      },
+      "lineNbr": 76,
+      "author": {
+        "id": 1260221
+      },
+      "writtenOn": "2025-03-06T17:54:59Z",
+      "side": 1,
+      "message": "Done assert() and added comments.",
+      "parentUuid": "979f617c_7a964baf",
+      "revId": "55fcf119e0fbc87c319e647b4d0a2dace9bf945e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d2280935_bf74509d",
@@ -101,6 +137,24 @@
       "writtenOn": "2025-03-04T18:40:58Z",
       "side": 1,
       "message": "can you add some quick tests for AlignUp ?",
+      "revId": "55fcf119e0fbc87c319e647b4d0a2dace9bf945e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5202008c_f20bd4e4",
+        "filename": "src/common/memory_allocator_unittest.cc",
+        "patchSetId": 14
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1260221
+      },
+      "writtenOn": "2025-03-06T17:54:59Z",
+      "side": 1,
+      "message": "Added tests.",
+      "parentUuid": "d2280935_bf74509d",
       "revId": "55fcf119e0fbc87c319e647b4d0a2dace9bf945e",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
