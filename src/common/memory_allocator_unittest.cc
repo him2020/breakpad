@@ -37,7 +37,8 @@ using namespace google_breakpad;
 
 namespace {
 typedef testing::Test PageAllocatorTest;
-}
+typedef testing::Test PageAllocatorDeathTest;
+}  // namespace
 
 TEST(PageAllocatorTest, Setup) {
   PageAllocator allocator;
@@ -67,6 +68,45 @@ TEST(PageAllocatorTest, LargeObject) {
     ASSERT_FALSE(p == NULL);
     memset(p, 0, i);
   }
+}
+
+TEST(PageAllocatorTest, AlignUp) {
+  EXPECT_EQ(PageAllocator::AlignUp(0x11, 1), 0x11U);
+  EXPECT_EQ(PageAllocator::AlignUp(0x11, 2), 0x12U);
+  EXPECT_EQ(PageAllocator::AlignUp(0x13, 2), 0x14U);
+  EXPECT_EQ(PageAllocator::AlignUp(0x11, 4), 0x14U);
+  EXPECT_EQ(PageAllocator::AlignUp(0x15, 4), 0x18U);
+  EXPECT_EQ(PageAllocator::AlignUp(0x11, 8), 0x18U);
+  EXPECT_EQ(PageAllocator::AlignUp(0x19, 8), 0x20U);
+}
+
+TEST(PageAllocatorDeathTest, AlignUpBad0) {
+  ASSERT_DEATH(
+      { PageAllocator::AlignUp(0x11, 0); },
+      "`alignment` must be a positive value");
+}
+
+TEST(PageAllocatorDeathTest, AlignUpBad9) {
+  ASSERT_DEATH(
+      { PageAllocator::AlignUp(0x11, 9); },
+      "`alignment` must be a power of two");
+}
+
+TEST(PageAllocatorTest, AllocAligned) {
+  PageAllocator allocator;
+
+  EXPECT_EQ(0U, allocator.pages_allocated());
+  void* p = allocator.Alloc(1);  // [0x...0]
+  EXPECT_EQ(reinterpret_cast<uintptr_t>(p) % 2, 0U);
+  p = allocator.Alloc(2);  // [0x...1 - 0x...2], default alignment.
+  EXPECT_EQ(reinterpret_cast<uintptr_t>(p) % 2, 1U);
+  for (unsigned alignment = 2; alignment <= alignof(std::max_align_t);
+       alignment *= 2) {
+    p = allocator.Alloc(1, alignment);
+    EXPECT_EQ(reinterpret_cast<uintptr_t>(p) % alignment, 0U);
+  }
+  EXPECT_EQ(allocator.Alloc(1, 0), nullptr);
+  EXPECT_EQ(allocator.Alloc(1, 2 * alignof(std::max_align_t)), nullptr);
 }
 
 namespace {
