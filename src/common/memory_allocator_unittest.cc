@@ -37,7 +37,8 @@ using namespace google_breakpad;
 
 namespace {
 typedef testing::Test PageAllocatorTest;
-}
+typedef testing::Test PageAllocatorDeathTest;
+}  // namespace
 
 TEST(PageAllocatorTest, Setup) {
   PageAllocator allocator;
@@ -67,6 +68,28 @@ TEST(PageAllocatorTest, LargeObject) {
     ASSERT_FALSE(p == NULL);
     memset(p, 0, i);
   }
+}
+
+TEST(PageAllocatorTest, AlignUp) {
+  EXPECT_EQ(PageAllocator::AlignUp(0x11, 1), 0x11U);
+  EXPECT_EQ(PageAllocator::AlignUp(0x11, 2), 0x12U);
+  EXPECT_EQ(PageAllocator::AlignUp(0x13, 2), 0x14U);
+  EXPECT_EQ(PageAllocator::AlignUp(0x11, 4), 0x14U);
+  EXPECT_EQ(PageAllocator::AlignUp(0x15, 4), 0x18U);
+  EXPECT_EQ(PageAllocator::AlignUp(0x11, 8), 0x18U);
+  EXPECT_EQ(PageAllocator::AlignUp(0x19, 8), 0x20U);
+}
+
+TEST(PageAllocatorDeathTest, AlignUpBad0) {
+  ASSERT_DEATH(
+      { PageAllocator::AlignUp(0x11, 0); },
+      "`alignment` must be a positive value");
+}
+
+TEST(PageAllocatorDeathTest, AlignUpBad9) {
+  ASSERT_DEATH(
+      { PageAllocator::AlignUp(0x11, 9); },
+      "`alignment` must be a power of two");
 }
 
 namespace {
