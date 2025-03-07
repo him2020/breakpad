@@ -16,6 +16,24 @@
       "message": "hrm, so the types are off.  this assumes size_t is big enough to hold every type that we\u0027d want to align.  commonly on 32-bit systems (sizeof(size_t) \u003d\u003d 4), trying to alignup a 64-bit value (uint64_t) would be silently truncated.\n\nin C, we\u0027d define a macro to avoid the issue, but in C++ we should use a template function.\n\ni think you could add a test for this too -- round up like a 50-bit constant and make sure it doesn\u0027t truncate.  it\u0027d prob pass on a 64-bit system (like standard x86_64), but not on a 32-bit system (like standard x86).",
       "revId": "d615f0839d54a27a9b5ed553964512bab0add7cb",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1ba282c1_62c1fb38",
+        "filename": "src/common/memory_allocator.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 76,
+      "author": {
+        "id": 1260221
+      },
+      "writtenOn": "2025-03-07T21:52:22Z",
+      "side": 1,
+      "message": "I missed that 32-bit exe can work with 64-bit dumps. The oveloaded AlignUp() should solve it. Honestly I would prefer a template.",
+      "parentUuid": "48369f10_e5f1e1f3",
+      "revId": "d615f0839d54a27a9b5ed553964512bab0add7cb",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
