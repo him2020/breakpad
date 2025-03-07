@@ -29,6 +29,7 @@
 #ifndef GOOGLE_BREAKPAD_COMMON_MEMORY_ALLOCATOR_H_
 #define GOOGLE_BREAKPAD_COMMON_MEMORY_ALLOCATOR_H_
 
+#include <cassert>
 #include <stdint.h>
 #include <stdlib.h>
 #include <unistd.h>
@@ -69,6 +70,23 @@ class PageAllocator {
   ~PageAllocator() {
     FreeAll();
   }
+
+  // Rounds up `offset` to the closest properly aligned value. `alignment` must
+  // be positive and a power of two.
+  static uint64_t AlignUp(uint64_t offset, size_t alignment) {
+    assert(alignment > 0 && ((alignment - 1) & alignment) == 0 &&
+           "`alignment` must be positive and a power of two");
+    return (offset + (alignment - 1)) & ~(alignment - 1);
+  }
+
+  static uint32_t AlignUp(uint32_t offset, uint32_t alignment) {
+    return static_cast<uint32_t>(AlignUp(static_cast<uint64_t>(offset),
+                                         static_cast<uint64_t>(alignment)));
+  }
+
+  // Fail to compile with signed `offset` arguments which must be unsigned.
+  static int64_t AlignUp(int64_t offset, size_t alignment) = delete;
+  static int32_t AlignUp(int32_t offset, size_t alignment) = delete;
 
   void* Alloc(size_t bytes) {
     if (!bytes)
