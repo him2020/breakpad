@@ -16,6 +16,24 @@
       "message": "```\n../src/src/tools/linux/md2core/minidump-2-core.cc: In function ‘void AddDataToMapping(CrashedProcess*, const std::string\u0026, uintptr_t)’:\n../src/src/tools/linux/md2core/minidump-2-core.cc:1194:25: error: ‘PageAllocator’ has not been declared\n 1194 |   mapping.end_address \u003d PageAllocator::AlignUp(addr + data.size(), 4096);\n      |                         ^~~~~~~~~~~~~\n```",
       "revId": "20d53d819d7851bfb162924ccb1eec5c347d4ff0",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "14cb0061_0ee5ba0e",
+        "filename": "src/tools/linux/md2core/minidump-2-core.cc",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1260221
+      },
+      "writtenOn": "2025-03-08T00:12:55Z",
+      "side": 1,
+      "message": "Fixed.",
+      "parentUuid": "c55eed32_28a11ec7",
+      "revId": "20d53d819d7851bfb162924ccb1eec5c347d4ff0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
