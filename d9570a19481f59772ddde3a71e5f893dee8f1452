@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a3ff3126_f223a638",
+        "filename": "src/common/linux/file_id.cc",
+        "patchSetId": 4
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2025-03-08T19:12:23Z",
+      "side": 1,
+      "message": "why not keep the NOTE_PADDING define, but change it to use AlignUp ?\n\ni think this should work on existing systems (size all the note fields are 32-bit, even Elf64_Word, and size_t is going to be at least 32-bits everywhere), but imo better to use proper types from the start.",
+      "revId": "d9570a19481f59772ddde3a71e5f893dee8f1452",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f773d1bd_835a9eff",
+        "filename": "src/common/memory_allocator_unittest.cc",
+        "patchSetId": 4
+      },
+      "lineNbr": 93,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2025-03-08T19:12:23Z",
+      "side": 1,
+      "message": "these tests fail for me.  i imagine due to difference in assert settings.  you\u0027ll prob need to check if NDEBUG is defined.",
+      "revId": "d9570a19481f59772ddde3a71e5f893dee8f1452",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

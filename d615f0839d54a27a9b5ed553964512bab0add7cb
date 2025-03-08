@@ -88,6 +88,24 @@
       "parentUuid": "251283cf_910c5625",
       "revId": "d615f0839d54a27a9b5ed553964512bab0add7cb",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7d55ffee_31bb2c07",
+        "filename": "src/common/memory_allocator.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 76,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2025-03-08T19:12:23Z",
+      "side": 1,
+      "message": "sorry for not being clear.  a template func is preferred in C++.",
+      "parentUuid": "1986ca8e_3542024b",
+      "revId": "d615f0839d54a27a9b5ed553964512bab0add7cb",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
