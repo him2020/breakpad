@@ -56,6 +56,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "2484f527_76392f71",
+        "filename": "src/common/linux/file_id.cc",
+        "patchSetId": 4
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1260221
+      },
+      "writtenOn": "2025-03-12T17:35:05Z",
+      "side": 1,
+      "message": "What is requirement for C++ version in breakpad? I can\u0027t find it in README.md. Does it follow Chromium requirements? I am asking about that because I want to use `auto` in an abbreviated function template: https://chromium.googlesource.com/chromium/src/+/main/styleguide/c++/c++-features.md#abbreviated-function-templates-allowed",
+      "parentUuid": "8021648d_c280402d",
+      "revId": "d9570a19481f59772ddde3a71e5f893dee8f1452",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "f773d1bd_835a9eff",
         "filename": "src/common/memory_allocator_unittest.cc",
         "patchSetId": 4
