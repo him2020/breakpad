@@ -65,6 +65,7 @@
 #pragma warning(disable:4530)
 
 #include <list>
+#include <memory>
 #include <string>
 #include <vector>
 
@@ -385,7 +386,7 @@ class ExceptionHandler {
   MinidumpCallback callback_;
   void* callback_context_;
 
-  scoped_ptr<CrashGenerationClient> crash_generation_client_;
+  std::unique_ptr<CrashGenerationClient> crash_generation_client_;
 
   // The directory in which a minidump will be written, set by the dump_path
   // argument to the constructor, or set_dump_path.

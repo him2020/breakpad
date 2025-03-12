@@ -38,6 +38,7 @@
 #ifndef GOOGLE_BREAKPAD_PROCESSOR_MICRODUMP_H__
 #define GOOGLE_BREAKPAD_PROCESSOR_MICRODUMP_H__
 
+#include <memory>
 #include <string>
 #include <vector>
 
@@ -121,10 +122,10 @@ class Microdump {
   string GetCrashReason() { return crash_reason_; }
   uint64_t GetCrashAddress() { return crash_address_; }
  private:
-  scoped_ptr<MicrodumpContext> context_;
-  scoped_ptr<MicrodumpMemoryRegion> stack_region_;
-  scoped_ptr<MicrodumpModules> modules_;
-  scoped_ptr<SystemInfo> system_info_;
+  std::unique_ptr<MicrodumpContext> context_;
+  std::unique_ptr<MicrodumpMemoryRegion> stack_region_;
+  std::unique_ptr<MicrodumpModules> modules_;
+  std::unique_ptr<SystemInfo> system_info_;
   string crash_reason_;
   uint64_t crash_address_;
 };
