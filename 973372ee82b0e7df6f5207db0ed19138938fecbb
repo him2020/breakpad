@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "71239ea7_60670d32",
+        "filename": "src/common/scoped_ptr.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1001934
+      },
+      "writtenOn": "2025-03-12T20:45:14Z",
+      "side": 1,
+      "message": "C++ includes after C includes.",
+      "revId": "973372ee82b0e7df6f5207db0ed19138938fecbb",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
