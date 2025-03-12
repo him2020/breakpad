@@ -20,6 +20,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "de5fe50b_a70ed8c3",
+        "filename": "src/common/linux/file_id.cc",
+        "patchSetId": 4
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1260221
+      },
+      "writtenOn": "2025-03-12T04:47:01Z",
+      "side": 1,
+      "message": "This is C++, not C89. The change is following the C++ Core Guidelines:\nhttps://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines.html#es31-dont-use-macros-for-constants-or-functions\nI\u0027ve moved it to the first git commit.",
+      "parentUuid": "a3ff3126_f223a638",
+      "revId": "d9570a19481f59772ddde3a71e5f893dee8f1452",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "f773d1bd_835a9eff",
         "filename": "src/common/memory_allocator_unittest.cc",
         "patchSetId": 4
@@ -31,6 +49,24 @@
       "writtenOn": "2025-03-08T19:12:23Z",
       "side": 1,
       "message": "these tests fail for me.  i imagine due to difference in assert settings.  you\u0027ll prob need to check if NDEBUG is defined.",
+      "revId": "d9570a19481f59772ddde3a71e5f893dee8f1452",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4476fdd9_51643a0f",
+        "filename": "src/common/memory_allocator_unittest.cc",
+        "patchSetId": 4
+      },
+      "lineNbr": 93,
+      "author": {
+        "id": 1260221
+      },
+      "writtenOn": "2025-03-12T04:47:01Z",
+      "side": 1,
+      "message": "Fixed. I did not use the MAYBE_ pattern like with fluky tests because this is a conditional block and I did not want to spam the run output with disabled test cases.",
+      "parentUuid": "f773d1bd_835a9eff",
       "revId": "d9570a19481f59772ddde3a71e5f893dee8f1452",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
