@@ -30,6 +30,9 @@
 #include <config.h>  // Must come first
 #endif
 
+#include <cstdint>
+#include <limits>
+
 #include "breakpad_googletest_includes.h"
 #include "common/memory_allocator.h"
 
@@ -37,7 +40,7 @@ using namespace google_breakpad;
 
 namespace {
 typedef testing::Test PageAllocatorTest;
-}
+}  // namespace
 
 TEST(PageAllocatorTest, Setup) {
   PageAllocator allocator;
@@ -68,6 +71,44 @@ TEST(PageAllocatorTest, LargeObject) {
     memset(p, 0, i);
   }
 }
+
+TEST(PageAllocatorTest, AlignUp) {
+  EXPECT_EQ(PageAllocator::AlignUp(0x11U, 1), 0x11U);
+  EXPECT_EQ(PageAllocator::AlignUp(0x11U, 2), 0x12U);
+  EXPECT_EQ(PageAllocator::AlignUp(0x13U, 2), 0x14U);
+  EXPECT_EQ(PageAllocator::AlignUp(0x11U, 4), 0x14U);
+  EXPECT_EQ(PageAllocator::AlignUp(0x15U, 4), 0x18U);
+  EXPECT_EQ(PageAllocator::AlignUp(0x11U, 8), 0x18U);
+  EXPECT_EQ(PageAllocator::AlignUp(0x19U, 8), 0x20U);
+
+  // Ensure large 64 bit values are not truncated.
+  constexpr uint64_t kUnalignedU64 = 0x8000'0000'0000'0011;
+  constexpr uint64_t kAligned8U64 = 0x8000'0000'0000'0018;
+  static_assert(kUnalignedU64 > std::numeric_limits<uint32_t>::max());
+  static_assert(kAligned8U64 > std::numeric_limits<uint32_t>::max());
+  EXPECT_EQ(PageAllocator::AlignUp(kUnalignedU64, 8), kAligned8U64);
+}
+
+#ifndef NDEBUG
+// The enclosed test cases below pass only if the macro NDEBUG is undefined.
+
+namespace {
+typedef testing::Test PageAllocatorDeathTest;
+}  // namespace
+
+TEST(PageAllocatorDeathTest, MAYBE_AlignUpBad0) {
+  EXPECT_DEATH(
+      { PageAllocator::AlignUp(0x11U, 0); },
+      "`alignment` must be a positive value");
+}
+
+TEST(PageAllocatorDeathTest, MAYBE_AlignUpBad9) {
+  EXPECT_DEATH(
+      { PageAllocator::AlignUp(0x11U, 9); },
+      "`alignment` must be a power of two");
+}
+
+#endif  // NDEBUG
 
 namespace {
 typedef testing::Test WastefulVectorTest;

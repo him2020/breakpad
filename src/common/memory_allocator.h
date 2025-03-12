@@ -31,8 +31,9 @@
 
 #include <stdint.h>
 #include <stdlib.h>
-#include <unistd.h>
 #include <sys/mman.h>
+#include <unistd.h>
+#include <cassert>
 
 #include <memory>
 #include <vector>
@@ -68,6 +69,15 @@ class PageAllocator {
 
   ~PageAllocator() {
     FreeAll();
+  }
+
+  // Rounds up `offset` to the closest properly aligned value. `alignment` must
+  // be positive and a power of two.
+  template <typename T>
+  static T AlignUp(T offset, size_t alignment) {
+    assert(alignment > 0 && ((alignment - 1) & alignment) == 0 &&
+           "`alignment` must be positive and a power of two");
+    return (offset + (alignment - 1)) & ~(alignment - 1);
   }
 
   void* Alloc(size_t bytes) {
