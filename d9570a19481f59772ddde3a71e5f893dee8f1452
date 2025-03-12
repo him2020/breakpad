@@ -38,6 +38,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "8021648d_c280402d",
+        "filename": "src/common/linux/file_id.cc",
+        "patchSetId": 4
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2025-03-12T16:57:34Z",
+      "side": 1,
+      "message": "i grok this is C++, not C (C89 is irrelevant -- plenty of modern C code still relies on macros-as-functions).  the preprocessor exists everywhere.  my point is about not hardcoding/assuming types here which the preprocessor passthru gets you.\n\ni\u0027ll point out the example you cite also points out this problem -- it uses a template to replace the macro, not a hardcoded type.",
+      "parentUuid": "de5fe50b_a70ed8c3",
+      "revId": "d9570a19481f59772ddde3a71e5f893dee8f1452",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "f773d1bd_835a9eff",
         "filename": "src/common/memory_allocator_unittest.cc",
         "patchSetId": 4

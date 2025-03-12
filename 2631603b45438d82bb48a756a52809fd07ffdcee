@@ -22,6 +22,30 @@
       },
       "revId": "2631603b45438d82bb48a756a52809fd07ffdcee",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d8b99de9_e1a9b9ec",
+        "filename": "src/common/linux/file_id.cc",
+        "patchSetId": 6
+      },
+      "lineNbr": 93,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2025-03-12T16:57:34Z",
+      "side": 1,
+      "message": "some day we want to enforce clang-format everywhere, but that\u0027s a yak shave no one has time for",
+      "parentUuid": "371e5000_f2111758",
+      "range": {
+        "startLine": 83,
+        "startChar": 0,
+        "endLine": 93,
+        "endChar": 78
+      },
+      "revId": "2631603b45438d82bb48a756a52809fd07ffdcee",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
