@@ -126,6 +126,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "5818e472_52330fa7",
+        "filename": "src/common/linux/file_id.cc",
+        "patchSetId": 4
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1260221
+      },
+      "writtenOn": "2025-03-13T02:01:09Z",
+      "side": 1,
+      "message": "I build with cmake on GiHub.",
+      "parentUuid": "5310f8d3_1596a7c2",
+      "revId": "d9570a19481f59772ddde3a71e5f893dee8f1452",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f773d1bd_835a9eff",
@@ -175,6 +193,24 @@
       "side": 1,
       "message": "still failing for me.  i\u0027m on Linux/x86_64.\n\n```\n[ RUN      ] PageAllocatorDeathTest.MAYBE_AlignUpBad0\n../src/src/common/memory_allocator_unittest.cc:100: Failure\nDeath test: { PageAllocator::AlignUp(0x11U, 0); }\n    Result: died but not with expected error.\n  Expected: contains regular expression \"`alignment` must be a positive value\"\nActual msg:\n[  DEATH   ] linux_client_unittest: ../src/src/common/memory_allocator.h:78: static T google_breakpad::PageAllocator::AlignUp(T, size_t) [with T \u003d unsi\ngned int; size_t \u003d long unsigned int]: Assertion `alignment \u003e 0 \u0026\u0026 ((alignment - 1) \u0026 alignment) \u003d\u003d 0 \u0026\u0026 \"`alignment` must be positive and a power of t\nwo\"\u0027 failed.\n[  DEATH   ]\n[  FAILED  ] PageAllocatorDeathTest.MAYBE_AlignUpBad0 (257 ms)\n[ RUN      ] PageAllocatorDeathTest.MAYBE_AlignUpBad9\n../src/src/common/memory_allocator_unittest.cc:106: Failure\nDeath test: { PageAllocator::AlignUp(0x11U, 9); }\n    Result: died but not with expected error.\n  Expected: contains regular expression \"`alignment` must be a power of two\"\nActual msg:\n[  DEATH   ] linux_client_unittest: ../src/src/common/memory_allocator.h:78: static T google_breakpad::PageAllocator::AlignUp(T, size_t) [with T \u003d unsi\ngned int; size_t \u003d long unsigned int]: Assertion `alignment \u003e 0 \u0026\u0026 ((alignment - 1) \u0026 alignment) \u003d\u003d 0 \u0026\u0026 \"`alignment` must be positive and a power of t\nwo\"\u0027 failed.\n[  DEATH   ]\n[  FAILED  ] PageAllocatorDeathTest.MAYBE_AlignUpBad9 (274 ms)\n```",
       "parentUuid": "4476fdd9_51643a0f",
+      "revId": "d9570a19481f59772ddde3a71e5f893dee8f1452",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1bcb4904_1cadc753",
+        "filename": "src/common/memory_allocator_unittest.cc",
+        "patchSetId": 4
+      },
+      "lineNbr": 93,
+      "author": {
+        "id": 1260221
+      },
+      "writtenOn": "2025-03-13T02:01:09Z",
+      "side": 1,
+      "message": "My bad - default `assert()` does not raise messages. Fixed.",
+      "parentUuid": "53b7db49_f572157d",
       "revId": "d9570a19481f59772ddde3a71e5f893dee8f1452",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
