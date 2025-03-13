@@ -198,6 +198,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "35f404f1_ec8141f0",
+        "filename": "src/common/linux/file_id.cc",
+        "patchSetId": 4
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2025-03-13T17:38:12Z",
+      "side": 1,
+      "message": "we\u0027ve been slowly converting from NULL to nullptr, but there\u0027s a lot of old code in here.  i\u0027ll take a look once C++20 update \u0026 std::unique_ptr cleanup lands.",
+      "parentUuid": "601e2323_01d66c5a",
+      "revId": "d9570a19481f59772ddde3a71e5f893dee8f1452",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f773d1bd_835a9eff",
