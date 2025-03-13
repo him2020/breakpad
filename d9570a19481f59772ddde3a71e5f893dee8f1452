@@ -180,6 +180,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "601e2323_01d66c5a",
+        "filename": "src/common/linux/file_id.cc",
+        "patchSetId": 4
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1260221
+      },
+      "writtenOn": "2025-03-13T16:23:15Z",
+      "side": 1,
+      "message": "Got `make check` passed.\nBTW the code seems to be a build environment dependent. Got this error with clang++ 18 and GNU libstdc++:\n```\n./src/processor/static_map_iterator.h:55:42: error: use of undeclared identifier \u0027NULL\u0027\n   55 |   StaticMapIterator(): index_(-1), base_(NULL) { }\n      |                                          ^\n```",
+      "parentUuid": "1934edf3_cf4cfe0e",
+      "revId": "d9570a19481f59772ddde3a71e5f893dee8f1452",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f773d1bd_835a9eff",
