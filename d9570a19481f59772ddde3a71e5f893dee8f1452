@@ -162,6 +162,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "1934edf3_cf4cfe0e",
+        "filename": "src/common/linux/file_id.cc",
+        "patchSetId": 4
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2025-03-13T02:46:12Z",
+      "side": 1,
+      "message": "sorry, i don\u0027t know what you mean by cmake.  we don\u0027t support it.\n\nif you\u0027re building out of a chromium checkout, that\u0027s testing a pinned version in the chromium tree.\n\neasiest thing is to get a breakpad checkout by itself.\n\n```\nmkdir breakpad \u0026\u0026 cd breakpad \u0026\u0026 fetch breakpad \u0026\u0026 cd src \u0026\u0026 ./configure \u0026\u0026 make\n```",
+      "parentUuid": "9d6a0923_0818027b",
+      "revId": "d9570a19481f59772ddde3a71e5f893dee8f1452",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f773d1bd_835a9eff",
