@@ -144,6 +144,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "9d6a0923_0818027b",
+        "filename": "src/common/linux/file_id.cc",
+        "patchSetId": 4
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1260221
+      },
+      "writtenOn": "2025-03-13T02:25:19Z",
+      "side": 1,
+      "message": "Just configured Chromium. Which target to build - I don\u0027t see a suitable one?\n```\nninja -C out/Release -t targets | grep breakpad\nremoting_breakpad_tester.exe.pdb: link\nremoting_breakpad_tester: phony\nbreakpad: phony\nbreakpad_handler: phony\nbreakpad_sender: phony\nbreakpad_utils: phony\nremoting/base/crash:breakpad: phony\nremoting/base/crash:breakpad_utils: phony\nremoting/tools:remoting_breakpad_tester: phony\nthird_party/breakpad:breakpad_handler: phony\nthird_party/breakpad:breakpad_sender: phony\nthird_party/breakpad:client: phony\nthird_party/breakpad:dump_syms: phony\nthird_party/breakpad:google_converter: phony\nthird_party/breakpad:symupload: phony\n```",
+      "parentUuid": "5818e472_52330fa7",
+      "revId": "d9570a19481f59772ddde3a71e5f893dee8f1452",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f773d1bd_835a9eff",
