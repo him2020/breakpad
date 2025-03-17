@@ -33,6 +33,7 @@
 #ifndef CLIENT_LINUX_LINUX_LIBC_SUPPORT_H_
 #define CLIENT_LINUX_LINUX_LIBC_SUPPORT_H_
 
+#include <stddef.h>
 #include <stdint.h>
 #include <limits.h>
 #include <sys/types.h>
