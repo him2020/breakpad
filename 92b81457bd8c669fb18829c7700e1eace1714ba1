@@ -115,6 +115,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "10379321_761abeae",
+        "filename": "src/common/linux/linux_libc_support.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2025-03-18T14:35:32Z",
+      "side": 1,
+      "message": "not sure why the AI suggestion showed up ... i turned it off",
+      "parentUuid": "efebf48a_d4b17540",
+      "revId": "92b81457bd8c669fb18829c7700e1eace1714ba1",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "df74702a_96fd1508",
