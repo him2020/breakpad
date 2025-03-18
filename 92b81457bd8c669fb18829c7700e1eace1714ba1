@@ -16,6 +16,126 @@
       "message": "LGTM",
       "revId": "92b81457bd8c669fb18829c7700e1eace1714ba1",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "64e3cac7_41f3efc2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2025-03-18T14:35:13Z",
+      "side": 1,
+      "message": "if we\u0027re going for IWYU, need a few more tweaks",
+      "revId": "92b81457bd8c669fb18829c7700e1eace1714ba1",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3f7d3252_c837dd8a",
+        "filename": "src/common/linux/linux_libc_support.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2025-03-18T14:35:13Z",
+      "side": 1,
+      "message": "also need to include stdbool.h for `bool` type",
+      "fixSuggestions": [
+        {
+          "fixId": "6d3709ca_0751f9ae",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "src/common/linux/linux_libc_support.h",
+              "range": {
+                "startLine": 36,
+                "startChar": 0,
+                "endLine": 36,
+                "endChar": 0
+              },
+              "replacement": "#include \u003cstdbool.h\u003e\n"
+            }
+          ]
+        }
+      ],
+      "revId": "92b81457bd8c669fb18829c7700e1eace1714ba1",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "efebf48a_d4b17540",
+        "filename": "src/common/linux/linux_libc_support.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2025-03-18T14:35:13Z",
+      "side": 1,
+      "message": "this is needed for uintmax_t \u0026 uintptr_t",
+      "fixSuggestions": [
+        {
+          "fixId": "09445b85_c8f3accf",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "src/common/linux/linux_libc_support.h",
+              "range": {
+                "startLine": 36,
+                "startChar": 0,
+                "endLine": 36,
+                "endChar": 0
+              },
+              "replacement": "#include \u003climits.h\u003e\n"
+            },
+            {
+              "path": "src/common/linux/linux_libc_support.h",
+              "range": {
+                "startLine": 38,
+                "startChar": 0,
+                "endLine": 39,
+                "endChar": 0
+              },
+              "replacement": ""
+            }
+          ]
+        }
+      ],
+      "revId": "92b81457bd8c669fb18829c7700e1eace1714ba1",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "df74702a_96fd1508",
+        "filename": "src/common/linux/linux_libc_support.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2025-03-18T14:35:13Z",
+      "side": 1,
+      "message": "neither of these are used -\u003e delete",
+      "range": {
+        "startLine": 38,
+        "startChar": 0,
+        "endLine": 39,
+        "endChar": 22
+      },
+      "revId": "92b81457bd8c669fb18829c7700e1eace1714ba1",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
