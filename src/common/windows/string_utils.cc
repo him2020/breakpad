@@ -58,12 +58,12 @@ bool WindowsStringUtils::safe_mbstowcs(const string& mbs, wstring* wcs) {
 
 #if _MSC_VER >= 1400  // MSVC 2005/8
   errno_t err;
-  if ((err = mbstowcs_s(&wcs_length, NULL, 0, mbs.c_str(), _TRUNCATE)) != 0) {
+  if ((err = mbstowcs_s(&wcs_length, nullptr, 0, mbs.c_str(), _TRUNCATE)) != 0) {
     return false;
   }
   assert(wcs_length > 0);
 #else  // _MSC_VER >= 1400
-  if ((wcs_length = mbstowcs(NULL, mbs.c_str(), mbs.length())) == (size_t)-1) {
+  if ((wcs_length = mbstowcs(nullptr, mbs.c_str(), mbs.length())) == (size_t)-1) {
     return false;
   }
 
@@ -75,7 +75,7 @@ bool WindowsStringUtils::safe_mbstowcs(const string& mbs, wstring* wcs) {
 
   // Now, convert.
 #if _MSC_VER >= 1400  // MSVC 2005/8
-  if ((err = mbstowcs_s(NULL, &wcs_v[0], wcs_length, mbs.c_str(),
+  if ((err = mbstowcs_s(nullptr, &wcs_v[0], wcs_length, mbs.c_str(),
                         _TRUNCATE)) != 0) {
     return false;
   }
@@ -101,12 +101,12 @@ bool WindowsStringUtils::safe_wcstombs(const wstring& wcs, string* mbs) {
 
 #if _MSC_VER >= 1400  // MSVC 2005/8
   errno_t err;
-  if ((err = wcstombs_s(&mbs_length, NULL, 0, wcs.c_str(), _TRUNCATE)) != 0) {
+  if ((err = wcstombs_s(&mbs_length, nullptr, 0, wcs.c_str(), _TRUNCATE)) != 0) {
     return false;
   }
   assert(mbs_length > 0);
 #else  // _MSC_VER >= 1400
-  if ((mbs_length = wcstombs(NULL, wcs.c_str(), wcs.length())) == (size_t)-1) {
+  if ((mbs_length = wcstombs(nullptr, wcs.c_str(), wcs.length())) == (size_t)-1) {
     return false;
   }
 
@@ -118,7 +118,7 @@ bool WindowsStringUtils::safe_wcstombs(const wstring& wcs, string* mbs) {
 
   // Now, convert.
 #if _MSC_VER >= 1400  // MSVC 2005/8
-  if ((err = wcstombs_s(NULL, &mbs_v[0], mbs_length, wcs.c_str(),
+  if ((err = wcstombs_s(nullptr, &mbs_v[0], mbs_length, wcs.c_str(),
                         _TRUNCATE)) != 0) {
     return false;
   }
