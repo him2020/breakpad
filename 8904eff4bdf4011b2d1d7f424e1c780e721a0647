@@ -16,6 +16,24 @@
       "message": "Would it make sense to update the test expectation?",
       "revId": "8904eff4bdf4011b2d1d7f424e1c780e721a0647",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8c8f9bf4_f9f225d7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2025-03-19T17:18:18Z",
+      "side": 1,
+      "message": "i\u0027m not invested in the code to figure it out (e.g. verifying what\u0027s even \"correct), and the author isn\u0027t stepping up to fix it either",
+      "parentUuid": "ade6fc5a_e0535b89",
+      "revId": "8904eff4bdf4011b2d1d7f424e1c780e721a0647",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
