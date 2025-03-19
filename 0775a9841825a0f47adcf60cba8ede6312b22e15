@@ -37,6 +37,24 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "13b177ec_35b3a349",
+        "filename": "src/client/linux/handler/exception_handler_unittest.cc",
+        "patchSetId": 1
+      },
+      "lineNbr": 230,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2025-03-19T01:46:56Z",
+      "side": 1,
+      "message": "i feel like there\u0027s a ton of these little modernize/refactors in the codebase ... i\u0027m trying not to fall down the rabbithole too much ;)",
+      "parentUuid": "3ba8aa43_8275eb1e",
+      "revId": "0775a9841825a0f47adcf60cba8ede6312b22e15",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "6b1e4c5a_121ea19e",
         "filename": "src/common/dwarf/functioninfo.cc",
         "patchSetId": 1
@@ -48,6 +66,24 @@
       "writtenOn": "2025-03-19T01:37:27Z",
       "side": 1,
       "message": "Delete later?",
+      "revId": "0775a9841825a0f47adcf60cba8ede6312b22e15",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "41f721b1_cd14718a",
+        "filename": "src/common/dwarf/functioninfo.cc",
+        "patchSetId": 1
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2025-03-19T01:46:56Z",
+      "side": 1,
+      "message": "ah i meant to do that, but i got hung up on tracking down all the missing \u003cmemory\u003e includes, and then sucked down C++20 rabbit holes, and i forgot to do this cleanup",
+      "parentUuid": "6b1e4c5a_121ea19e",
       "revId": "0775a9841825a0f47adcf60cba8ede6312b22e15",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
