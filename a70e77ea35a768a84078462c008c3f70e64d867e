@@ -88,6 +88,24 @@
       "parentUuid": "098f9057_8308ea7f",
       "revId": "a70e77ea35a768a84078462c008c3f70e64d867e",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "313b8b74_a12510da",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2025-03-19T16:14:51Z",
+      "side": 1,
+      "message": "haven\u0027t heard back, so i\u0027m yanking the change out.  it\u0027s breaking us for months now.\n\nhttps://crrev.com/c/6371501",
+      "parentUuid": "537d0188_07c4e860",
+      "revId": "a70e77ea35a768a84078462c008c3f70e64d867e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
