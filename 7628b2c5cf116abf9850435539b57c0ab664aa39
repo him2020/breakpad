@@ -1,0 +1,49 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6b0d2fad_9f6d2ecf",
+        "filename": "src/common/memory_allocator.h",
+        "patchSetId": 9
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2025-03-20T14:13:41Z",
+      "side": 1,
+      "message": "this goes with the C++ block below",
+      "fixSuggestions": [
+        {
+          "fixId": "8ff35d44_bd9a1215",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "src/common/memory_allocator.h",
+              "range": {
+                "startLine": 36,
+                "startChar": 0,
+                "endLine": 37,
+                "endChar": 0
+              },
+              "replacement": ""
+            },
+            {
+              "path": "src/common/memory_allocator.h",
+              "range": {
+                "startLine": 38,
+                "startChar": 0,
+                "endLine": 38,
+                "endChar": 0
+              },
+              "replacement": "#include \u003ccassert\u003e\n"
+            }
+          ]
+        }
+      ],
+      "revId": "7628b2c5cf116abf9850435539b57c0ab664aa39",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

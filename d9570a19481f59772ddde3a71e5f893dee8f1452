@@ -252,6 +252,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f59c8928_9f3d66c1",
+        "filename": "src/common/linux/file_id.cc",
+        "patchSetId": 4
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2025-03-20T14:13:41Z",
+      "side": 1,
+      "message": "it does actually rely on C++20 features -- the `auto` keyword in particular.  updating the standard required updating unique_ptr code.\n\ni cited the nullptr stuff because you brought it up ...\n\nthat said, your PS9 builds \u0026 passes make check for me with the latest main branch, so happy to move forward now w/out the nullptr changes.",
+      "parentUuid": "ba47c4ea_981a6ccc",
+      "revId": "d9570a19481f59772ddde3a71e5f893dee8f1452",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f773d1bd_835a9eff",
