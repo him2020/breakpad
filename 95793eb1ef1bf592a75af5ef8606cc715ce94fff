@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4bb28698_cd13d415",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 10
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1001934
+      },
+      "writtenOn": "2025-03-20T20:36:05Z",
+      "side": 1,
+      "message": "FWIW, Chromium has AlignUp() in base/bits.h, which is a bit more focused. Maybe Breakpad can do something similar later.",
+      "revId": "95793eb1ef1bf592a75af5ef8606cc715ce94fff",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "08228a6a_c3e60239",
+        "filename": "src/common/memory_allocator.h",
+        "patchSetId": 10
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1001934
+      },
+      "writtenOn": "2025-03-20T20:36:05Z",
+      "side": 1,
+      "message": "Use assert.h, to be consistent with stdint.h above.",
+      "revId": "95793eb1ef1bf592a75af5ef8606cc715ce94fff",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d78296d9_ebf060a3",
+        "filename": "src/common/memory_allocator.h",
+        "patchSetId": 10
+      },
+      "lineNbr": 79,
+      "author": {
+        "id": 1001934
+      },
+      "writtenOn": "2025-03-20T20:36:05Z",
+      "side": 1,
+      "message": "Probably not needed, since the comments above already state this?",
+      "revId": "95793eb1ef1bf592a75af5ef8606cc715ce94fff",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
