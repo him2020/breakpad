@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "99d16f7c_a41a7514",
+        "filename": "src/common/memory_allocator.h",
+        "patchSetId": 11
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1001934
+      },
+      "writtenOn": "2025-03-20T22:30:57Z",
+      "side": 1,
+      "message": "Please keep the list sorted. It was in patch set 10 and got out of order.",
+      "revId": "4177c5163a433164bafbae3dd5e425dca1b744e4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1f8599f0_46cce940",
+        "filename": "src/common/memory_allocator_unittest.cc",
+        "patchSetId": 11
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1001934
+      },
+      "writtenOn": "2025-03-20T22:30:57Z",
+      "side": 1,
+      "message": "stdint.h here too.",
+      "revId": "4177c5163a433164bafbae3dd5e425dca1b744e4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
