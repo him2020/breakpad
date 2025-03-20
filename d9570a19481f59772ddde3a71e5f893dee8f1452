@@ -234,6 +234,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "ba47c4ea_981a6ccc",
+        "filename": "src/common/linux/file_id.cc",
+        "patchSetId": 4
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1260221
+      },
+      "writtenOn": "2025-03-20T01:11:50Z",
+      "side": 1,
+      "message": "This change does not change NULL or use C++20 features. Do you supose it may conflict with the upcomming changes?",
+      "parentUuid": "aae10197_a8a5f461",
+      "revId": "d9570a19481f59772ddde3a71e5f893dee8f1452",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f773d1bd_835a9eff",
