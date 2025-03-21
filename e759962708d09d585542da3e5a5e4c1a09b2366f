@@ -18,6 +18,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "a915a8c3_c156113e",
+        "filename": "src/client/linux/handler/exception_handler_unittest.cc",
+        "patchSetId": 1
+      },
+      "lineNbr": 567,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2025-03-21T19:54:44Z",
+      "side": 1,
+      "message": "i caught a bunch by hand, but we don\u0027t have clang-format configured (yet?).  `git cl format` requires the project to set it up ... there is no general support purely by having depot_tools in $PATH.\n\ni can awk it a bit ... seems like i got ~20 files to cleanup.",
+      "parentUuid": "e531aaa6_f908d4de",
+      "revId": "e759962708d09d585542da3e5a5e4c1a09b2366f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "bfa95df2_4f9a632a",
