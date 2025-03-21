@@ -16,6 +16,24 @@
       "message": "Chromium and PDFium both have `per-file DEPS\u003d*`. Should this do that as well?",
       "revId": "69c3d20b9bda16dab31435b64f709ff5ad4a7ea4",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f2f27586_b7a4ed3c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2025-03-21T19:38:22Z",
+      "side": 1,
+      "message": "that should be OK now i think with 2 googler review requirement.  the deps in here are really only for building breakpad standalone, not when integrated in other projects (e.g. chromium).",
+      "parentUuid": "5b76f269_2c7bc017",
+      "revId": "69c3d20b9bda16dab31435b64f709ff5ad4a7ea4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
