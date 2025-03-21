@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "afd0f6d7_71e1fd0b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2025-03-21T20:08:41Z",
+      "side": 1,
+      "message": "i think as part of the CR changes (to allow chromium), sticky labels aren\u0027t so sticky anymore",
+      "revId": "ad4db814d1880db20a1ae40e05181f90477fc033",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
