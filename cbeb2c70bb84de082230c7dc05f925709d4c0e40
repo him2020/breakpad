@@ -57,6 +57,30 @@
       },
       "revId": "cbeb2c70bb84de082230c7dc05f925709d4c0e40",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d9683491_f781082f",
+        "filename": "src/common/macros.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2025-03-24T17:28:14Z",
+      "side": 1,
+      "message": "i opted to not go that route because we can easily polyfill the API:\nhttps://en.cppreference.com/w/c/program/unreachable\n\nthus when we upgrade to C++23, we only have to update this header and delete this polyfill.\n\ni don\u0027t think it\u0027s the same as BP_FALLTHROUGH because it\u0027s not possible to polyfill C++ attributes.\n\nsee also next commit which deletes BP_FALLTHROUGH :).",
+      "parentUuid": "dc57bebd_0d295bbe",
+      "range": {
+        "startLine": 48,
+        "startChar": 8,
+        "endLine": 48,
+        "endChar": 19
+      },
+      "revId": "cbeb2c70bb84de082230c7dc05f925709d4c0e40",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
