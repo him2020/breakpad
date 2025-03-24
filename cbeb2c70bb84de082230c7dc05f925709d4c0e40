@@ -34,6 +34,29 @@
       "parentUuid": "2341a432_79ea2aee",
       "revId": "cbeb2c70bb84de082230c7dc05f925709d4c0e40",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dc57bebd_0d295bbe",
+        "filename": "src/common/macros.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1001934
+      },
+      "writtenOn": "2025-03-24T17:23:47Z",
+      "side": 1,
+      "message": "Should this be BP_NOTREACHED() ?",
+      "range": {
+        "startLine": 48,
+        "startChar": 8,
+        "endLine": 48,
+        "endChar": 19
+      },
+      "revId": "cbeb2c70bb84de082230c7dc05f925709d4c0e40",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
