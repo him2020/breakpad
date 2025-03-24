@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2341a432_79ea2aee",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2025-03-24T17:12:59Z",
+      "side": 1,
+      "message": "no idea why changing NULL to nullptr made the compiler start warning about this.  #nogooddeed",
+      "revId": "cbeb2c70bb84de082230c7dc05f925709d4c0e40",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
