@@ -16,6 +16,24 @@
       "message": "no idea why changing NULL to nullptr made the compiler start warning about this.  #nogooddeed",
       "revId": "cbeb2c70bb84de082230c7dc05f925709d4c0e40",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c1293981_0a1436c1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2025-03-24T17:13:39Z",
+      "side": 1,
+      "message": "example:\n```\n../../third_party/llvm-build/Release+Asserts/bin/clang++ -MMD -MF obj/third_party/breakpad/client/exception_handler.o.d -DDCHECK_ALWAYS_ON\u003d1 -...(too long)\n../../third_party/breakpad/breakpad/src/client/mac/handler/exception_handler.cc:616:10: error: \u0027return\u0027 will never be executed [-Werror,-Wunreachable-code-return]\n  616 |   return nullptr;\n      |          ^~~~~~~\n```",
+      "parentUuid": "2341a432_79ea2aee",
+      "revId": "cbeb2c70bb84de082230c7dc05f925709d4c0e40",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
