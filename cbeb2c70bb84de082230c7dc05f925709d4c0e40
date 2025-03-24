@@ -81,6 +81,30 @@
       },
       "revId": "cbeb2c70bb84de082230c7dc05f925709d4c0e40",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f0f39f8c_f72e008a",
+        "filename": "src/common/macros.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1001934
+      },
+      "writtenOn": "2025-03-24T17:43:48Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "d9683491_f781082f",
+      "range": {
+        "startLine": 48,
+        "startChar": 8,
+        "endLine": 48,
+        "endChar": 19
+      },
+      "revId": "cbeb2c70bb84de082230c7dc05f925709d4c0e40",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
