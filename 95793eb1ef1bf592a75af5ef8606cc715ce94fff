@@ -122,6 +122,24 @@
       "parentUuid": "3183ea94_bde4ec13",
       "revId": "95793eb1ef1bf592a75af5ef8606cc715ce94fff",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2b37f727_ef96ae4c",
+        "filename": "src/common/memory_allocator.h",
+        "patchSetId": 10
+      },
+      "lineNbr": 79,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2025-03-25T18:46:47Z",
+      "side": 1,
+      "message": "we can agree to disagree.  breakpad is used by many projects, and developers of varying calibre, and a small human readable string really costs nothing especially when it\u0027s a case of \"something has gone wrong because an assert was hit which killed my program, and that should never happen\".  if you\u0027re used to the magic bit manipulations (`(offset + (alignment - 1)) \u0026 ~(alignment - 1)`), it\u0027s easier, but this is pretty low-level nowadays.",
+      "parentUuid": "b573a288_08a141f0",
+      "revId": "95793eb1ef1bf592a75af5ef8606cc715ce94fff",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
