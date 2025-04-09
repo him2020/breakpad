@@ -1,6 +1,29 @@
 {
   "comments": [
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "71b70c29_bbc37d9b",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2025-04-09T15:50:35Z",
+      "side": 1,
+      "message": "sounds like you’re extracting bug fixes from somewhere.",
+      "range": {
+        "startLine": 7,
+        "startChar": 23,
+        "endLine": 7,
+        "endChar": 40
+      },
+      "revId": "32e648ae229a5f1feb921dbae682e148afe3e459",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "2b1d9fba_d8b7595b",
@@ -14,6 +37,23 @@
       "writtenOn": "2025-04-09T15:43:28Z",
       "side": 1,
       "message": "PTAL :/",
+      "revId": "32e648ae229a5f1feb921dbae682e148afe3e459",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ecb70509_6b8fe3bf",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2025-04-09T15:50:35Z",
+      "side": 1,
+      "message": "LGTM otherwise.",
       "revId": "32e648ae229a5f1feb921dbae682e148afe3e459",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
