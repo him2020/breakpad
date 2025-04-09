@@ -16,6 +16,24 @@
       "message": "Apparently changing the description is enough to obsolete votes now !?",
       "revId": "7d521e714b8398a33a878858aa5c4f49fa03b3d7",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c6c195ee_c46f588e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2025-04-09T15:52:31Z",
+      "side": 1,
+      "message": "\u003e Apparently changing the description is enough to obsolete votes now !?\n\nUGH!",
+      "parentUuid": "4eb23bd2_23652e09",
+      "revId": "7d521e714b8398a33a878858aa5c4f49fa03b3d7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
