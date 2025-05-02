@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e666c0e9_08235f24",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1260221
+      },
+      "writtenOn": "2025-05-02T03:34:20Z",
+      "side": 1,
+      "message": "Please review a tiny fix for building Breakpad with clang++20.",
+      "revId": "52b0608513a4025a1692b14877a568d70ab11aab",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
