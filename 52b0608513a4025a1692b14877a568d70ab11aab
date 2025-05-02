@@ -16,6 +16,41 @@
       "message": "Please review a tiny fix for building Breakpad with clang++20.",
       "revId": "52b0608513a4025a1692b14877a568d70ab11aab",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4ad821b5_bc0a693d",
+        "filename": "src/client/windows/crash_generation/crash_generation_server.cc",
+        "patchSetId": 1
+      },
+      "lineNbr": 370,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2025-05-02T04:24:44Z",
+      "side": 1,
+      "message": "can we assign it an empty struct instead ?",
+      "fixSuggestions": [
+        {
+          "fixId": "81697754_fcaa28ce",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "src/client/windows/crash_generation/crash_generation_server.cc",
+              "range": {
+                "startLine": 370,
+                "startChar": 0,
+                "endLine": 371,
+                "endChar": 0
+              },
+              "replacement": "  msg_ \u003d {};\n"
+            }
+          ]
+        }
+      ],
+      "revId": "52b0608513a4025a1692b14877a568d70ab11aab",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
