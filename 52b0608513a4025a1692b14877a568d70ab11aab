@@ -69,6 +69,24 @@
       "parentUuid": "4ad821b5_bc0a693d",
       "revId": "52b0608513a4025a1692b14877a568d70ab11aab",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1e1bbee3_048832ab",
+        "filename": "src/client/windows/crash_generation/crash_generation_server.cc",
+        "patchSetId": 1
+      },
+      "lineNbr": 370,
+      "author": {
+        "id": 1260221
+      },
+      "writtenOn": "2025-05-02T05:21:47Z",
+      "side": 1,
+      "message": "Typo: \"the copy ctor\" -\u003e \"the copy `operator\u003d`\".",
+      "parentUuid": "0494cc9e_897d6c93",
+      "revId": "52b0608513a4025a1692b14877a568d70ab11aab",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
