@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "eb224181_bd49ba5e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1171114
+      },
+      "writtenOn": "2025-05-02T20:48:09Z",
+      "side": 1,
+      "message": "PTAL :) Nothing interesting here, just noticed the omission while debugging something nearby",
+      "revId": "7ae0a860f0a123bf33982a5b0f281838532f19fb",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
