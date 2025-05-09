@@ -16,6 +16,29 @@
       "message": "PTAL :)",
       "revId": "d120949b525d30a2529700edf751595161011ca6",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c7c3d20f_817dfc2b",
+        "filename": "src/tools/mac/upload_system_symbols/upload_system_symbols.go",
+        "patchSetId": 1
+      },
+      "lineNbr": 612,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2025-05-09T21:15:13Z",
+      "side": 1,
+      "message": "`0744`’s a bad mode.\n\n4 \u003d r\n2 \u003d w\n1 \u003d x",
+      "range": {
+        "startLine": 612,
+        "startChar": 27,
+        "endLine": 612,
+        "endChar": 31
+      },
+      "revId": "d120949b525d30a2529700edf751595161011ca6",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
