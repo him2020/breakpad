@@ -87,6 +87,30 @@
       },
       "revId": "d120949b525d30a2529700edf751595161011ca6",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "416eb3bd_0a4654c5",
+        "filename": "src/tools/mac/upload_system_symbols/upload_system_symbols.go",
+        "patchSetId": 1
+      },
+      "lineNbr": 612,
+      "author": {
+        "id": 1171114
+      },
+      "writtenOn": "2025-05-09T21:41:47Z",
+      "side": 1,
+      "message": "\u003e For directories, x is search permission\nTIL!",
+      "parentUuid": "b1ca69b5_5a17d393",
+      "range": {
+        "startLine": 612,
+        "startChar": 27,
+        "endLine": 612,
+        "endChar": 31
+      },
+      "revId": "d120949b525d30a2529700edf751595161011ca6",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
