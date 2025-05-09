@@ -63,6 +63,30 @@
       },
       "revId": "d120949b525d30a2529700edf751595161011ca6",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b1ca69b5_5a17d393",
+        "filename": "src/tools/mac/upload_system_symbols/upload_system_symbols.go",
+        "patchSetId": 1
+      },
+      "lineNbr": 612,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2025-05-09T21:38:36Z",
+      "side": 1,
+      "message": "\u003e Changed to 644\n\n`0644`’s a bad mode for a directory. \n\nFor directories, x is search permission. That permits access to look for files in the directory. Contrast with r, which lets you read (list files in) the directory. \n\nx without r can make sense on a directory, but r without x never makes sense.\n\n(Try it!)",
+      "parentUuid": "a27b8f36_c7351d16",
+      "range": {
+        "startLine": 612,
+        "startChar": 27,
+        "endLine": 612,
+        "endChar": 31
+      },
+      "revId": "d120949b525d30a2529700edf751595161011ca6",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
