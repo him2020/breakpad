@@ -187,8 +187,12 @@ typename ElfClass::Addr GetLoadingAddress(
   // normally be zero.
   for (int i = 0; i < nheader; ++i) {
     const Phdr& header = program_headers[i];
-    if (header.p_type == PT_LOAD)
-      return header.p_vaddr;
+    if (header.p_type == PT_LOAD && header.p_flags == (PF_X | PF_R)) {
+      // 16KB-aligned ELF works on 4KB page size on modern Android
+      if (header.p_align == 0x4000)
+        return PageAllocator::Align(header.p_vaddr, 0x1000);
+      return PageAllocator::Align(header.p_vaddr, header.p_align);
+    }
   }
   return 0;
 }

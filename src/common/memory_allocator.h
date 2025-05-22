@@ -71,6 +71,14 @@ class PageAllocator {
     FreeAll();
   }
 
+  // Align `offset` to the closest properly aligned value. `alignment` must
+  // be positive and a power of two.
+  template <typename T>
+  static T Align(T offset, size_t alignment) {
+    assert(alignment > 0 && ((alignment - 1) & alignment) == 0);
+    return offset & ~(alignment - 1);
+  }
+
   // Rounds up `offset` to the closest properly aligned value. `alignment` must
   // be positive and a power of two.
   template <typename T>
