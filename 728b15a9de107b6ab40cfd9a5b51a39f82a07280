@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f26c64c0_1c71be94",
+        "filename": "src/common/linux/dump_symbols.cc",
+        "patchSetId": 2
+      },
+      "lineNbr": 191,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2025-05-22T18:42:19Z",
+      "side": 1,
+      "message": "this file is not specific to Android.  you cannot encode assumptions for one target here.  i question whether it makes sense at all to do this -- if the Linux ELF loader doesn\u0027t do this, then we shouldn\u0027t either.",
+      "revId": "728b15a9de107b6ab40cfd9a5b51a39f82a07280",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8d69eee0_369fa6a6",
+        "filename": "src/common/linux/dump_symbols.cc",
+        "patchSetId": 2
+      },
+      "lineNbr": 193,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2025-05-22T18:42:19Z",
+      "side": 1,
+      "message": "https://chromium-review.googlesource.com/c/breakpad/breakpad/+/6333238 is adding helpers for this",
+      "revId": "728b15a9de107b6ab40cfd9a5b51a39f82a07280",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
