@@ -20,6 +20,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "b7147f13_2bb2ea26",
+        "filename": "src/common/linux/dump_symbols.cc",
+        "patchSetId": 2
+      },
+      "lineNbr": 191,
+      "author": {
+        "id": 1388596
+      },
+      "writtenOn": "2025-05-22T23:13:42Z",
+      "side": 1,
+      "message": "do you have any suggestion here? Since AOSP added its 4 KiB/16 KiB compatibility mode last year[0], dump_syms has been getting tripped up by the mixed page-size assumptions。\n\n[0] https://cs.android.com/android/platform/superproject/main/+/main:bionic/linker/linker_phdr.cpp;l\u003d185-192?q\u003d%2Flinker_phdr.cpp",
+      "parentUuid": "f26c64c0_1c71be94",
+      "revId": "728b15a9de107b6ab40cfd9a5b51a39f82a07280",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "8d69eee0_369fa6a6",
         "filename": "src/common/linux/dump_symbols.cc",
         "patchSetId": 2
@@ -31,6 +49,24 @@
       "writtenOn": "2025-05-22T18:42:19Z",
       "side": 1,
       "message": "https://chromium-review.googlesource.com/c/breakpad/breakpad/+/6333238 is adding helpers for this",
+      "revId": "728b15a9de107b6ab40cfd9a5b51a39f82a07280",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b10e2365_f2181f15",
+        "filename": "src/common/linux/dump_symbols.cc",
+        "patchSetId": 2
+      },
+      "lineNbr": 193,
+      "author": {
+        "id": 1388596
+      },
+      "writtenOn": "2025-05-22T23:13:42Z",
+      "side": 1,
+      "message": "Thanks, add a new align function in  PageAllocator and use it here.",
+      "parentUuid": "8d69eee0_369fa6a6",
       "revId": "728b15a9de107b6ab40cfd9a5b51a39f82a07280",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
