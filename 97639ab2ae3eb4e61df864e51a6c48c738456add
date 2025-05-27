@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "56e18f56_1d2efb96",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1172779
+      },
+      "writtenOn": "2025-05-27T19:13:37Z",
+      "side": 1,
+      "message": "Why would this be inaccurate? The first LOAD segment is part of the module, even if it\u0027s not executable.",
+      "range": {
+        "startLine": 10,
+        "startChar": 17,
+        "endLine": 11,
+        "endChar": 33
+      },
+      "revId": "97639ab2ae3eb4e61df864e51a6c48c738456add",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
