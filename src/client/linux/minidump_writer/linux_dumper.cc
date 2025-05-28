@@ -596,7 +596,14 @@ bool LinuxDumper::EnumerateMappings() {
           // lld's output (see crbug.com/716484).
           if (name && !mappings_.empty()) {
             MappingInfo* module = mappings_.back();
-            if ((start_addr == module->start_addr + module->size) &&
+            size_t padding_size = 0;
+            if (my_strlen(module->name) == 0 && mappings_.size() >= 2) {
+              // If the previous mapping has an empty name, then we need to
+              // store the padding size and look at the mapping before that one.
+              padding_size = module->size;
+              module = mappings_[mappings_.size() - 2];
+            }
+            if ((start_addr == module->start_addr + module->size + padding_size) &&
                 (my_strlen(name) == my_strlen(module->name)) &&
                 (my_strncmp(name, module->name, my_strlen(name)) == 0) &&
                 ((exec == module->exec) || (!module->exec && exec))) {
