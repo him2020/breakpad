@@ -46,6 +46,30 @@
       },
       "revId": "97639ab2ae3eb4e61df864e51a6c48c738456add",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d17a5cad_b768a3c1",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1388596
+      },
+      "writtenOn": "2025-05-28T23:10:49Z",
+      "side": 1,
+      "message": "https://chromium-review.googlesource.com/c/breakpad/breakpad/+/6599133 should address the above issue.",
+      "parentUuid": "7d628513_c7924eb0",
+      "range": {
+        "startLine": 10,
+        "startChar": 17,
+        "endLine": 11,
+        "endChar": 33
+      },
+      "revId": "97639ab2ae3eb4e61df864e51a6c48c738456add",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
