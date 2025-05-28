@@ -22,6 +22,30 @@
       },
       "revId": "97639ab2ae3eb4e61df864e51a6c48c738456add",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7d628513_c7924eb0",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1388596
+      },
+      "writtenOn": "2025-05-28T22:20:52Z",
+      "side": 1,
+      "message": "thanks for the clue. I mis-understand the code here. #513610 actually handled the issue I willing to fix(\"Merge exec and non-exec segments while merging executable bit\"), but the padding segment in 16K/4K compatible mode breaks it. e.g:\n\n```\n7a6df00000-7a6df33000 r--p 00000000 fe:2c 3146085                        \u003clibfoo.so\u003e\n7a6df33000-7a6df36000 ---p 00000000 00:00 0\n7a6df36000-7a6dfb1000 r-xp 00032000 fe:2c 3146085                        \u003clibfoo.so\u003e\n7a6dfb1000-7a6dfb4000 ---p 00000000 00:00 0\n7a6dfb4000-7a6dfb6000 r--p 000ac000 fe:2c 3146085                        \u003clibfoo.so\u003e\n7a6dfb6000-7a6dfb9000 ---p 00000000 00:00 0\n7a6dfb9000-7a6dfba000 rw-p 000ad000 fe:2c 3146085                        \u003clibfoo.so\u003e\n7a6dfba000-7a6dfbd000 rw-p 00000000 00:00 0                              [anon:.bss]",
+      "parentUuid": "56e18f56_1d2efb96",
+      "range": {
+        "startLine": 10,
+        "startChar": 17,
+        "endLine": 11,
+        "endChar": 33
+      },
+      "revId": "97639ab2ae3eb4e61df864e51a6c48c738456add",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
