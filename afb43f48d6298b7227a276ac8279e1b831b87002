@@ -1,0 +1,62 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fc821671_79f575cc",
+        "filename": "src/client/linux/minidump_writer/linux_dumper.cc",
+        "patchSetId": 1
+      },
+      "lineNbr": 600,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2025-05-29T02:48:56Z",
+      "side": 1,
+      "message": "don\u0027t compute the string length just to see if it\u0027s an empty string",
+      "range": {
+        "startLine": 600,
+        "startChar": 16,
+        "endLine": 600,
+        "endChar": 44
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "2ab87e01_f3450daa",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "src/client/linux/minidump_writer/linux_dumper.cc",
+              "range": {
+                "startLine": 600,
+                "startChar": 0,
+                "endLine": 601,
+                "endChar": 0
+              },
+              "replacement": "            if (module-\u003ename[0] \u003d\u003d \u0027\\0\u0027 \u0026\u0026 mappings_.size() \u003e\u003d 2) {\n"
+            }
+          ]
+        }
+      ],
+      "revId": "afb43f48d6298b7227a276ac8279e1b831b87002",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "098b2ffd_87c4fc1f",
+        "filename": "src/client/linux/minidump_writer/linux_dumper.cc",
+        "patchSetId": 1
+      },
+      "lineNbr": 604,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2025-05-29T02:48:56Z",
+      "side": 1,
+      "message": "this leaves the padded mapping in the vector which means we end up with overlapping mappings\n\nthe referenced code in the commit message suggests the segment is extended which means we\u0027d get a normal mapping, then an extended mapping following it.  so it seems the merging algorithm should extend the last mapping when it hits the padding, not when it hits the mapping after the padding.",
+      "revId": "afb43f48d6298b7227a276ac8279e1b831b87002",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
