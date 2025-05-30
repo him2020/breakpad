@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "85de8d39_ba4ef23f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2025-05-30T03:30:55Z",
+      "side": 1,
+      "message": "unittests ?",
+      "revId": "4363de31495a8784cf2f680fda1a41cd71cf4a33",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "770cbae2_b6c7a3a5",
+        "filename": "src/client/linux/minidump_writer/linux_dumper.cc",
+        "patchSetId": 2
+      },
+      "lineNbr": 582,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2025-05-30T03:30:55Z",
+      "side": 1,
+      "message": "use my_memcmp instead",
+      "range": {
+        "startLine": 581,
+        "startChar": 0,
+        "endLine": 582,
+        "endChar": 76
+      },
+      "revId": "4363de31495a8784cf2f680fda1a41cd71cf4a33",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

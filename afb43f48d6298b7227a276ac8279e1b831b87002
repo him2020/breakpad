@@ -99,6 +99,24 @@
       "parentUuid": "098b2ffd_87c4fc1f",
       "revId": "afb43f48d6298b7227a276ac8279e1b831b87002",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "abd93512_d01a91c0",
+        "filename": "src/client/linux/minidump_writer/linux_dumper.cc",
+        "patchSetId": 1
+      },
+      "lineNbr": 604,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2025-05-30T03:30:55Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "e080c65d_801270ec",
+      "revId": "afb43f48d6298b7227a276ac8279e1b831b87002",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
