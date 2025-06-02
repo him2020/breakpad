@@ -193,3 +193,102 @@ TEST(LinuxCoreDumperTest, VerifyExceptionDetails) {
   const std::vector<uint64_t> info(dumper.crash_exception_info());
   EXPECT_EQ(2U, info.size());
 }
+
+class MapsTestableLinuxDumper : public LinuxCoreDumper {
+ public:
+  const char* procfs_path_;
+  MapsTestableLinuxDumper(pid_t pid,
+                          const char* core_path,
+                          const char* procfs_path)
+      : LinuxCoreDumper(pid, core_path, procfs_path),
+        procfs_path_(procfs_path) {}
+
+  using LinuxDumper::EnumerateMappings;
+
+  bool BuildProcPath(char* path, pid_t pid, const char* node) const override {
+    strncpy(path, this->procfs_path_,
+            strnlen(this->procfs_path_, NAME_MAX - 1));
+    path[NAME_MAX - 1] = '\0';
+    return true;
+  }
+};
+
+TEST(LinuxCoreDumperTest, EnumerateMappings) {
+  const char proc_maps_content[] =
+      "00000000-00000001 r--p 00000000 00:00 0    /app/libfoo.so\n"
+      "00000002-00000004 r-xp 00000000 00:00 0    /app/libfoo.so\n"
+      "00000004-00000005 r--p 00000000 00:00 0    /app/libfoo.so\n"
+      "00000005-00000006 rw-p 00000000 00:00 0    /app/libfoo.so\n"
+      "00000006-00000007 rw-p 00000000 00:00 0    [anno]\n";
+
+  char temp_file_name[] = "/tmp/proc_maps_XXXXXX";
+  int temp_fd = mkstemp(temp_file_name);
+  ASSERT_NE(temp_fd, -1);
+  write(temp_fd, proc_maps_content, strlen(proc_maps_content));
+  close(temp_fd);
+
+  MapsTestableLinuxDumper dumper(getpid(), "core_file", temp_file_name);
+
+  EXPECT_TRUE(dumper.EnumerateMappings());
+  EXPECT_EQ(4U, dumper.mappings().size());
+  EXPECT_FALSE(dumper.mappings()[0]->exec);
+  EXPECT_EQ(1U, dumper.mappings()[0]->size);
+
+  remove(temp_file_name);
+}
+
+TEST(LinuxCoreDumperTest, EnumerateMappings_merge) {
+  const char proc_maps_content[] =
+      "00000000-00000001 r--p 00000000 00:00 0    /app/libfoo.so\n"
+      "00000001-00000002 r-xp 00000000 00:00 0    /app/libfoo.so\n"
+      "00000002-00000003 r--p 00000000 00:00 0    /app/libfoo.so\n"
+      "00000003-00000004 rw-p 00000000 00:00 0    /app/libfoo.so\n"
+      "00000004-00000005 rw-p 00000000 00:00 0    [anno]\n";
+
+  char temp_file_name[] = "/tmp/proc_maps_XXXXXX";
+  int temp_fd = mkstemp(temp_file_name);
+  ASSERT_NE(temp_fd, -1);
+  write(temp_fd, proc_maps_content, strlen(proc_maps_content));
+  close(temp_fd);
+
+  MapsTestableLinuxDumper dumper(getpid(), "core_file", temp_file_name);
+
+  EXPECT_TRUE(dumper.EnumerateMappings());
+  EXPECT_EQ(3U, dumper.mappings().size());
+  EXPECT_TRUE(dumper.mappings()[0]->exec);
+  // merged #1 and #2 in proc_maps_content
+  EXPECT_EQ(2U, dumper.mappings()[0]->size);
+
+  remove(temp_file_name);
+}
+
+TEST(LinuxCoreDumperTest, EnumerateMappings_16K_padding) {
+  const char proc_maps_content[] =
+      "00000000-00000001 r--p 00000000 00:00 0    /app/libfoo.so\n"
+      "00000001-00000002 ---p 00000000 00:00 0    \n"
+      "00000002-00000003 r-xp 00000000 00:00 0    /app/libfoo.so\n"
+      "00000003-00000004 ---p 00000000 00:00 0    \n"
+      "00000004-00000005 r--p 00000000 00:00 0    /app/libfoo.so\n"
+      "00000005-00000006 ---p 00000000 00:00 0    \n"
+      "00000006-00000007 rw-p 00000000 00:00 0    /app/libfoo.so\n"
+      "00000007-00000008 rw-p 00000000 00:00 0    [anno]\n";
+
+  char temp_file_name[] = "/tmp/proc_maps_XXXXXX";
+  int temp_fd = mkstemp(temp_file_name);
+  ASSERT_NE(temp_fd, -1);
+  write(temp_fd, proc_maps_content, strlen(proc_maps_content));
+  close(temp_fd);
+
+  MapsTestableLinuxDumper dumper(getpid(), "core_file", temp_file_name);
+
+  EXPECT_TRUE(dumper.EnumerateMappings());
+  EXPECT_EQ(3U, dumper.mappings().size());
+
+  EXPECT_STREQ("/app/libfoo.so", dumper.mappings()[0]->name);
+  EXPECT_TRUE(dumper.mappings()[0]->exec);
+  EXPECT_FALSE(dumper.mappings()[2]->exec);
+  // merged #[1-4] in proc_maps_content
+  EXPECT_EQ(4U, dumper.mappings()[0]->size);
+
+  remove(temp_file_name);
+}
