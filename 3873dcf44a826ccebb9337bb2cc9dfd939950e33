@@ -16,6 +16,24 @@
       "message": "i don\u0027t think you need this class anymore",
       "revId": "3873dcf44a826ccebb9337bb2cc9dfd939950e33",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "992deb09_d697e8db",
+        "filename": "src/client/linux/minidump_writer/linux_core_dumper_unittest.cc",
+        "patchSetId": 5
+      },
+      "lineNbr": 199,
+      "author": {
+        "id": 1388596
+      },
+      "writtenOn": "2025-06-03T06:14:55Z",
+      "side": 1,
+      "message": "remove the BuildProcPath override in V6, but still need this class to bypass the `protect` access specifier on function `EnumerateMappings.",
+      "parentUuid": "9f175195_330823b2",
+      "revId": "3873dcf44a826ccebb9337bb2cc9dfd939950e33",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
