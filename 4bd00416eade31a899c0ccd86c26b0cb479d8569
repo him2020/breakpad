@@ -18,6 +18,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "cad6cf7d_c4a84900",
+        "filename": "src/client/linux/minidump_writer/linux_core_dumper_unittest.cc",
+        "patchSetId": 4
+      },
+      "lineNbr": 197,
+      "author": {
+        "id": 1388596
+      },
+      "writtenOn": "2025-06-03T05:30:08Z",
+      "side": 1,
+      "message": "thanks for the suggestions, addressed them in V5.",
+      "parentUuid": "d6db41cd_a3a33cd6",
+      "revId": "4bd00416eade31a899c0ccd86c26b0cb479d8569",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "ede66df7_71d931f2",
@@ -31,6 +49,24 @@
       "writtenOn": "2025-06-03T04:39:59Z",
       "side": 1,
       "message": "use WriteFile from src/common/tests/file_utils.h to initialize content",
+      "revId": "4bd00416eade31a899c0ccd86c26b0cb479d8569",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6ada3f5d_957d067f",
+        "filename": "src/client/linux/minidump_writer/linux_core_dumper_unittest.cc",
+        "patchSetId": 4
+      },
+      "lineNbr": 227,
+      "author": {
+        "id": 1388596
+      },
+      "writtenOn": "2025-06-03T05:30:08Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ede66df7_71d931f2",
       "revId": "4bd00416eade31a899c0ccd86c26b0cb479d8569",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
