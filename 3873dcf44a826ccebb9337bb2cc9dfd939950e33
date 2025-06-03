@@ -70,6 +70,24 @@
       "parentUuid": "6192aa33_a4f2875f",
       "revId": "3873dcf44a826ccebb9337bb2cc9dfd939950e33",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "710eae57_af511d47",
+        "filename": "src/client/linux/minidump_writer/linux_core_dumper_unittest.cc",
+        "patchSetId": 5
+      },
+      "lineNbr": 199,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2025-06-03T14:42:49Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "97b3bd64_a9d88804",
+      "revId": "3873dcf44a826ccebb9337bb2cc9dfd939950e33",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

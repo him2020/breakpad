@@ -1,0 +1,90 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bb2e14e0_4da7afc4",
+        "filename": "src/client/linux/minidump_writer/linux_core_dumper_unittest.cc",
+        "patchSetId": 8
+      },
+      "lineNbr": 224,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2025-06-03T14:42:49Z",
+      "side": 1,
+      "message": "can we add a test for adjacent mappings that don\u0027t get merged ?  i think you just need a diff filename.",
+      "revId": "c4c6c52153dddbfb15f096b50245796ca5eca9f3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b12334b5_e3ec97af",
+        "filename": "src/client/linux/minidump_writer/linux_core_dumper_unittest.cc",
+        "patchSetId": 8
+      },
+      "lineNbr": 272,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2025-06-03T14:42:49Z",
+      "side": 1,
+      "message": "please add trailing newline to files",
+      "fixSuggestions": [
+        {
+          "fixId": "a2f07868_ab4b841e",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "src/client/linux/minidump_writer/linux_core_dumper_unittest.cc",
+              "range": {
+                "startLine": 272,
+                "startChar": 0,
+                "endLine": 273,
+                "endChar": 0
+              },
+              "replacement": "}  // namespace google_breakpad\n"
+            }
+          ]
+        }
+      ],
+      "revId": "c4c6c52153dddbfb15f096b50245796ca5eca9f3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8465ef20_19eaa95d",
+        "filename": "src/client/linux/minidump_writer/linux_dumper.h",
+        "patchSetId": 8
+      },
+      "lineNbr": 56,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2025-06-03T14:42:49Z",
+      "side": 1,
+      "message": "hrm i had not considered this part.  i know gtest_prod.h is lightweight, but i don\u0027t think we want to add a dep on it.\n\nhow about this terrible idea:\n\n```\n#ifdef BREAKPAD_GOOGLETEST_INCLUDES_H__\n  FRIEND_TEST....\n#endif\n```",
+      "revId": "c4c6c52153dddbfb15f096b50245796ca5eca9f3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bc369c2b_4d7a9909",
+        "filename": "src/common/tests/gtest_prod.h",
+        "patchSetId": 8
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2025-06-03T14:42:49Z",
+      "side": 1,
+      "message": "we already bundle all of googletest, so you don\u0027t need to commit it\n\nsee how Makefile.am refers to src/testing/googletest/include/gtest/gtest_prod.h\n\nand how breakpad_googletest_includes.h will include it (by way of gtest/gtest.h)\n\nas for the install-for-prod part, see comment thread above",
+      "revId": "c4c6c52153dddbfb15f096b50245796ca5eca9f3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
