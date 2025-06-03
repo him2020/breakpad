@@ -53,6 +53,7 @@
 #include "client/linux/dump_writer_common/thread_info.h"
 #include "common/linux/file_id.h"
 #include "common/memory_allocator.h"
+#include "common/tests/gtest_prod.h"
 #include "google_breakpad/common/minidump_format.h"
 
 namespace google_breakpad {
@@ -320,6 +321,10 @@ class LinuxDumper {
   // generation.
   void LatePostprocessMappings();
 #endif  // __ANDROID__
+
+  FRIEND_TEST(LinuxCoreDumperTest, EnumerateMappings);
+  FRIEND_TEST(LinuxCoreDumperTest, EnumerateMappings_merge);
+  FRIEND_TEST(LinuxCoreDumperTest, EnumerateMappings_16K_padding);
 };
 
 }  // namespace google_breakpad

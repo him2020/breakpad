@@ -572,6 +572,7 @@ src_client_linux_linux_client_unittest_shlib_SOURCES = \
 	src/common/tests/auto_tempdir.h \
 	src/common/tests/file_utils.cc \
 	src/common/tests/file_utils.h \
+	src/common/tests/gtest_prod.h \
 	src/processor/basic_code_modules.cc \
 	src/processor/convert_old_arm64_context.cc \
 	src/processor/dump_context.cc \
