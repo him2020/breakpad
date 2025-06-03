@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "290c8142_4aa66333",
+        "filename": "src/client/linux/minidump_writer/linux_core_dumper_unittest.cc",
+        "patchSetId": 9
+      },
+      "lineNbr": 224,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2025-06-03T16:55:50Z",
+      "side": 1,
+      "message": "make it a sep test.  smaller/targeted unittests help when something goes wrong and we don\u0027t have to dive in to figure out which one.",
+      "revId": "6a8ca39da24c0762cdf12708815a9e01c93c9f9a",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
