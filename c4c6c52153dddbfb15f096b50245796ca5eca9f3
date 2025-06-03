@@ -18,6 +18,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f2748444_b7a2b6dc",
+        "filename": "src/client/linux/minidump_writer/linux_core_dumper_unittest.cc",
+        "patchSetId": 8
+      },
+      "lineNbr": 224,
+      "author": {
+        "id": 1388596
+      },
+      "writtenOn": "2025-06-03T16:37:25Z",
+      "side": 1,
+      "message": "sure thing",
+      "parentUuid": "bb2e14e0_4da7afc4",
+      "revId": "c4c6c52153dddbfb15f096b50245796ca5eca9f3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "b12334b5_e3ec97af",
@@ -53,6 +71,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "59cd9e63_fe9c22f2",
+        "filename": "src/client/linux/minidump_writer/linux_core_dumper_unittest.cc",
+        "patchSetId": 8
+      },
+      "lineNbr": 272,
+      "author": {
+        "id": 1388596
+      },
+      "writtenOn": "2025-06-03T16:37:25Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b12334b5_e3ec97af",
+      "revId": "c4c6c52153dddbfb15f096b50245796ca5eca9f3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "8465ef20_19eaa95d",
@@ -70,6 +106,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "8e017c6f_5e156176",
+        "filename": "src/client/linux/minidump_writer/linux_dumper.h",
+        "patchSetId": 8
+      },
+      "lineNbr": 56,
+      "author": {
+        "id": 1388596
+      },
+      "writtenOn": "2025-06-03T16:37:25Z",
+      "side": 1,
+      "message": "looks a like bit tricky, but it perfectly meets our need. thanks for the tip.",
+      "parentUuid": "8465ef20_19eaa95d",
+      "revId": "c4c6c52153dddbfb15f096b50245796ca5eca9f3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "bc369c2b_4d7a9909",
@@ -83,6 +137,24 @@
       "writtenOn": "2025-06-03T14:42:49Z",
       "side": 1,
       "message": "we already bundle all of googletest, so you don\u0027t need to commit it\n\nsee how Makefile.am refers to src/testing/googletest/include/gtest/gtest_prod.h\n\nand how breakpad_googletest_includes.h will include it (by way of gtest/gtest.h)\n\nas for the install-for-prod part, see comment thread above",
+      "revId": "c4c6c52153dddbfb15f096b50245796ca5eca9f3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f7be687b_5cc8c8e9",
+        "filename": "src/common/tests/gtest_prod.h",
+        "patchSetId": 8
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1388596
+      },
+      "writtenOn": "2025-06-03T16:37:25Z",
+      "side": 1,
+      "message": "Thank you so much for the detailed review and suggestions. address all the suggestions in V9.",
+      "parentUuid": "bc369c2b_4d7a9909",
       "revId": "c4c6c52153dddbfb15f096b50245796ca5eca9f3",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
