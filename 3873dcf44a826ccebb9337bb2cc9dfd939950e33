@@ -34,6 +34,24 @@
       "parentUuid": "9f175195_330823b2",
       "revId": "3873dcf44a826ccebb9337bb2cc9dfd939950e33",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6192aa33_a4f2875f",
+        "filename": "src/client/linux/minidump_writer/linux_core_dumper_unittest.cc",
+        "patchSetId": 5
+      },
+      "lineNbr": 199,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2025-06-03T07:43:21Z",
+      "side": 1,
+      "message": "the normal way of doing this is to declare a test fixture and mark classes as friends\n\n```\nclass LinuxCoreDumperTest : public testing::Test {\n  ...\n};\n\nTEST_F(LinuxCoreDumperTest, EnumerateMappings) {\n  ...\n```\n\nthen in the dumper classes, declare LinuxCoreDumperTest as a friend.\n\nyou could also move the temp_dir to the LinuxCoreDumperTest class as a protected member so you don\u0027t have to declare it in each test.",
+      "parentUuid": "992deb09_d697e8db",
+      "revId": "3873dcf44a826ccebb9337bb2cc9dfd939950e33",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }

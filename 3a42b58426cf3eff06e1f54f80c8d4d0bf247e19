@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c960de99_e0b4c8e2",
+        "filename": "src/client/linux/minidump_writer/linux_core_dumper_unittest.cc",
+        "patchSetId": 7
+      },
+      "lineNbr": 221,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2025-06-03T07:43:21Z",
+      "side": 1,
+      "message": "i would hardcode the pid as 0 rather than rely on the current actual pid",
+      "revId": "3a42b58426cf3eff06e1f54f80c8d4d0bf247e19",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
