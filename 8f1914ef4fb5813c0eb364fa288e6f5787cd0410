@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a564654b_c8d1605d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1001934
+      },
+      "writtenOn": "2025-06-10T01:46:27Z",
+      "side": 1,
+      "message": "https://autoroll.skia.org/r/breakpad-chromium-autoroll should take care of the DEPS rolling.",
+      "revId": "8f1914ef4fb5813c0eb364fa288e6f5787cd0410",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
