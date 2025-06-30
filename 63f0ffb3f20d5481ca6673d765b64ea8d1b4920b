@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "89fae3ec_81220fab",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1161379
+      },
+      "writtenOn": "2025-06-30T03:22:10Z",
+      "side": 1,
+      "message": "Use http://b/40263312 as tracking bug for include fix.",
+      "revId": "63f0ffb3f20d5481ca6673d765b64ea8d1b4920b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "386656cf_aa359c48",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1161379
+      },
+      "writtenOn": "2025-06-30T03:22:10Z",
+      "side": 1,
+      "message": "LGTM, but I don\u0027t have permission to submit.",
+      "revId": "63f0ffb3f20d5481ca6673d765b64ea8d1b4920b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
