@@ -29,6 +29,8 @@
 #ifndef CLIENT_LINUX_MINIDUMP_WRITER_PE_FILE_H_
 #define CLIENT_LINUX_MINIDUMP_WRITER_PE_FILE_H_
 
+#include <cstddef>
+
 #include "client/linux/minidump_writer/pe_structs.h"
 
 namespace google_breakpad {
@@ -62,7 +64,7 @@ class PEFile {
   template <class TStruct>
   static const TStruct* TryReadStruct(const void* base,
                                       const DWORD position,
-                                      const size_t file_size) {
+                                      const std::size_t file_size) {
     if (position + sizeof(TStruct) >= file_size){
       return nullptr;
     }
