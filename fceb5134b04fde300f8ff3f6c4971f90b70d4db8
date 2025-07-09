@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "57e3eb79_87b1b690",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1131115
+      },
+      "writtenOn": "2025-07-09T16:51:24Z",
+      "side": 1,
+      "message": "It looks like I don\u0027t have permissions to approve. Adding Mark.",
+      "revId": "fceb5134b04fde300f8ff3f6c4971f90b70d4db8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
