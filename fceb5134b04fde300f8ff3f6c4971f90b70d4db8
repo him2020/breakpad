@@ -1,6 +1,29 @@
 {
   "comments": [
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "28d810b4_48dd278c",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2025-07-09T17:57:45Z",
+      "side": 1,
+      "message": "My understanding of this change (based on examining the code and how you’re modifying it) is that it’s intended to make Breakpad tools such as dump_syms built for and running on win-arm64 be able to handle win-x86_64 PE images properly.\n\nThe change description should make this much clearer. (It would have saved me a half hour of confusion.)\n\nIf you had another idea, please say so, in order to inform the conversation so that we might figure out the correct formulation.",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 10,
+        "endChar": 39
+      },
+      "revId": "fceb5134b04fde300f8ff3f6c4971f90b70d4db8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "57e3eb79_87b1b690",
@@ -14,6 +37,149 @@
       "writtenOn": "2025-07-09T16:51:24Z",
       "side": 1,
       "message": "It looks like I don\u0027t have permissions to approve. Adding Mark.",
+      "revId": "fceb5134b04fde300f8ff3f6c4971f90b70d4db8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4b5b9a62_4dd8e108",
+        "filename": "src/common/windows/pe_util.cc",
+        "patchSetId": 1
+      },
+      "lineNbr": 248,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2025-07-09T17:57:45Z",
+      "side": 1,
+      "message": "This whole function is very x86_64-centric. I don’t think we’d ever want any of this to run for an arm64 PE image. Is anything to protect against that in place?\n\n(`img-\u003eFileHeader-\u003eFileHeader.Machine \u003d\u003d IMAGE_FILE_MACHINE_AMD64` as opposed to `IMAGE_FILE_MACHINE_ARM64`.)",
+      "revId": "fceb5134b04fde300f8ff3f6c4971f90b70d4db8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8dfa2ac6_457b9e5f",
+        "filename": "src/common/windows/pe_util.cc",
+        "patchSetId": 1
+      },
+      "lineNbr": 284,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2025-07-09T17:57:45Z",
+      "side": 1,
+      "message": "Assuming, per my previous comment, that we’ll only enter this function while handling an x86_64 PE image:\n\nThis isn’t correct. In an x86_64 PE image, `funcs` (what you find at `IMAGE_OPTIONAL_HEADER64::DataDirectory[IMAGE_DIRECTORY_ENTRY_EXCEPTION]`) is `IMAGE_AMD64_RUNTIME_FUNCTION_ENTRY[]`. Contrast arm64 PE images, where it’s `IMAGE_ARM64_RUNTIME_FUNCTION_ENTRY[]`.\n\n`IMAGE_RUNTIME_FUNCTION_ENTRY` is dependent on the architecture of the code that’s being built: on x86_64, it’s be `IMAGE_AMD64_RUNTIME_FUNCTION_ENTRY`, and on arm64, it’s `IMAGE_ARM64_RUNTIME_FUNCTION_ENTRY`.\n\nA tool that needs to handle cross-architecture PE images has no business using `IMAGE_RUNTIME_FUNCTION_ENTRY` at all. It must use the correct type for the PE image that it’s handling, which may not be the correct type for its own architecture.",
+      "revId": "fceb5134b04fde300f8ff3f6c4971f90b70d4db8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5668afbd_50e7721f",
+        "filename": "src/common/windows/pe_util.cc",
+        "patchSetId": 1
+      },
+      "lineNbr": 290,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2025-07-09T17:57:45Z",
+      "side": 1,
+      "message": "Is this equally valid for all architectures? Is it even correct for x86_64? (Seems a little fishy.)",
+      "revId": "fceb5134b04fde300f8ff3f6c4971f90b70d4db8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "daaa26bc_0dcf8450",
+        "filename": "src/common/windows/pe_util.cc",
+        "patchSetId": 1
+      },
+      "lineNbr": 302,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2025-07-09T17:57:45Z",
+      "side": 1,
+      "message": "Rather than repeat this 3 times in the same file, you would refactor this into a common helper that does the right thing according to the inputs that you provide.",
+      "range": {
+        "startLine": 298,
+        "startChar": 0,
+        "endLine": 302,
+        "endChar": 6
+      },
+      "revId": "fceb5134b04fde300f8ff3f6c4971f90b70d4db8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d9fd1af4_1b339b5d",
+        "filename": "src/common/windows/pe_util.cc",
+        "patchSetId": 1
+      },
+      "lineNbr": 384,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2025-07-09T17:57:45Z",
+      "side": 1,
+      "message": "This entire block is incredibly x86_64-specific.\n\nIn addition to obvious tells (“// minimal stack size is 8 for RIP”, `UWOP_SAVE_XMM`, and more), the unwind info formats are completely different for x86_64 and arm64.\n\nhttps://learn.microsoft.com/en-us/cpp/build/exception-handling-x64\nhttps://learn.microsoft.com/en-us/cpp/build/arm64-exception-handling",
+      "range": {
+        "startLine": 311,
+        "startChar": 0,
+        "endLine": 384,
+        "endChar": 26
+      },
+      "revId": "fceb5134b04fde300f8ff3f6c4971f90b70d4db8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "741b76bc_7187110e",
+        "filename": "src/common/windows/pe_util.cc",
+        "patchSetId": 1
+      },
+      "lineNbr": 388,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2025-07-09T17:57:45Z",
+      "side": 1,
+      "message": "This tells me that you somehow do intend for this to work on arm64 PE images, but that can’t possibly be right. None of this function will actually work on arm64 PE images.",
+      "range": {
+        "startLine": 387,
+        "startChar": 0,
+        "endLine": 388,
+        "endChar": 50
+      },
+      "revId": "fceb5134b04fde300f8ff3f6c4971f90b70d4db8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8ae71947_78bc0510",
+        "filename": "src/common/windows/pe_util.cc",
+        "patchSetId": 1
+      },
+      "lineNbr": 398,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2025-07-09T17:57:45Z",
+      "side": 1,
+      "message": "This is also x86_64-specific, of course.",
+      "range": {
+        "startLine": 393,
+        "startChar": 0,
+        "endLine": 398,
+        "endChar": 30
+      },
       "revId": "fceb5134b04fde300f8ff3f6c4971f90b70d4db8",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
