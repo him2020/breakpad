@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f26854c3_7fd8f504",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2025-07-09T18:09:48Z",
+      "side": 1,
+      "message": "Retaining Code-Review: -1 from https://chromium-review.googlesource.com/c/6236655#message-e4da245ec3a7b5fcb24084762987d40a302fed6a.",
+      "revId": "b0c4c4e792fa124320f353e7db8563104c2eb388",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
