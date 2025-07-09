@@ -122,6 +122,24 @@
       "parentUuid": "50636dc3_99755dce",
       "revId": "e02016e887300c34cdce3cca22dc0e04c9583969",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "23d4b44c_9948ab1e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2025-07-09T18:08:21Z",
+      "side": 1,
+      "message": "\u003e We use the core breakpad libraries as a cross-platform way to generate a crash dump that we can upload to services such as Sentry.io.\n\nOK, but note again that\n\n\u003e \u003e This is dead code that is hopelessly broken on any modern version of macOS. The Breakpad client for macOS hasn’t worked properly since macOS 10.10, and has never been updated for arm64.\n\nand\n\n\u003e \u003e Modern macOS applications should migrate to the Crashpad client for crash reporting. https://crashpad.chromium.org/.",
+      "parentUuid": "018873da_776661dc",
+      "revId": "e02016e887300c34cdce3cca22dc0e04c9583969",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
