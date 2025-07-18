@@ -237,6 +237,7 @@ check_SCRIPTS = \
 	src/processor/microdump_stackwalk_machine_readable_test \
 	src/processor/minidump_dump_test \
 	src/processor/minidump_stackwalk_test \
+	src/processor/minidump_stackwalk_apple_test \
 	src/processor/minidump_stackwalk_machine_readable_test
 
 endif !DISABLE_PROCESSOR

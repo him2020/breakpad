@@ -33,11 +33,16 @@
 #ifndef PROCESSOR_STACKWALK_COMMON_H__
 #define PROCESSOR_STACKWALK_COMMON_H__
 
+#include <string>
+
 namespace google_breakpad {
 
 class ProcessState;
 class SourceLineResolverInterface;
 
+void PrintProcessStateAppleCrashReport(const ProcessState& process_state,
+                                       std::string hardware,
+                                       std::string version);
 void PrintProcessStateMachineReadable(const ProcessState& process_state);
 void PrintProcessState(const ProcessState& process_state,
                        bool output_stack_contents,

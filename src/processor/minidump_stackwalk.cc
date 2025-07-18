@@ -57,12 +57,17 @@
 
 namespace {
 
+enum OutputMode {
+  OUTPUT_MODE_NORMAL,
+  OUTPUT_MODE_BRIEF,
+  OUTPUT_MODE_MACHINE_READABLE,
+  OUTPUT_MODE_APPLE_CRASH_REPORT,
+};
+
 struct Options {
-  bool machine_readable;
+  OutputMode output_mode;
   bool output_stack_contents;
   bool output_requesting_thread_only;
-  bool brief;
-
   string minidump_file;
   std::vector<string> symbol_paths;
 };
@@ -112,13 +117,36 @@ bool PrintMinidumpProcess(const Options& options) {
     return false;
   }
 
-  if (options.machine_readable) {
-    PrintProcessStateMachineReadable(process_state);
-  } else if (options.brief) {
-    PrintRequestingThreadBrief(process_state);
-  } else {
-    PrintProcessState(process_state, options.output_stack_contents,
-                      options.output_requesting_thread_only, &resolver);
+  switch (options.output_mode) {
+    case OUTPUT_MODE_NORMAL:
+      PrintProcessState(process_state, options.output_stack_contents,
+                        options.output_requesting_thread_only, &resolver);
+      break;
+    case OUTPUT_MODE_MACHINE_READABLE:
+      PrintProcessStateMachineReadable(process_state);
+      break;
+    case OUTPUT_MODE_APPLE_CRASH_REPORT: {
+      std::string build_string = dump.GetMiscInfo()->BuildString();
+      std::string hardware;
+      size_t pos = build_string.find("; ");
+      if (pos != std::string::npos) {
+          hardware = build_string.substr(pos + 2);
+      }
+      google_breakpad::MinidumpCrashpadInfo *crashpad_info =
+          dump.GetCrashpadInfo();
+      const std::map<std::string, std::string> simple_annotations =
+          crashpad_info->SimpleAnnotations();
+      auto it = simple_annotations.find("ver");
+      std::string version;
+      if (it != simple_annotations.end()) {
+        version = it->second;
+      }
+      PrintProcessStateAppleCrashReport(process_state, hardware, version);
+    }
+      break;
+    case OUTPUT_MODE_BRIEF:
+      PrintRequestingThreadBrief(process_state);
+      break;
   }
 
   return true;
@@ -134,22 +162,22 @@ static void Usage(int argc, const char *argv[], bool error) {
           "\n"
           "Options:\n"
           "\n"
-          "  -m         Output in machine-readable format\n"
-          "  -s         Output stack contents\n"
-          "  -c         Output thread that causes crash or dump only\n"
-          "  -b         Brief of the thread that causes crash or dump\n",
+          "  -a          Output in Apple Crash Report format\n"
+          "  -m          Output in machine-readable format\n"
+          "  -s          Output stack contents\n"
+          "  -c          Output thread that causes crash or dump only\n"
+          "  -b          Brief of the thread that causes crash or dump\n",
           google_breakpad::BaseName(argv[0]).c_str());
 }
 
 static void SetupOptions(int argc, const char *argv[], Options* options) {
   int ch;
 
-  options->machine_readable = false;
+  options->output_mode = OUTPUT_MODE_NORMAL;
   options->output_stack_contents = false;
   options->output_requesting_thread_only = false;
-  options->brief = false;
 
-  while ((ch = getopt(argc, (char* const*)argv, "bchms")) != -1) {
+  while ((ch = getopt(argc, (char* const*)argv, "abchms")) != -1) {
     switch (ch) {
       case 'h':
         Usage(argc, argv, false);
@@ -157,13 +185,16 @@ static void SetupOptions(int argc, const char *argv[], Options* options) {
         break;
 
       case 'b':
-        options->brief = true;
+        options->output_mode = OUTPUT_MODE_BRIEF;
         break;
       case 'c':
         options->output_requesting_thread_only = true;
         break;
       case 'm':
-        options->machine_readable = true;
+        options->output_mode = OUTPUT_MODE_MACHINE_READABLE;
+        break;
+      case 'a':
+        options->output_mode = OUTPUT_MODE_APPLE_CRASH_REPORT;
         break;
       case 's':
         options->output_stack_contents = true;

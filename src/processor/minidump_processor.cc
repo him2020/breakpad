@@ -112,6 +112,7 @@ ProcessResult MinidumpProcessor::Process(
 
   bool has_process_create_time =
       GetProcessCreateTime(dump, &process_state->process_create_time_);
+  bool has_process_id = GetProcessID(dump, &process_state->process_id_);
 
   bool has_cpu_info = GetCPUInfo(dump, &process_state->system_info_);
   bool has_os_info = GetOSInfo(dump, &process_state->system_info_);
@@ -208,7 +209,8 @@ ProcessResult MinidumpProcessor::Process(
       (threads != nullptr       ? "" : "no ") << "thread list, " <<
       (has_dump_thread          ? "" : "no ") << "dump thread, " <<
       (has_requesting_thread    ? "" : "no ") << "requesting thread, and " <<
-      (has_process_create_time  ? "" : "no ") << "process create time";
+      (has_process_create_time  ? "" : "no ") << "process create time" <<
+      (has_process_id           ? "" : "no ") << "process id";
 
   bool interrupted = false;
   bool found_requesting_thread = false;
@@ -868,6 +870,31 @@ static void CalculateFaultAddressFromInstruction(Minidump* dump,
   }
 }
 #endif // __linux__
+
+// static
+bool MinidumpProcessor::GetProcessID(Minidump* dump, uint32_t* process_id) {
+  assert(dump);
+  assert(process_id);
+
+  *process_id = 0;
+
+  MinidumpMiscInfo* minidump_misc_info = dump->GetMiscInfo();
+  if (!minidump_misc_info) {
+    return false;
+  }
+
+  const MDRawMiscInfo* md_raw_misc_info = minidump_misc_info->misc_info();
+  if (!md_raw_misc_info) {
+    return false;
+  }
+
+  if (!(md_raw_misc_info->flags1 & MD_MISCINFO_FLAGS1_PROCESS_ID)) {
+    return false;
+  }
+
+  *process_id = md_raw_misc_info->process_id;
+  return true;
+}
 
 // static
 string MinidumpProcessor::GetCrashReason(Minidump* dump, uint64_t* address,
