@@ -961,6 +961,10 @@ class MinidumpMiscInfo : public MinidumpStream {
     return valid_ ? &misc_info_ : nullptr;
   }
 
+  string BuildString() const {
+    return build_string_;
+  }
+
   // Print a human-readable representation of the object to stdout.
   void Print();
 
@@ -1210,6 +1214,10 @@ class MinidumpCrashpadInfo : public MinidumpStream {
 
   // Print a human-readable representation of the object to stdout.
   void Print();
+
+  const std::map<std::string, std::string>& SimpleAnnotations() const {
+    return simple_annotations_;
+  }
 
  private:
   friend class Minidump;
