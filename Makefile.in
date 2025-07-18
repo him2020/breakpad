@@ -2357,6 +2357,7 @@ CLEANFILES = $(am__append_16)
 @DISABLE_PROCESSOR_FALSE@	src/processor/microdump_stackwalk_machine_readable_test \
 @DISABLE_PROCESSOR_FALSE@	src/processor/minidump_dump_test \
 @DISABLE_PROCESSOR_FALSE@	src/processor/minidump_stackwalk_test \
+@DISABLE_PROCESSOR_FALSE@	src/processor/minidump_stackwalk_apple_test \
 @DISABLE_PROCESSOR_FALSE@	src/processor/minidump_stackwalk_machine_readable_test
 
 TESTS = $(check_PROGRAMS) $(check_SCRIPTS)
@@ -9288,6 +9289,13 @@ src/processor/minidump_dump_test.log: src/processor/minidump_dump_test
 src/processor/minidump_stackwalk_test.log: src/processor/minidump_stackwalk_test
 	@p='src/processor/minidump_stackwalk_test'; \
 	b='src/processor/minidump_stackwalk_test'; \
+	$(am__check_pre) $(LOG_DRIVER) --test-name "$$f" \
+	--log-file $$b.log --trs-file $$b.trs \
+	$(am__common_driver_flags) $(AM_LOG_DRIVER_FLAGS) $(LOG_DRIVER_FLAGS) -- $(LOG_COMPILE) \
+	"$$tst" $(AM_TESTS_FD_REDIRECT)
+src/processor/minidump_stackwalk_apple_test.log: src/processor/minidump_stackwalk_apple_test
+	@p='src/processor/minidump_stackwalk_apple_test'; \
+	b='src/processor/minidump_stackwalk_apple_test'; \
 	$(am__check_pre) $(LOG_DRIVER) --test-name "$$f" \
 	--log-file $$b.log --trs-file $$b.trs \
 	$(am__common_driver_flags) $(AM_LOG_DRIVER_FLAGS) $(LOG_DRIVER_FLAGS) -- $(LOG_COMPILE) \
