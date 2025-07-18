@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d44aa91a_600508b6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1116294
+      },
+      "writtenOn": "2025-07-18T02:47:49Z",
+      "side": 1,
+      "message": "rohit, you wrote this 10 years ago.\nolivierrobin, you rebased this late last year.\n\nI rebased again, made it pass tests, and added an apple specific tests.\n\nDo we want to land this.  It\u0027s not perfect, but at least it will be landed and not constantly rotting.",
+      "revId": "b75bd39c0cd431c1ff34b7cb65d04ceceb691397",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
