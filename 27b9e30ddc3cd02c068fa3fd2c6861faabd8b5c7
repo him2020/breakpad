@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "87208955_c26831db",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1532397
+      },
+      "writtenOn": "2025-08-26T21:18:46Z",
+      "side": 1,
+      "message": "I took a look at the existing unit tests in dwarf2reader_lineinfo_unittest.cc but\nI\u0027m not quite an expert on manually constructing DWARF 5 Line File Tables.\n\nIf folks know how I can add a test for vendor-defined content description 0x2001\n(DW_LCNT_LLVM_source0 with content form 0x1f (DW_FORM_line_strp), I\u0027d be much\nappreciative.",
+      "revId": "27b9e30ddc3cd02c068fa3fd2c6861faabd8b5c7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
