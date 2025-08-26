@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "b3583669_3c2b5f25",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2025-08-26T23:40:38Z",
+      "side": 1,
+      "message": "this whole repo is breakpad, so labeling it \"breakpad\" is redundant noise",
+      "revId": "27b9e30ddc3cd02c068fa3fd2c6861faabd8b5c7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "87208955_c26831db",
@@ -14,6 +31,57 @@
       "writtenOn": "2025-08-26T21:18:46Z",
       "side": 1,
       "message": "I took a look at the existing unit tests in dwarf2reader_lineinfo_unittest.cc but\nI\u0027m not quite an expert on manually constructing DWARF 5 Line File Tables.\n\nIf folks know how I can add a test for vendor-defined content description 0x2001\n(DW_LCNT_LLVM_source0 with content form 0x1f (DW_FORM_line_strp), I\u0027d be much\nappreciative.",
+      "revId": "27b9e30ddc3cd02c068fa3fd2c6861faabd8b5c7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a2120d3b_d12125fe",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2025-08-26T23:40:38Z",
+      "side": 1,
+      "message": "unittests ?",
+      "revId": "27b9e30ddc3cd02c068fa3fd2c6861faabd8b5c7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "34e8631e_e5df6f53",
+        "filename": "src/common/dwarf/dwarf2reader.cc",
+        "patchSetId": 1
+      },
+      "lineNbr": 107,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2025-08-26T23:40:38Z",
+      "side": 1,
+      "message": "not a new issue, but this really should be guarded against corrupted data.  use memchr instead.",
+      "revId": "27b9e30ddc3cd02c068fa3fd2c6861faabd8b5c7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d8713100_fc89b8f8",
+        "filename": "src/common/dwarf/dwarf2reader.cc",
+        "patchSetId": 1
+      },
+      "lineNbr": 1490,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2025-08-26T23:40:38Z",
+      "side": 1,
+      "message": "oof, we really need to stop doing this.  plenty of people build w/out asserts enabled which means this code continues on.  if we need to abort/fail, then abort/fail.  if it can be handled gracefully, then handle it gracefully.",
       "revId": "27b9e30ddc3cd02c068fa3fd2c6861faabd8b5c7",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
