@@ -20,6 +20,24 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "f4b0337d_1425e3cf",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1532397
+      },
+      "writtenOn": "2025-08-27T01:14:52Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b3583669_3c2b5f25",
+      "revId": "27b9e30ddc3cd02c068fa3fd2c6861faabd8b5c7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "87208955_c26831db",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 1
@@ -54,6 +72,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "09af4dc8_a5a6a0ba",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1532397
+      },
+      "writtenOn": "2025-08-27T01:14:52Z",
+      "side": 1,
+      "message": "The only existing unit tests for this code have an entirely hand-crafted DWARF lineinfo section:\n\nhttps://chromium.googlesource.com/breakpad/breakpad/+/refs/heads/main/src/common/dwarf/dwarf2reader_lineinfo_unittest.cc#59\n\nI admit I\u0027m not intimately familiar with how to hand-craft DWARF, so I\u0027d appreciate any guidance here as to how to write a unit test for this. (I did verify this manually on a previously-failing DWARF file built for iOS, for what it\u0027s worth.)",
+      "parentUuid": "a2120d3b_d12125fe",
+      "revId": "27b9e30ddc3cd02c068fa3fd2c6861faabd8b5c7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "34e8631e_e5df6f53",
         "filename": "src/common/dwarf/dwarf2reader.cc",
         "patchSetId": 1
@@ -65,6 +101,24 @@
       "writtenOn": "2025-08-26T23:40:38Z",
       "side": 1,
       "message": "not a new issue, but this really should be guarded against corrupted data.  use memchr instead.",
+      "revId": "27b9e30ddc3cd02c068fa3fd2c6861faabd8b5c7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "529ae271_5bd14af8",
+        "filename": "src/common/dwarf/dwarf2reader.cc",
+        "patchSetId": 1
+      },
+      "lineNbr": 107,
+      "author": {
+        "id": 1532397
+      },
+      "writtenOn": "2025-08-27T01:14:52Z",
+      "side": 1,
+      "message": "Sure. Filed http://b/441382965 to follow up and added TODOs throughout. (We\u0027ll need to pass in lengths/ending pointers, which is not a small refactor.)",
+      "parentUuid": "34e8631e_e5df6f53",
       "revId": "27b9e30ddc3cd02c068fa3fd2c6861faabd8b5c7",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
@@ -82,6 +136,24 @@
       "writtenOn": "2025-08-26T23:40:38Z",
       "side": 1,
       "message": "oof, we really need to stop doing this.  plenty of people build w/out asserts enabled which means this code continues on.  if we need to abort/fail, then abort/fail.  if it can be handled gracefully, then handle it gracefully.",
+      "revId": "27b9e30ddc3cd02c068fa3fd2c6861faabd8b5c7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "31fdb48a_dfec6f8b",
+        "filename": "src/common/dwarf/dwarf2reader.cc",
+        "patchSetId": 1
+      },
+      "lineNbr": 1490,
+      "author": {
+        "id": 1532397
+      },
+      "writtenOn": "2025-08-27T01:14:52Z",
+      "side": 1,
+      "message": "Absolutely. In fact, we only noticed this error in an optimized `dump_syms` build because the resulting `.breakpad` file was empty (because the very first `DWARF` lineinfo entry happened to be of content type `0x2001`..).\n\nIf this used proper error handling, the binary would have exited with an error instead of silently resulting in am empty file.\n\nFiled b/441383538 to follow up and added TODOs here.",
+      "parentUuid": "d8713100_fc89b8f8",
       "revId": "27b9e30ddc3cd02c068fa3fd2c6861faabd8b5c7",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
