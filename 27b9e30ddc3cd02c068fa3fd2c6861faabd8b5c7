@@ -88,6 +88,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "6ae605a5_fabc7369",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1532397
+      },
+      "writtenOn": "2025-08-27T20:33:06Z",
+      "side": 1,
+      "message": "Thanks to saugustine@\u0027s help, I made a minimal repro:\n\n```\necho \"int foo \u003d 42;\" \u003e foo.c \u0026\u0026 clang -gembed-source -gdwarf-5 -c -o foo.o foo.c \u0026\u0026 otool -V -s __DWARF __debug_line foo.o \u0026\u0026 otool -V -s __DWARF __debug_line_str foo.o \u0026\u0026 otool -V -s __DWARF __debug_str foo.o\n```\n\nand added a unit test that exercised this. I confirmed the test failed at `HEAD`:\n\n```\n./autotools/test-driver: line 112: 53392 Abort trap: 6           \"$@\" \u003e\u003e \"$log_file\" 2\u003e\u00261\nFAIL: src/common/dwarf/dwarf2reader_lineinfo_unittest\n\nRunning main() from src/testing/googletest/src/gtest_main.cc\n[\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d] Running 3 tests from 1 test suite.\n[----------] Global test environment set-up.\n[----------] 3 tests from LineProgram\n[ RUN      ] LineProgram.ReadLinesDwarf5\n[       OK ] LineProgram.ReadLinesDwarf5 (0 ms)\n[ RUN      ] LineProgram.ReadLinesDwarf5EmbeddedSource\nUnrecognized form in line table header. 8193\nAssertion failed: (false), function ReadFileRow, file dwarf2reader.cc, line 1464.\nFAIL src/common/dwarf/dwarf2reader_lineinfo_unittest (exit status: 134)\n```\n\nand passed with this fix:\n\n```\nPASS: src/common/dwarf/dwarf2reader_lineinfo_unittest\n```",
+      "parentUuid": "09af4dc8_a5a6a0ba",
+      "revId": "27b9e30ddc3cd02c068fa3fd2c6861faabd8b5c7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "34e8631e_e5df6f53",
