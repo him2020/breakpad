@@ -18,6 +18,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "39333d65_b75ebb71",
+        "filename": "LICENSE",
+        "patchSetId": 3
+      },
+      "lineNbr": 760,
+      "author": {
+        "id": 1532397
+      },
+      "writtenOn": "2025-09-03T21:55:25Z",
+      "side": 1,
+      "message": "Unfortunately, not according to Google\u0027s license analyzer; they have to be listed separately. See http://cl/747552363.",
+      "parentUuid": "7ef26dd3_b42600f8",
+      "revId": "14e9d6285dbbf3efbf7c14a849123268bb09d7b0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "87d33aac_9200584e",
@@ -31,6 +49,24 @@
       "writtenOn": "2025-09-03T17:53:22Z",
       "side": 1,
       "message": "still not in the original location afaict",
+      "revId": "14e9d6285dbbf3efbf7c14a849123268bb09d7b0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4fb25938_65065c09",
+        "filename": "LICENSE",
+        "patchSetId": 3
+      },
+      "lineNbr": 771,
+      "author": {
+        "id": 1532397
+      },
+      "writtenOn": "2025-09-03T21:55:25Z",
+      "side": 1,
+      "message": "OK. Moved license exception to be listed before the license to which it grants an exception (although I\u0027m not sure that really makes sense, that is how it was before).",
+      "parentUuid": "87d33aac_9200584e",
       "revId": "14e9d6285dbbf3efbf7c14a849123268bb09d7b0",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
