@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7ef26dd3_b42600f8",
+        "filename": "LICENSE",
+        "patchSetId": 3
+      },
+      "lineNbr": 760,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2025-09-03T17:53:22Z",
+      "side": 1,
+      "message": "isn\u0027t this covered by \"AUTOCONF CONFIGURE SCRIPT EXCEPTION\" below ?",
+      "revId": "14e9d6285dbbf3efbf7c14a849123268bb09d7b0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "87d33aac_9200584e",
+        "filename": "LICENSE",
+        "patchSetId": 3
+      },
+      "lineNbr": 771,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2025-09-03T17:53:22Z",
+      "side": 1,
+      "message": "still not in the original location afaict",
+      "revId": "14e9d6285dbbf3efbf7c14a849123268bb09d7b0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
