@@ -16,6 +16,24 @@
       "message": "can we please not re-order sections if it isn\u0027t necessary ?  it makes the diff harder to review.  autotools was kept at the end because it\u0027s only relevant to the build system, not the compiled+installed objects.",
       "revId": "d0ef5168227dba430fda110c77552e6a5c686088",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ed6566a3_24acc929",
+        "filename": "LICENSE",
+        "patchSetId": 2
+      },
+      "lineNbr": 579,
+      "author": {
+        "id": 1532397
+      },
+      "writtenOn": "2025-09-03T17:41:29Z",
+      "side": 1,
+      "message": "Apologies, it wasn\u0027t intentional. Fixed.",
+      "parentUuid": "f2be9dc0_08ec24d6",
+      "revId": "d0ef5168227dba430fda110c77552e6a5c686088",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
