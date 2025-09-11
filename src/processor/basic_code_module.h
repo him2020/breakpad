@@ -107,7 +107,7 @@ class BasicCodeModule : public CodeModule {
   string code_identifier_;
   string debug_file_;
   string debug_identifier_;
-  string version_;
+  std::string version_;
   bool is_unloaded_;
 
   // Disallow copy constructor and assignment operator.

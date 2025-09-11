@@ -352,7 +352,7 @@ TEST_F(TestBasicSourceLineResolver, TestLoadAndResolve)
   frame.instruction = 0x4000;
   frame.module = &module1;
   resolver.FillSourceLineInfo(&frame, nullptr);
-  ASSERT_EQ(frame.function_name, string("LargeFunction"));
+  ASSERT_EQ(frame.function_name, std::string("LargeFunction"));
 
   frame.instruction = 0x2181;
   frame.module = &module2;
@@ -873,7 +873,7 @@ TEST(SymbolParseHelper, ParseInlineOriginValid) {
       kTestLine3, &has_file_id, &origin_id, &file_id, &name));
   EXPECT_EQ(false, has_file_id);
   EXPECT_EQ(0, origin_id);
-  EXPECT_EQ("function", string(name));
+  EXPECT_EQ("function", std::string(name));
 }
 
 // Test parsing of valid INLINE ORIGIN lines.  The format is:

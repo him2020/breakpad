@@ -131,7 +131,7 @@ string HexString(T number) {
 // Returns the error code as set in the global errno variable, and sets
 // error_string, a required argument, to a string describing that error
 // code.
-int ErrnoString(string* error_string);
+int ErrnoString(std::string* error_string);
 
 }  // namespace google_breakpad
 

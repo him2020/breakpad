@@ -581,7 +581,7 @@ TEST_F(TestFastSourceLineResolver, CompareModule) {
   char* symbol_data;
   size_t symbol_data_size;
   string symbol_data_string;
-  string filename;
+  std::string filename;
 
   for (int module_index = 0; module_index < 3; ++module_index) {
     std::stringstream ss;

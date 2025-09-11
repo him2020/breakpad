@@ -93,7 +93,7 @@ int PrintMicrodumpProcess(const Options& options) {
   }
   file_stream.seekg(0, std::ios_base::beg);
   file_stream.read(&bytes[0], bytes.size());
-  string microdump_content(&bytes[0], bytes.size());
+  std::string microdump_content(&bytes[0], bytes.size());
 
   std::unique_ptr<SimpleSymbolSupplier> symbol_supplier;
   if (!options.symbol_paths.empty()) {

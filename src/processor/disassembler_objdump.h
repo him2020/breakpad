@@ -135,7 +135,7 @@ class DisassemblerObjdump {
   // The parsed components of the disassembly for the instruction.
   string operation_ = "";
   string dest_ = "";
-  string src_ = "";
+  std::string src_ = "";
 };
 }  // namespace google_breakpad
 

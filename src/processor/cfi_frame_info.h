@@ -184,7 +184,7 @@ class CFIFrameInfoParseHandler: public CFIRuleParser::Handler {
 
   void CFARule(const string& expression);
   void RARule(const string& expression);
-  void RegisterRule(const string& name, const string& expression);
+  void RegisterRule(const std::string& name, const std::string& expression);
 
  private:
   CFIFrameInfo* frame_info_;

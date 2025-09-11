@@ -88,22 +88,22 @@ LogStream::~LogStream() {
 string HexString(uint32_t number) {
   char buffer[11];
   snprintf(buffer, sizeof(buffer), "0x%x", number);
-  return string(buffer);
+  return std::string(buffer);
 }
 
 string HexString(uint64_t number) {
   char buffer[19];
   snprintf(buffer, sizeof(buffer), "0x%" PRIx64, number);
-  return string(buffer);
+  return std::string(buffer);
 }
 
 string HexString(int number) {
   char buffer[19];
   snprintf(buffer, sizeof(buffer), "0x%x", number);
-  return string(buffer);
+  return std::string(buffer);
 }
 
-int ErrnoString(string* error_string) {
+int ErrnoString(std::string* error_string) {
   assert(error_string);
 
   // strerror isn't necessarily thread-safe.  strerror_r would be preferrable,

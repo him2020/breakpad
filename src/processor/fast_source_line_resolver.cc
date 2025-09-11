@@ -205,7 +205,7 @@ WindowsFrameInfo FastSourceLineResolver::CopyWFI(const char* raw) {
   uint32_t max_stack_size = para_uint32[5];
   const char* boolean = reinterpret_cast<const char*>(para_uint32 + 6);
   bool allocates_base_pointer = (*boolean != 0);
-  string program_string = boolean + 1;
+  std::string program_string = boolean + 1;
 
   return WindowsFrameInfo(type,
                           prolog_size,

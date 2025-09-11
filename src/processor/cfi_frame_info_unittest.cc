@@ -298,7 +298,7 @@ class MockCFIRuleParserHandler: public CFIRuleParser::Handler {
  public:
   MOCK_METHOD1(CFARule, void(const string&));
   MOCK_METHOD1(RARule,  void(const string&));
-  MOCK_METHOD2(RegisterRule, void(const string&, const string&));
+  MOCK_METHOD2(RegisterRule, void(const std::string&, const std::string&));
 };
 
 // A fixture class for testing CFIRuleParser.
