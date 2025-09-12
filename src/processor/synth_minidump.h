@@ -113,7 +113,7 @@
 #include <string>
 
 #include "common/test_assembler.h"
-#include "common/using_std_string.h"
+
 #include "google_breakpad/common/breakpad_types.h"
 #include "google_breakpad/common/minidump_format.h"
 
@@ -192,13 +192,13 @@ class SystemInfo: public Stream {
   // Stock MDRawSystemInfo information and associated strings, for
   // writing tests.
   static const MDRawSystemInfo windows_x86;
-  static const string windows_x86_csd_version;
+  static const std::string windows_x86_csd_version;
 };
 
 // An MDString: a string preceded by a 32-bit length.
 class String: public Section {
  public:
-  String(const Dump& dump, const string& value);
+  String(const Dump& dump, const std::string& value);
 
   // Append an MDRVA referring to this string to SECTION.
   void CiteStringIn(test_assembler::Section* section) const;

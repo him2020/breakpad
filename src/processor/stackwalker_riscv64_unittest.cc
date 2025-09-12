@@ -41,7 +41,7 @@
 
 #include "breakpad_googletest_includes.h"
 #include "common/test_assembler.h"
-#include "common/using_std_string.h"
+
 #include "google_breakpad/common/minidump_format.h"
 #include "google_breakpad/processor/basic_source_line_resolver.h"
 #include "google_breakpad/processor/call_stack.h"
@@ -79,8 +79,8 @@ public:
       : stack_section(kLittleEndian),
       // Give the two modules reasonable standard locations and names
       // for tests to play with.
-        module1(0x40000000, 0x10000, "module1", "version1"),
-        module2(0x50000000, 0x10000, "module2", "version2") {
+        module1(0x40000000, 0x10000, std::string("module1"), std::string("version1")),
+        module2(0x50000000, 0x10000, std::string("module2"), std::string("version2")) {
     // Identify the system as an iOS system.
     system_info.os = "iOS";
     system_info.os_short = "ios";
@@ -109,7 +109,7 @@ public:
 
   // Set the Breakpad symbol information that supplier should return for
   // MODULE to INFO.
-  void SetModuleSymbols(MockCodeModule* module, const string& info) {
+  void SetModuleSymbols(MockCodeModule* module, const std::string& info) {
     size_t buffer_size;
     char *buffer = supplier.CopySymbolDataAndOwnTheCopy(info, &buffer_size);
     EXPECT_CALL(supplier, GetCStringSymbolData(module, &system_info, _, _, _))
@@ -121,7 +121,7 @@ public:
   // Populate stack_region with the contents of stack_section. Use
   // stack_section.start() as the region's starting address.
   void RegionFromSection() {
-    string contents;
+    std::string contents;
     ASSERT_TRUE(stack_section.GetContents(&contents));
     stack_region.Init(stack_section.start().Value(), contents);
   }
