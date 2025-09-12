@@ -46,7 +46,7 @@
 #include "common/memory_allocator.h"
 #include "common/string_conversion.h"
 #if defined(__linux__) && __linux__
-#include "third_party/lss/linux_syscall_support.h"
+#include "third_party/lss/lss/linux_syscall_support.h"
 #endif
 
 #if defined(__ANDROID__)

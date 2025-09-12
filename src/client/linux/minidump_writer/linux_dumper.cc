@@ -59,7 +59,7 @@
 #include "common/linux/safe_readlink.h"
 #include "common/memory_allocator.h"
 #include "google_breakpad/common/minidump_exception_linux.h"
-#include "third_party/lss/linux_syscall_support.h"
+#include "third_party/lss/lss/linux_syscall_support.h"
 
 using google_breakpad::elf::FileID;
 

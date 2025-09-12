@@ -73,6 +73,66 @@ using mach_o::FileID;
 #define LC_SEGMENT_ARCH LC_SEGMENT
 #endif
 
+#if MAC_PAUSE_WHEN_DUMP_THREADS_DANGEROUS
+namespace {
+class SuspendAllThreadsExceptSelf {
+ public:
+  SuspendAllThreadsExceptSelf(bool do_suspend) {
+    if (!do_suspend) {
+      return;
+    }
+
+    if (task_threads(mach_task_self(), &suspended_threads_,
+                     &thread_count_) != KERN_SUCCESS) {
+      return;
+    }
+
+    this_thread_ = mach_thread_self();
+    // suspend all of the threads except for this one
+    for (mach_msg_type_number_t i = 0; i < thread_count_; ++i) {
+      thread_t thread = suspended_threads_[i];
+      if (thread != this_thread_) {
+        if (thread_suspend(thread) != KERN_SUCCESS) {
+          mach_port_deallocate(mach_task_self(), thread);
+          suspended_threads_[i] = MACH_PORT_NULL;
+        }
+      }
+    }
+  }
+
+  ~SuspendAllThreadsExceptSelf() {
+    if (suspended_threads_ == NULL) {
+      return;
+    }
+
+    // resume all of the threads except for this one
+    for (mach_msg_type_number_t i = 0; i < thread_count_; ++i) {
+      thread_t thread = suspended_threads_[i];
+      if (thread == MACH_PORT_NULL) {
+        continue;
+      }
+
+      if (thread != this_thread_) {
+        thread_resume(thread);
+      }
+      mach_port_deallocate(mach_task_self(), thread);
+    }
+
+    // release resouces
+    mach_port_deallocate(mach_task_self(), this_thread_);
+    vm_deallocate(mach_task_self(),
+                  reinterpret_cast<vm_address_t>(suspended_threads_),
+                  sizeof(thread_t) * thread_count_);
+  }
+
+ private:
+  thread_act_array_t suspended_threads_ = NULL;
+  mach_msg_type_number_t thread_count_ = 0;
+  thread_t this_thread_ = MACH_PORT_NULL;
+};
+}  // namespace
+#endif
+
 // constructor when generating from within the crashed process
 MinidumpGenerator::MinidumpGenerator()
     : writer_(),
@@ -225,7 +285,11 @@ string MinidumpGenerator::UniqueNameInDirectory(const string& dir,
   return path;
 }
 
+#if !(MAC_PAUSE_WHEN_DUMP_THREADS_DANGEROUS)
 bool MinidumpGenerator::Write(const char* path) {
+#else
+bool MinidumpGenerator::Write(const char* path, bool pause_threads) {
+#endif
   WriteStreamFN writers[] = {
     &MinidumpGenerator::WriteThreadListStream,
     &MinidumpGenerator::WriteMemoryListStream,
@@ -271,8 +335,15 @@ bool MinidumpGenerator::Write(const char* path) {
     MDRawDirectory local_dir;
     result = true;
     for (int i = 0; (result) && (i < writer_count); ++i) {
-      result = (this->*writers[i])(&local_dir);
+      {
+#if MAC_PAUSE_WHEN_DUMP_THREADS_DANGEROUS
+        SuspendAllThreadsExceptSelf suspend(
+            pause_threads &&
+            writers[i] == &MinidumpGenerator::WriteThreadListStream);
+#endif
 
+        result = (this->*writers[i])(&local_dir);
+      }
       if (result)
         dir.CopyIndex(i, &local_dir);
     }

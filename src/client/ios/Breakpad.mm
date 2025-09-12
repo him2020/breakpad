@@ -171,7 +171,7 @@ class Breakpad {
   void HandleNetworkResponse(NSDictionary* configuration,
                              NSData* data,
                              NSError* error);
-  NSDictionary* GenerateReport(NSDictionary* server_parameters);
+  NSDictionary* GenerateReport(NSDictionary* server_parameters, BOOL pause_threads);
 
  private:
   Breakpad()
@@ -566,7 +566,8 @@ void Breakpad::UploadData(NSData* data, NSString* name,
 }
 
 //=============================================================================
-NSDictionary* Breakpad::GenerateReport(NSDictionary* server_parameters) {
+NSDictionary* Breakpad::GenerateReport(NSDictionary* server_parameters,
+                                       BOOL pause_threads) {
   NSString* dumpDirAsNSString = KeyValue(@BREAKPAD_DUMP_DIRECTORY);
   if (!dumpDirAsNSString)
     return nil;
@@ -576,7 +577,11 @@ NSDictionary* Breakpad::GenerateReport(NSDictionary* server_parameters) {
                                                MACH_PORT_NULL);
   std::string dumpId;
   std::string dumpFilename = generator.UniqueNameInDirectory(dumpDir, &dumpId);
+#if MAC_PAUSE_WHEN_DUMP_THREADS_DANGEROUS
+  bool success = generator.Write(dumpFilename.c_str(), pause_threads ? true : false);
+#else
   bool success = generator.Write(dumpFilename.c_str());
+#endif
   if (!success)
     return nil;
 
@@ -967,15 +972,17 @@ void BreakpadUploadData(BreakpadRef ref, NSData* data, NSString* name,
   }
 }
 
+namespace {
 //=============================================================================
-NSDictionary* BreakpadGenerateReport(BreakpadRef ref,
-                                     NSDictionary* server_parameters) {
+NSDictionary* BreakpadGenerateReportInternal(BreakpadRef ref,
+                                             NSDictionary* server_parameters,
+                                             BOOL pause_threads) {
   try {
     // Not called at exception time
     Breakpad* breakpad = (Breakpad*)ref;
 
     if (breakpad) {
-      return breakpad->GenerateReport(server_parameters);
+      return breakpad->GenerateReport(server_parameters, pause_threads);
     } else {
       return nil;
     }
@@ -983,4 +990,20 @@ NSDictionary* BreakpadGenerateReport(BreakpadRef ref,
     fprintf(stderr, "BreakpadGenerateReport() : error\n");
     return nil;
   }
+}
+}  // namespace
+
+#if MAC_PAUSE_WHEN_DUMP_THREADS_DANGEROUS
+//=============================================================================
+NSDictionary* BreakpadGenerateReportAndPauseThreadsDangerous(
+    BreakpadRef ref,
+    NSDictionary* server_parameters) {
+  return BreakpadGenerateReportInternal(ref, server_parameters, YES);
+}
+#endif
+
+//=============================================================================
+NSDictionary* BreakpadGenerateReport(BreakpadRef ref,
+                                     NSDictionary* server_parameters) {
+  return BreakpadGenerateReportInternal(ref, server_parameters, NO);
 }

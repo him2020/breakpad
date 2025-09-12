@@ -35,7 +35,7 @@
 
 #include <stddef.h>
 
-#include "third_party/lss/linux_syscall_support.h"
+#include "third_party/lss/lss/linux_syscall_support.h"
 
 namespace google_breakpad {
 
