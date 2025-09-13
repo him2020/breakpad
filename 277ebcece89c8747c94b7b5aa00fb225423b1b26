@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d7d8f5f3_a36e8a6c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 9
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1131844
+      },
+      "writtenOn": "2025-09-13T01:49:47Z",
+      "side": 1,
+      "message": "Hi Mark, this change ended up being quite large, however it was mostly mechanical. I added std:: prefix to all usages of std::string and cleaned up common/using_std_string.h and all references of it. It builds on Linux, and tests are passing. Also, confirmed that is builds for our Google usage.",
+      "revId": "277ebcece89c8747c94b7b5aa00fb225423b1b26",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
