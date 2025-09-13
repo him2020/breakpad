@@ -247,10 +247,27 @@ void BreakpadHandleNetworkResponse(BreakpadRef ref,
 void BreakpadUploadData(BreakpadRef ref, NSData* data, NSString* name,
                         NSDictionary* server_parameters);
 
+#if MAC_PAUSE_WHEN_DUMP_THREADS_DANGEROUS
+// WARNING: This is EXTREMELY DANGEROUS and still in expirement if
+// |pause_threads| is on.
+// It could cause deadlock when suspending threads.
+// Please use it when you know what you are doing!
+//
 // Generate a breakpad minidump and configuration file in the dump directory.
 // The report will be available for uploading. The paths of the created files
-// are returned in the dictionary. |server_parameters| is additional server
-// parameters to add in the config file.
+// are returned in the dictionary.
+// |server_parameters| is additional server parameters to add in the config file.
+// |pause_threads| is to pause the threads when dumping stack traces.
+NSDictionary* BreakpadGenerateReportAndPauseThreadsDangerous(
+    BreakpadRef ref,
+    NSDictionary* server_parameters);
+#endif
+
+// Generate a breakpad minidump and configuration file in the dump directory.
+// This will not suspend the threads when generating stack traces.
+// The report will be available for uploading. The paths of the created files
+// are returned in the dictionary.
+// |server_parameters| is additional server parameters to add in the config file.
 NSDictionary* BreakpadGenerateReport(BreakpadRef ref,
                                      NSDictionary* server_parameters);
 

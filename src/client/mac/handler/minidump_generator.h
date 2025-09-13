@@ -107,10 +107,21 @@ class MinidumpGenerator {
   // Sets |unique_name| (if requested) to the unique name for the minidump
   static string UniqueNameInDirectory(const string& dir, string* unique_name);
 
+#if !(MAC_PAUSE_WHEN_DUMP_THREADS_DANGEROUS)
   // Write out the minidump into |path|
   // All of the components of |path| must exist and be writable
   // Return true if successful, false otherwise
   bool Write(const char* path);
+#else
+  // WARNING: This is EXTREMELY DANGEROUS and still in expirement if
+  // |pause_threads| is on
+  //
+  // Write out the minidump into |path| and pause other threads when generating
+  // the thread report if |pause_threads| is true
+  // All of the components of |path| must exist and be writable
+  // Return true if successful, false otherwise
+  bool Write(const char* path, bool pause_threads=false);
+#endif
 
   // Specify some exception information, if applicable
   void SetExceptionInformation(int type, int code, int subcode,
