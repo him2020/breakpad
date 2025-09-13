@@ -37,13 +37,13 @@
 #include <config.h>  // Must come first
 #endif
 
-#include "processor/basic_code_modules.h"
-
 #include <assert.h>
 
+#include <string>
 #include <vector>
 
 #include "google_breakpad/processor/code_module.h"
+#include "processor/basic_code_modules.h"
 #include "processor/linked_ptr.h"
 #include "processor/logging.h"
 #include "processor/range_map-inl.h"
