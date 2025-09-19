@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7e5ebf05_72dd2f8f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1131844
+      },
+      "writtenOn": "2025-09-19T03:23:23Z",
+      "side": 1,
+      "message": "Also, there were several paragraphs exceeding 80 characters in lengths which are now fixed.",
+      "revId": "e19af5c3406d9af1b6d687bcb00067cba4d55709",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
