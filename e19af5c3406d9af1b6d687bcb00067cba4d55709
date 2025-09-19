@@ -16,6 +16,24 @@
       "message": "Also, there were several paragraphs exceeding 80 characters in lengths which are now fixed.",
       "revId": "e19af5c3406d9af1b6d687bcb00067cba4d55709",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7a408195_c4084b6b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2025-09-19T04:53:49Z",
+      "side": 1,
+      "message": "\u003e Also, there were several paragraphs exceeding 80 characters in lengths which are now fixed.\n\nThese were supposed to be verbatim copies of the LICENSE files that came with the source. No editorializing, even over line length.\n\nDoes line length matter? No. But editorializing makes it difficult to diff it against the original and prove that it hasn’t been modified.",
+      "parentUuid": "7e5ebf05_72dd2f8f",
+      "revId": "e19af5c3406d9af1b6d687bcb00067cba4d55709",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
