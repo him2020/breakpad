@@ -34,6 +34,24 @@
       "parentUuid": "7e5ebf05_72dd2f8f",
       "revId": "e19af5c3406d9af1b6d687bcb00067cba4d55709",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4ad93a72_ba1c225b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1131844
+      },
+      "writtenOn": "2025-09-19T19:09:02Z",
+      "side": 1,
+      "message": "I see your point, however there are several licenses for which the internal tool (compliancelint) detected that the licenses are incomplete, so I had to lookup the complete license text from a database and append it. Additionally, some of the licenses are in source code with comments, so the formatting has to change when copied to the Breakpad LICENSE file (e.g. android/test-driver). I could revert the 80 character re-formatting if you insist, but I just wanted to clarify that the formatting is already different for other reasons, and that the internal tool (complienacelint) is not bothered by small formatting changes and can properly detect diffs.",
+      "parentUuid": "7a408195_c4084b6b",
+      "revId": "e19af5c3406d9af1b6d687bcb00067cba4d55709",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
