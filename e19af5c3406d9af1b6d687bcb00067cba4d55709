@@ -88,6 +88,24 @@
       "parentUuid": "ff6538d6_162ac890",
       "revId": "e19af5c3406d9af1b6d687bcb00067cba4d55709",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cb9ba767_0ea90072",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1131844
+      },
+      "writtenOn": "2025-09-19T20:46:03Z",
+      "side": 1,
+      "message": "One more thing, two of the licenses that were added earlier (GPL-3.0 and ClArtistic) were too restrictive and caused issues, so I\u0027m removing them. The linter is OK with that change, so no need to have them in the LICENSE file.",
+      "parentUuid": "4943239c_f33ad532",
+      "revId": "e19af5c3406d9af1b6d687bcb00067cba4d55709",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
