@@ -105,6 +105,24 @@
       "parentUuid": "4597874e_a5528418",
       "revId": "2acd6b853d876a9adf26916b043cb6fd32c99c00",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "48e5e081_134b3620",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2025-09-26T21:45:04Z",
+      "side": 1,
+      "message": "This is manual, but your editor probably has a way to go it automatically.",
+      "parentUuid": "e7c40afb_4ac6af17",
+      "revId": "2acd6b853d876a9adf26916b043cb6fd32c99c00",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
