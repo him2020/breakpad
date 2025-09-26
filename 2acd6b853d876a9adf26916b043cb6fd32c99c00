@@ -33,6 +33,42 @@
       "message": "OK, the license says it’s OK to do so, but this description doesn’t explain why you’re doing so.",
       "revId": "2acd6b853d876a9adf26916b043cb6fd32c99c00",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4597874e_a5528418",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1131844
+      },
+      "writtenOn": "2025-09-26T20:06:31Z",
+      "side": 1,
+      "message": "Good point. Added explanation.",
+      "parentUuid": "ba4896eb_dafbfd10",
+      "revId": "2acd6b853d876a9adf26916b043cb6fd32c99c00",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8a10dda5_bf410bf3",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1131844
+      },
+      "writtenOn": "2025-09-26T20:06:31Z",
+      "side": 1,
+      "message": "Is there an automatic way to do that? I did it manually now. Done.",
+      "parentUuid": "dd96fe5c_ed9a6930",
+      "revId": "2acd6b853d876a9adf26916b043cb6fd32c99c00",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
