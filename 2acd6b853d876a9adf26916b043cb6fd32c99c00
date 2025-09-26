@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dd96fe5c_ed9a6930",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2025-09-26T19:55:25Z",
+      "side": 1,
+      "message": "Reflow to stay within 72 columns.",
+      "revId": "2acd6b853d876a9adf26916b043cb6fd32c99c00",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ba4896eb_dafbfd10",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2025-09-26T19:55:25Z",
+      "side": 1,
+      "message": "OK, the license says it’s OK to do so, but this description doesn’t explain why you’re doing so.",
+      "revId": "2acd6b853d876a9adf26916b043cb6fd32c99c00",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
