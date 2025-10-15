@@ -16,6 +16,29 @@
       "message": "Upstreaming a fix from Google.",
       "revId": "23e03488b211436e393ef8e7400c22839356713d",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "83078167_e7374a1a",
+        "filename": "src/processor/minidump.cc",
+        "patchSetId": 1
+      },
+      "lineNbr": 5938,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2025-10-15T23:35:02Z",
+      "side": 1,
+      "message": "I’m not convinced on the rationale for this. Where’s it used and what’s the impact if an an unexpected (but note: not necessarily invalid) value is provided?",
+      "range": {
+        "startLine": 5937,
+        "startChar": 0,
+        "endLine": 5938,
+        "endChar": 19
+      },
+      "revId": "23e03488b211436e393ef8e7400c22839356713d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
