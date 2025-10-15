@@ -36,6 +36,7 @@
 
 #include "common/linux/linux_libc_support.h"
 
+#include <limits.h>
 #include <stddef.h>
 
 extern "C" {
@@ -79,19 +80,21 @@ int my_strncmp(const char* a, const char* b, size_t len) {
 //   s: a NUL terminated string
 // Return true iff successful.
 bool my_strtoui(int* result, const char* s) {
-  if (*s == 0)
+  if (*s == 0) {
     return false;
+  }
   int r = 0;
   for (;; s++) {
-    if (*s == 0)
+    if (*s == 0) {
       break;
-    const int old_r = r;
-    r *= 10;
-    if (*s < '0' || *s > '9')
+    }
+    if (*s < '0' || *s > '9') {
       return false;
-    r += *s - '0';
-    if (r < old_r)
+    }
+    if (r > INT_MAX / 10 || (r == INT_MAX / 10 && *s - '0' > INT_MAX % 10)) {
       return false;
+    }
+    r = r * 10 + (*s - '0');
   }
 
   *result = r;
