@@ -16,6 +16,29 @@
       "message": "Upstreaming a fix from Google.",
       "revId": "98364b25622f5fd3fb7ac1fef619324175f344a3",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f308fb45_8bfc0d14",
+        "filename": "src/processor/minidump_processor.cc",
+        "patchSetId": 1
+      },
+      "lineNbr": 1454,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2025-10-15T23:40:21Z",
+      "side": 1,
+      "message": "Just `switch (raw_exception-\u003eexception_record.exception_information[0]) {`, which is the pattern used elsewhere in this file.\n\n`MDException::exception_information` is a `uint64_t`, not `uint32_t`, anyway.",
+      "range": {
+        "startLine": 1452,
+        "startChar": 0,
+        "endLine": 1454,
+        "endChar": 30
+      },
+      "revId": "98364b25622f5fd3fb7ac1fef619324175f344a3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
