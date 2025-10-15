@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3563a065_37d4387b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1131844
+      },
+      "writtenOn": "2025-10-15T22:01:37Z",
+      "side": 1,
+      "message": "Upstreaming a fix from Google.",
+      "revId": "23e03488b211436e393ef8e7400c22839356713d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
