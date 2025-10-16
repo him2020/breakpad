@@ -39,6 +39,30 @@
       },
       "revId": "98364b25622f5fd3fb7ac1fef619324175f344a3",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "dff4c5b7_7022b8d8",
+        "filename": "src/processor/minidump_processor.cc",
+        "patchSetId": 1
+      },
+      "lineNbr": 1454,
+      "author": {
+        "id": 1131844
+      },
+      "writtenOn": "2025-10-16T22:03:31Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f308fb45_8bfc0d14",
+      "range": {
+        "startLine": 1452,
+        "startChar": 0,
+        "endLine": 1454,
+        "endChar": 30
+      },
+      "revId": "98364b25622f5fd3fb7ac1fef619324175f344a3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
