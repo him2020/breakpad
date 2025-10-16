@@ -38,6 +38,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "49b3ff9c_cf75477b",
+        "filename": "src/common/linux/linux_libc_support.cc",
+        "patchSetId": 2
+      },
+      "lineNbr": 82,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2025-10-16T00:56:02Z",
+      "side": 1,
+      "message": "I guess `strtoui` is wrong since it _is_ an `int`, just a non-negative one.\n\nMaybe `my_strtoi_nonneg`?",
+      "parentUuid": "cb878403_ef53a481",
+      "revId": "2da9bdf2ae0233f39eadf8c33c406d1ad4d5e6a9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "bec695db_b34c7103",
         "filename": "src/common/linux/linux_libc_support.cc",
         "patchSetId": 2
