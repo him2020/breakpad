@@ -54,6 +54,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "04a52118_d84390a9",
+        "filename": "src/common/linux/linux_libc_support.cc",
+        "patchSetId": 2
+      },
+      "lineNbr": 82,
+      "author": {
+        "id": 1131844
+      },
+      "writtenOn": "2025-10-16T21:57:32Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "49b3ff9c_cf75477b",
+      "revId": "2da9bdf2ae0233f39eadf8c33c406d1ad4d5e6a9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "bec695db_b34c7103",
