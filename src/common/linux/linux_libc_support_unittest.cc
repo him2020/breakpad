@@ -80,6 +80,9 @@ TEST(LinuxLibcSupportTest, strtoui) {
   ASSERT_FALSE(my_strtoui(&result, "a"));
   ASSERT_FALSE(my_strtoui(&result, "23472893472938472987987398472398"));
 
+  // Try with max int + 1.
+  ASSERT_FALSE(my_strtoui(&result, "2147483648"));
+
   ASSERT_TRUE(my_strtoui(&result, "0"));
   ASSERT_EQ(result, 0);
   ASSERT_TRUE(my_strtoui(&result, "1"));
@@ -90,6 +93,10 @@ TEST(LinuxLibcSupportTest, strtoui) {
   ASSERT_EQ(result, 123);
   ASSERT_TRUE(my_strtoui(&result, "0123"));
   ASSERT_EQ(result, 123);
+
+  // Try with max int.
+  ASSERT_TRUE(my_strtoui(&result, "2147483647"));
+  ASSERT_EQ(result, 2147483647);
 }
 
 TEST(LinuxLibcSupportTest, uint_len) {
