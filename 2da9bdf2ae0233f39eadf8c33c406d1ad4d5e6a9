@@ -20,6 +20,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "cb878403_ef53a481",
+        "filename": "src/common/linux/linux_libc_support.cc",
+        "patchSetId": 2
+      },
+      "lineNbr": 82,
+      "author": {
+        "id": 1131844
+      },
+      "writtenOn": "2025-10-16T00:04:55Z",
+      "side": 1,
+      "message": "I\u0027m not sure why it was named like this. Should I rename it and update all callers? According to the function comments, the intention seems to be to handle non-negatives only.",
+      "parentUuid": "7c05c6f3_1f1a7c76",
+      "revId": "2da9bdf2ae0233f39eadf8c33c406d1ad4d5e6a9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "bec695db_b34c7103",
         "filename": "src/common/linux/linux_libc_support.cc",
         "patchSetId": 2
@@ -31,6 +49,24 @@
       "writtenOn": "2025-10-15T23:32:48Z",
       "side": 1,
       "message": "This is C++. `#include \u003climits\u003e` and use `std::numeric_limits\u003cint\u003e::max()` or `std::numeric_limits\u003cdecltype(i)\u003e::max()`. Don’t use `INT_MAX`.",
+      "revId": "2da9bdf2ae0233f39eadf8c33c406d1ad4d5e6a9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "13be77e0_dbdd55c4",
+        "filename": "src/common/linux/linux_libc_support.cc",
+        "patchSetId": 2
+      },
+      "lineNbr": 94,
+      "author": {
+        "id": 1131844
+      },
+      "writtenOn": "2025-10-16T00:04:55Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "bec695db_b34c7103",
       "revId": "2da9bdf2ae0233f39eadf8c33c406d1ad4d5e6a9",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
