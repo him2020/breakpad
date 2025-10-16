@@ -63,6 +63,30 @@
       },
       "revId": "23e03488b211436e393ef8e7400c22839356713d",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d79e3a7b_58328ea5",
+        "filename": "src/processor/minidump.cc",
+        "patchSetId": 1
+      },
+      "lineNbr": 5938,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2025-10-16T00:57:27Z",
+      "side": 1,
+      "message": "\u003e There is some logic that activates for Android and Linux. For invalid/unexpected values, getting the platform ID will fail, so it won\u0027t be recognized as Android or Linux, so current behavior won\u0027t change. It was reported by a fuzzing test run under ASAN. b/366998442\n\nThen put `Bug: b: 366998442` in the change description (even though it’s internal-only, which the b: is supposed to convey).",
+      "parentUuid": "eef84717_8b5ee194",
+      "range": {
+        "startLine": 5937,
+        "startChar": 0,
+        "endLine": 5938,
+        "endChar": 19
+      },
+      "revId": "23e03488b211436e393ef8e7400c22839356713d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
