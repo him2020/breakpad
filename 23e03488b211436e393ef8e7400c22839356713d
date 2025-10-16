@@ -87,6 +87,30 @@
       },
       "revId": "23e03488b211436e393ef8e7400c22839356713d",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "25ade7af_6c884495",
+        "filename": "src/processor/minidump.cc",
+        "patchSetId": 1
+      },
+      "lineNbr": 5938,
+      "author": {
+        "id": 1131844
+      },
+      "writtenOn": "2025-10-16T22:05:31Z",
+      "side": 1,
+      "message": "Description updated.",
+      "parentUuid": "d79e3a7b_58328ea5",
+      "range": {
+        "startLine": 5937,
+        "startChar": 0,
+        "endLine": 5938,
+        "endChar": 19
+      },
+      "revId": "23e03488b211436e393ef8e7400c22839356713d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
