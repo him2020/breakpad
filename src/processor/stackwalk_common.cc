@@ -38,6 +38,7 @@
 #include "processor/stackwalk_common.h"
 
 #include <assert.h>
+#include <cstdint>
 #include <stdlib.h>
 #include <string.h>
 
@@ -113,6 +114,29 @@ static std::string StripSeparator(const std::string& original) {
     result.erase(position, 1);
   }
   return result;
+}
+
+// Prints a row of memory in hex and ASCII.
+static void PrintMemoryHexAndAscii(const std::string& indent,
+                                   uint64_t start_address,
+                                   uint64_t stack_end,
+                                   int bytes_per_row,
+                                   const MemoryRegion* memory) {
+  std::string data_as_string;
+  for (int i = 0; i < bytes_per_row; ++i) {
+    uint64_t current_address = start_address + i;
+    uint8_t value = 0;
+    if (current_address < stack_end &&
+        memory->GetMemoryAtAddress(current_address, &value)) {
+      printf(" %02x", value);
+      data_as_string.push_back(isprint(value) ? value : '.');
+    } else {
+      printf("   ");
+      data_as_string.push_back(' ');
+    }
+  }
+  // Print data as string.
+  printf("  %s", data_as_string.c_str());
 }
 
 // PrintStackContents prints the stack contents of the current frame to stdout.
@@ -204,29 +228,17 @@ static void PrintStackContents(const std::string& indent,
 
   // Print stack contents.
   printf("\n%sStack contents:", indent.c_str());
-  for(uint64_t address = stack_begin; address < stack_end; ) {
+  const int kBytesPerRow = 16;
+  for (uint64_t address = stack_begin; address < stack_end;
+       address += kBytesPerRow) {
     // Print the start address of this row.
     if (word_length == 4)
       printf("\n%s %08x", indent.c_str(), static_cast<uint32_t>(address));
     else
       printf("\n%s %016" PRIx64, indent.c_str(), address);
 
-    // Print data in hex.
-    const int kBytesPerRow = 16;
-    std::string data_as_string;
-    for (int i = 0; i < kBytesPerRow; ++i, ++address) {
-      uint8_t value = 0;
-      if (address < stack_end &&
-          memory->GetMemoryAtAddress(address, &value)) {
-        printf(" %02x", value);
-        data_as_string.push_back(isprint(value) ? value : '.');
-      } else {
-        printf("   ");
-        data_as_string.push_back(' ');
-      }
-    }
-    // Print data as string.
-    printf("  %s", data_as_string.c_str());
+    // Print data in hex and ASCII.
+    PrintMemoryHexAndAscii(indent, address, stack_end, kBytesPerRow, memory);
   }
 
   // Try to find instruction pointers from stack.
@@ -304,6 +316,173 @@ static void PrintFrameHeader(const StackFrame* frame, int frame_index) {
   }
 }
 
+static void DumpStackPointers(const CallStack* stack,
+                              const std::string& cpu,
+                              const MemoryRegion* memory,
+                              const CodeModules* modules,
+                              SourceLineResolverInterface* resolver,
+                              int dump_pointers_count,
+                              bool output_stack_contents) {
+  int frame_count = stack->frames()->size();
+  if (frame_count == 0) {
+    printf(" <no frames>\n");
+  }
+  const StackFrame* top_frame = nullptr;
+  for (int frame_index = 0; frame_index < frame_count; ++frame_index) {
+    top_frame = stack->frames()->at(frame_index);
+    // Inlined frames don't have registers info.
+    if (top_frame->trust == StackFrameAMD64::FRAME_TRUST_INLINE) {
+      continue;
+    }
+    break;  // We found a frame that is not an inlined frame.
+  }
+  // Print the raw stack limit and base (starts from teh base and usually grows
+  // backwards until reaching the limit).
+  printf("stack limit:    0x%016" PRIx64 "\n", memory->GetBase());
+  printf("stack base:     0x%016" PRIx64 "\n",
+         memory->GetBase() + memory->GetSize());
+
+  // Find stack range.
+  int word_length = 0;
+  uint64_t stack_begin = memory->GetBase();
+  uint64_t stack_end = memory->GetBase() + memory->GetSize();
+  if (cpu == "x86") {
+    word_length = 4;
+    const StackFrameX86* frame_x86 =
+        static_cast<const StackFrameX86*>(top_frame);
+    if ((frame_x86->context_validity & StackFrameX86::CONTEXT_VALID_ESP)) {
+      stack_begin = frame_x86->context.esp;
+    }
+  } else if (cpu == "amd64") {
+    word_length = 8;
+    const StackFrameAMD64* frame_amd64 =
+        static_cast<const StackFrameAMD64*>(top_frame);
+    if (frame_amd64->context_validity & StackFrameAMD64::CONTEXT_VALID_RSP) {
+      stack_begin = frame_amd64->context.rsp;
+    }
+  } else if (cpu == "arm") {
+    word_length = 4;
+    const StackFrameARM* frame_arm =
+        static_cast<const StackFrameARM*>(top_frame);
+    if ((frame_arm->context_validity &
+         StackFrameARM::CONTEXT_VALID_SP)) {
+      stack_begin = frame_arm->context.iregs[13];
+    }
+  } else if (cpu == "arm64") {
+    word_length = 8;
+    const StackFrameARM64* frame_arm64 =
+        static_cast<const StackFrameARM64*>(top_frame);
+    if ((frame_arm64->context_validity &
+         StackFrameARM64::CONTEXT_VALID_SP)) {
+      stack_begin = frame_arm64->context.iregs[31];
+    }
+  } else if (cpu == "riscv") {
+    word_length = 4;
+    const StackFrameRISCV* frame_riscv =
+        static_cast<const StackFrameRISCV*>(top_frame);
+    if ((frame_riscv->context_validity &
+         StackFrameRISCV::CONTEXT_VALID_SP)) {
+      stack_begin = frame_riscv->context.sp;
+    }
+  } else if (cpu == "riscv64") {
+    word_length = 8;
+    const StackFrameRISCV64* frame_riscv64 =
+        static_cast<const StackFrameRISCV64*>(top_frame);
+    if ((frame_riscv64->context_validity &
+         StackFrameRISCV64::CONTEXT_VALID_SP)) {
+      stack_begin = frame_riscv64->context.sp;
+    }
+  }
+  // Print the raw stack limit from register.
+  printf("stack register: 0x%016" PRIx64 "\n", stack_begin);
+  printf("pointers count: %d\n", dump_pointers_count);
+
+  if (!word_length || !stack_begin || !stack_end) {
+    printf("\nUnable to identifiy stack range.\n");
+    return;
+  }
+  // Limit to maximum dump_pointers_count stack pointers.
+  if (stack_end > stack_begin + dump_pointers_count * word_length) {
+    stack_end = stack_begin + dump_pointers_count * word_length;
+  }
+  // Print the stack range to dump.
+  printf("\nStack range to dump: 0x%016" PRIx64 " - 0x%016" PRIx64 "\n",
+         stack_begin, stack_end);
+
+  // A map to store frame pointer chain.
+  // Key: previous frame pointer address
+  // Value: frame pointer address
+  std::map<uint64_t, uint64_t> frame_pointer_chain;
+  // Try to find instruction pointers from stack.
+  printf("\nPossible instruction pointers:\n");
+  for (uint64_t address = stack_begin; address < stack_end;
+       address += word_length) {
+    StackFrame pointee_frame;
+
+    // Read a word (possible instruction pointer) from stack.
+    if (word_length == 4) {
+      uint32_t data32 = 0;
+      memory->GetMemoryAtAddress(address, &data32);
+      pointee_frame.instruction = data32;
+    } else {
+      uint64_t data64 = 0;
+      memory->GetMemoryAtAddress(address, &data64);
+      pointee_frame.instruction = data64;
+    }
+    pointee_frame.module =
+        modules->GetModuleForAddress(pointee_frame.instruction);
+
+    // Try to look up the function name.
+    std::deque<unique_ptr<StackFrame>> inlined_frames;
+    if (pointee_frame.module)
+      resolver->FillSourceLineInfo(&pointee_frame, &inlined_frames);
+
+    // Print function name.
+    auto print_function_name = [&](StackFrame* frame) {
+      if (word_length == 4) {
+        printf(" *(0x%08x) = 0x%08x",
+                static_cast<uint32_t>(address),
+                static_cast<uint32_t>(frame->instruction));
+      } else {
+        printf(" *(0x%016" PRIx64 ") = 0x%016" PRIx64,
+                address, frame->instruction);
+      }
+      if (!frame->function_name.empty()) {
+        printf(
+            " <%s> [%s : %d + 0x%" PRIx64 "]\n", frame->function_name.c_str(),
+            PathnameStripper::File(frame->source_file_name).c_str(),
+            frame->source_line, frame->instruction - frame->source_line_base);
+      } else if (frame->instruction >= stack_begin &&
+                 frame->instruction < stack_end) {
+        // If the value represents a valid stack address, print
+        // " <-- stack_address".
+        printf(" <-- stack_address");
+        // If the address is part of the frame pointer chain, print the chain
+        // as well.
+        if (frame_pointer_chain.find(address) != frame_pointer_chain.end()) {
+          printf("  (part of a chain: 0x%016" PRIx64 " --> 0x%016" PRIx64 ")",
+                 frame_pointer_chain[address], address);
+        }
+        // Push this address and value to the frame pointer chain map.
+        frame_pointer_chain[frame->instruction] = address;
+        printf("\n");
+      } else {
+        // Optionally, print data in hex and ASCII.
+        if (output_stack_contents) {
+          PrintMemoryHexAndAscii(/*indent=*/"", address,
+                                 std::min(address + word_length, stack_end),
+                                 word_length, memory);
+        }
+        printf("\n");
+      }
+    };
+    print_function_name(&pointee_frame);
+    for (unique_ptr<StackFrame> &frame : inlined_frames)
+      print_function_name(frame.get());
+  }
+  printf("\n");
+}
+
 // PrintStack prints the call stack in |stack| to stdout, in a reasonably
 // useful form.  Module, function, and source file names are displayed if
 // they are available.  The code offset to the base code address of the
@@ -314,9 +493,14 @@ static void PrintFrameHeader(const StackFrame* frame, int frame_index) {
 // If |cpu| is a recognized CPU name, relevant register state for each stack
 // frame printed is also output, if available.
 static void PrintStack(const CallStack* stack, const std::string& cpu,
-                       bool output_stack_contents, const MemoryRegion* memory,
-                       const CodeModules* modules,
+                       bool output_stack_contents, size_t dump_pointers_count,
+                       const MemoryRegion* memory, const CodeModules* modules,
                        SourceLineResolverInterface* resolver) {
+  if (dump_pointers_count > 0) {
+    DumpStackPointers(stack, cpu, memory, modules, resolver,
+                      dump_pointers_count, output_stack_contents);
+    return;
+  }
   int frame_count = stack->frames()->size();
   if (frame_count == 0) {
     printf(" <no frames>\n");
@@ -1118,8 +1302,9 @@ static void PrintModulesMachineReadable(const CodeModules* modules) {
 }  // namespace
 
 void PrintProcessState(const ProcessState& process_state,
-                       bool output_stack_contents,
+                       bool output_stack_contents, int dump_pointers_count,
                        bool output_requesting_thread_only,
+                       int output_thread_index,
                        SourceLineResolverInterface* resolver) {
   // Print OS and CPU information.
   std::string cpu = process_state.system_info()->cpu;
@@ -1176,6 +1361,24 @@ void PrintProcessState(const ProcessState& process_state,
     printf("Process uptime: not available\n");
   }
 
+  // If a specific thread index is requested, print it here and bail.
+  if (output_thread_index >= 0) {
+    if (process_state.threads()->size() <=
+        static_cast<size_t>(output_thread_index)) {
+      BPLOG(ERROR) << "Thread index " << output_thread_index
+                   << " is out of range";
+      return;
+    }
+    printf("\n");
+    printf("Thread %d\n", output_thread_index);
+
+    PrintStack(process_state.threads()->at(output_thread_index), cpu,
+               output_stack_contents, dump_pointers_count,
+               process_state.thread_memory_regions()->at(output_thread_index),
+               process_state.modules(), resolver);
+    return;
+  }
+
   // If the thread that requested the dump is known, print it first.
   int requesting_thread = process_state.requesting_thread();
   if (requesting_thread != -1) {
@@ -1185,7 +1388,7 @@ void PrintProcessState(const ProcessState& process_state,
           process_state.crashed() ? "crashed" :
                                     "requested dump, did not crash");
     PrintStack(process_state.threads()->at(requesting_thread), cpu,
-               output_stack_contents,
+               output_stack_contents, dump_pointers_count,
                process_state.thread_memory_regions()->at(requesting_thread),
                process_state.modules(), resolver);
   }
@@ -1199,9 +1402,9 @@ void PrintProcessState(const ProcessState& process_state,
         printf("\n");
         printf("Thread %d\n", thread_index);
         PrintStack(process_state.threads()->at(thread_index), cpu,
-                  output_stack_contents,
-                  process_state.thread_memory_regions()->at(thread_index),
-                  process_state.modules(), resolver);
+                   output_stack_contents, /*dump_pointers_count=*/0,
+                   process_state.thread_memory_regions()->at(thread_index),
+                   process_state.modules(), resolver);
       }
     }
   }
