@@ -61,6 +61,8 @@ struct Options {
   bool output_stack_contents;
   bool output_requesting_thread_only;
   bool brief;
+  int output_thread_index;
+  int dump_pointers_count;
 
   std::string minidump_file;
   std::vector<std::string> symbol_paths;
@@ -117,7 +119,9 @@ bool PrintMinidumpProcess(const Options& options) {
     PrintRequestingThreadBrief(process_state);
   } else {
     PrintProcessState(process_state, options.output_stack_contents,
-                      options.output_requesting_thread_only, &resolver);
+                      options.dump_pointers_count,
+                      options.output_requesting_thread_only,
+                      options.output_thread_index, &resolver);
   }
 
   return true;
@@ -136,6 +140,8 @@ static void Usage(int argc, const char *argv[], bool error) {
           "  -m         Output in machine-readable format\n"
           "  -s         Output stack contents\n"
           "  -c         Output thread that causes crash or dump only\n"
+          "  -t <index> Output thread with given index only\n"
+          "  -d <count> Dump pointers on stack. Requires -c or -t.\n"
           "  -b         Brief of the thread that causes crash or dump\n",
           google_breakpad::BaseName(argv[0]).c_str());
 }
@@ -148,7 +154,10 @@ static void SetupOptions(int argc, const char *argv[], Options* options) {
   options->output_requesting_thread_only = false;
   options->brief = false;
 
-  while ((ch = getopt(argc, (char* const*)argv, "bchms")) != -1) {
+  options->output_thread_index = -1;
+  options->dump_pointers_count = 0;
+
+  while ((ch = getopt(argc, (char* const*)argv, "bcd:hmst:")) != -1) {
     switch (ch) {
       case 'h':
         Usage(argc, argv, false);
@@ -167,12 +176,35 @@ static void SetupOptions(int argc, const char *argv[], Options* options) {
       case 's':
         options->output_stack_contents = true;
         break;
+      case 't':
+        options->output_thread_index = atoi(optarg);
+        break;
+      case 'd':
+        options->dump_pointers_count = atoi(optarg);
+        break;
 
       case '?':
         Usage(argc, argv, true);
         exit(1);
         break;
     }
+  }
+
+  // Check for mutually exclusive flags -c and -t.
+  if (options->output_requesting_thread_only &&
+      options->output_thread_index != -1) {
+    fprintf(stderr, "%s: -c and -t cannot be used together.\n", argv[0]);
+    Usage(argc, argv, true);
+    exit(1);
+  }
+
+  // Flag -d requires either -c or -t.
+  if (options->dump_pointers_count > 0 &&
+      !options->output_requesting_thread_only &&
+      options->output_thread_index == -1) {
+    fprintf(stderr, "%s: -d requires -c or -t.\n", argv[0]);
+    Usage(argc, argv, true);
+    exit(1);
   }
 
   if ((argc - optind) == 0) {
