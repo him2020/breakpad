@@ -1,0 +1,357 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "53625f74_bd08ec8e",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2025-10-21T13:18:25Z",
+      "side": 1,
+      "message": "I don’t know what “\u003ccount\u003e” is about from reading your description. I understood after I read your code.\n\n\u003ccount\u003e isn’t maximally useful as a first cut, it’s more of a refinement—but it’s also not useful in all cases. I’d probably usually want to dump everything and then run the output through a pager, for example. There should be a way to dump everything.",
+      "revId": "54294a57a88d835410ceb67cc29b67866d9ff41c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0e42e445_668c5ac3",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2025-10-21T13:18:25Z",
+      "side": 1,
+      "message": "There is no reason this should require -c or -t.",
+      "range": {
+        "startLine": 13,
+        "startChar": 7,
+        "endLine": 13,
+        "endChar": 29
+      },
+      "revId": "54294a57a88d835410ceb67cc29b67866d9ff41c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "40333b44_d8bcd1f4",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2025-10-21T13:18:25Z",
+      "side": 1,
+      "message": "I’d prefer if this were broken up into two changes: the -t change (easier) and the -d change (more involved).",
+      "range": {
+        "startLine": 11,
+        "startChar": 0,
+        "endLine": 13,
+        "endChar": 29
+      },
+      "revId": "54294a57a88d835410ceb67cc29b67866d9ff41c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "af0a1b39_68182d0c",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2025-10-21T13:18:25Z",
+      "side": 1,
+      "message": "I assume this identifies addresses on this stack only?\n\nIt would be even more useful if this dump consulted the memory map, which could be built not just from this thread’s stack, but from other threads’ stacks and the overall process’ memory map if one is present, to call out likely pointers on the basis of their being mapped, and where the mapping came from.",
+      "revId": "54294a57a88d835410ceb67cc29b67866d9ff41c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f3351e17_fa69bfdd",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2025-10-21T13:18:25Z",
+      "side": 1,
+      "message": "Give an example of something that was in a mapped module where no symbol name was recovered.",
+      "revId": "54294a57a88d835410ceb67cc29b67866d9ff41c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7a389d54_5b752e67",
+        "filename": "src/processor/stackwalk_common.cc",
+        "patchSetId": 2
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2025-10-21T13:18:25Z",
+      "side": 1,
+      "message": "Don’t use `\u003ccstdint\u003e` unless you want to use `std::uint64_t`, and you don’t want to use that. Instead, use `\u003cstdint.h\u003e`.\n\n(If you _were_ going to use `\u003ccstdint\u003e`, it would go in the C++ header section, below.)",
+      "revId": "54294a57a88d835410ceb67cc29b67866d9ff41c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a8b1b4dd_5bfb51af",
+        "filename": "src/processor/stackwalk_common.cc",
+        "patchSetId": 2
+      },
+      "lineNbr": 120,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2025-10-21T13:18:25Z",
+      "side": 1,
+      "message": "This function only prints a single row, but someone reading just this declaration would assume it prints the entire block from `start_address` to `stack_end`. Instead, it’s limited to `bytes_per_row`. The function and argument naming needs improvement.",
+      "revId": "54294a57a88d835410ceb67cc29b67866d9ff41c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ee160c7c_fdaed8ed",
+        "filename": "src/processor/stackwalk_common.cc",
+        "patchSetId": 2
+      },
+      "lineNbr": 122,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2025-10-21T13:18:25Z",
+      "side": 1,
+      "message": "This is broader than just stacks.",
+      "revId": "54294a57a88d835410ceb67cc29b67866d9ff41c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "892b77b3_192e4fe7",
+        "filename": "src/processor/stackwalk_common.cc",
+        "patchSetId": 2
+      },
+      "lineNbr": 339,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2025-10-21T13:18:25Z",
+      "side": 1,
+      "message": "the",
+      "range": {
+        "startLine": 339,
+        "startChar": 53,
+        "endLine": 339,
+        "endChar": 56
+      },
+      "revId": "54294a57a88d835410ceb67cc29b67866d9ff41c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cdfcf364_833d3b0b",
+        "filename": "src/processor/stackwalk_common.cc",
+        "patchSetId": 2
+      },
+      "lineNbr": 343,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2025-10-21T13:18:25Z",
+      "side": 1,
+      "message": "The limit is GetBase, and the base is something else. Clearly the terminology is confusing!\n\nInstead of “limit” and “base” in the output, can you choose terms that are clearer?\n\nI’m not even sure that what you’re presenting as “limit” is really what’s the conceptual limit on all platforms. “Limit” to me means the numerically lowest possible address that the stack is not allowed to grow beyond. On some systems, GetBase may not be the actual limit, unless the stack has actually grown to that size—it might just be the address of the numerically lowest page that the stack has already reached.",
+      "range": {
+        "startLine": 341,
+        "startChar": 0,
+        "endLine": 343,
+        "endChar": 48
+      },
+      "revId": "54294a57a88d835410ceb67cc29b67866d9ff41c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a1d1ce6b_75792cd6",
+        "filename": "src/processor/stackwalk_common.cc",
+        "patchSetId": 2
+      },
+      "lineNbr": 348,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2025-10-21T13:18:25Z",
+      "side": 1,
+      "message": "and here there are two more terms for the same concepts.",
+      "range": {
+        "startLine": 347,
+        "startChar": 0,
+        "endLine": 348,
+        "endChar": 61
+      },
+      "revId": "54294a57a88d835410ceb67cc29b67866d9ff41c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3626d4a9_75535c65",
+        "filename": "src/processor/stackwalk_common.cc",
+        "patchSetId": 2
+      },
+      "lineNbr": 354,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2025-10-21T13:18:25Z",
+      "side": 1,
+      "message": "Do we not already have code to get the stack pointer value from a StackFrame in a CPU-neutral way?",
+      "revId": "54294a57a88d835410ceb67cc29b67866d9ff41c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "096fa424_4aaac66e",
+        "filename": "src/processor/stackwalk_common.cc",
+        "patchSetId": 2
+      },
+      "lineNbr": 397,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2025-10-21T13:18:25Z",
+      "side": 1,
+      "message": "stack pointer",
+      "revId": "54294a57a88d835410ceb67cc29b67866d9ff41c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ac9dd926_31a15a36",
+        "filename": "src/processor/stackwalk_common.cc",
+        "patchSetId": 2
+      },
+      "lineNbr": 441,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2025-10-21T13:18:25Z",
+      "side": 1,
+      "message": "This is a long complex thing. Maybe you want a real function and not a lambda.",
+      "revId": "54294a57a88d835410ceb67cc29b67866d9ff41c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4e2bf747_e48cdd34",
+        "filename": "src/processor/stackwalk_common.cc",
+        "patchSetId": 2
+      },
+      "lineNbr": 452,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2025-10-21T13:18:25Z",
+      "side": 1,
+      "message": "This format doesn’t match the commit message’s example.",
+      "revId": "54294a57a88d835410ceb67cc29b67866d9ff41c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "07377ef6_c33bb56f",
+        "filename": "src/processor/stackwalk_common.cc",
+        "patchSetId": 2
+      },
+      "lineNbr": 459,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2025-10-21T13:18:25Z",
+      "side": 1,
+      "message": "Starting both line 452’s format and this with \u003c is a little cruel.\n\nI don’t think you don’t need an arrow. I also don’t think you need all of the extra decorations.",
+      "revId": "54294a57a88d835410ceb67cc29b67866d9ff41c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5071b083_f165491a",
+        "filename": "src/processor/stackwalk_common.cc",
+        "patchSetId": 2
+      },
+      "lineNbr": 463,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2025-10-21T13:18:25Z",
+      "side": 1,
+      "message": "The commit message’s example should highlight this too.\n\nPlease give a real-world example of the code that you’re proposing. It’ll help the review process, and help others understand what this is capable of!",
+      "revId": "54294a57a88d835410ceb67cc29b67866d9ff41c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2296e657_e89e88a8",
+        "filename": "src/processor/stackwalk_common.cc",
+        "patchSetId": 2
+      },
+      "lineNbr": 470,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2025-10-21T13:18:25Z",
+      "side": 1,
+      "message": "The thought here is “probably not a pointer”?",
+      "revId": "54294a57a88d835410ceb67cc29b67866d9ff41c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5784fea9_7005bfe0",
+        "filename": "src/processor/stackwalk_common.cc",
+        "patchSetId": 2
+      },
+      "lineNbr": 502,
+      "author": {
+        "id": 1174099
+      },
+      "writtenOn": "2025-10-21T13:18:25Z",
+      "side": 1,
+      "message": "You must choose one behavior or another?",
+      "revId": "54294a57a88d835410ceb67cc29b67866d9ff41c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
