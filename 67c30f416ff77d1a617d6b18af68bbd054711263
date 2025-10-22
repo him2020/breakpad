@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "47d5cbec_53fe2f83",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 8
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1131844
+      },
+      "writtenOn": "2025-10-22T01:57:54Z",
+      "side": 1,
+      "message": "Mark, I sent you a separate CL for the `-t \u003cindex\u003e` flag. This CL still shows you the code for both flags, but once the other CL is merged, I\u0027ll rebase and this will show you only the changes for `-d`. Feel free to postpone the review until this is rebased.",
+      "revId": "67c30f416ff77d1a617d6b18af68bbd054711263",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
