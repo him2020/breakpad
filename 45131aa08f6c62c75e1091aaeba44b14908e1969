@@ -18,6 +18,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "882f8723_72ace877",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1131844
+      },
+      "writtenOn": "2025-10-24T18:14:46Z",
+      "side": 1,
+      "message": "Thanks I didn\u0027t know that. Fixed.",
+      "parentUuid": "3995211e_d4424ee5",
+      "revId": "45131aa08f6c62c75e1091aaeba44b14908e1969",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a125d14a_89eceb1e",
@@ -31,6 +49,24 @@
       "writtenOn": "2025-10-24T16:15:12Z",
       "side": 1,
       "message": "You also need to remove this blank line, because it makes the Bug: line not be part of the footer, which is treated specially.\n\nThe tooling may have inserted this blank line for you automatically because the Bug: line was not recognized as a Bug: line due to it not being formatted correctly.",
+      "revId": "45131aa08f6c62c75e1091aaeba44b14908e1969",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e15000d9_bc07d6e4",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1131844
+      },
+      "writtenOn": "2025-10-24T18:14:46Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a125d14a_89eceb1e",
       "revId": "45131aa08f6c62c75e1091aaeba44b14908e1969",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
