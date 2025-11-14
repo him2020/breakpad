@@ -33,7 +33,9 @@
    Provide custom version here. */
 #include_next <link.h>
 
+#ifdef __ANDROID__
 #include <android/api-level.h>
+#endif
 
 // TODO(rmcilroy): Remove this file once the NDK API level is updated to at
 // least 21 for all architectures. https://crbug.com/358831
@@ -42,7 +44,7 @@
 // above. Unified headers define these structures regardless of the chosen API
 // level. __ANDROID_API_N__ is a proxy for determining whether unified headers
 // are in use. It’s only defined by unified headers.
-#if __ANDROID_API__ < 21 && !defined(__ANDROID_API_N__)
+#if defined(__ANDROID__) && __ANDROID_API__ < 21 && !defined(__ANDROID_API_N__)
 
 #ifdef __cplusplus
 extern "C" {
@@ -71,6 +73,6 @@ struct link_map {
 }  // extern "C"
 #endif  // __cplusplus
 
-#endif  // __ANDROID_API__ < 21 && !defined(__ANDROID_API_N__)
+#endif  // defined(__Android__) && __ANDROID_API__ < 21 && !defined(__ANDROID_API_N__)
 
 #endif /* GOOGLE_BREAKPAD_ANDROID_INCLUDE_LINK_H */

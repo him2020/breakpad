@@ -43,13 +43,15 @@
 
 #include_next <sys/user.h>
 
+#ifdef __ANDROID__
 #include <android/api-level.h>
+#endif
 
 #ifdef __cplusplus
 extern "C" {
 #endif  // __cplusplus
 
-#if defined(__i386__)
+#if defined(__i386__) && defined(__ANDROID__)
 #if __ANDROID_API__ < 21 && !defined(__ANDROID_API_N__)
 
 // user_fpxregs_struct was called user_fxsr_struct in traditional headers before
@@ -59,7 +61,7 @@ extern "C" {
 typedef struct user_fxsr_struct user_fpxregs_struct;
 
 #endif  // __ANDROID_API__ < 21 && !defined(__ANDROID_API_N__)
-#endif  // defined(__i386__)
+#endif  // defined(__i386__) && defined(__ANDROID__)
 
 #ifdef __cplusplus
 }  // extern "C"
