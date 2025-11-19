@@ -1,5 +1,57 @@
 {
-  "comments": [],
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d517db11_67bb5139",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1002871
+      },
+      "writtenOn": "2025-11-19T13:58:07Z",
+      "side": 1,
+      "message": "I am not convicned by this CL. It feels to me you are doing something wrong, and trying to fix it a the wrong layer.\nThose headers are only supposed to be added to the include path in Android builds (which assume __Android__). How do you end up with these year?\n\nThis to me suggests you are doing something odd at the build system level in your project.",
+      "revId": "14db0d1912feef8a32cc5b8fcb914d5c5083b696",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "740c60e4_ef63e531",
+        "filename": "default.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1002871
+      },
+      "writtenOn": "2025-11-19T13:58:07Z",
+      "side": 1,
+      "message": "Why this change? doesn\u0027t seem obvious from the commit message",
+      "revId": "14db0d1912feef8a32cc5b8fcb914d5c5083b696",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "97c6380c_48345914",
+        "filename": "src/common/android/include/sys/user.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1002871
+      },
+      "writtenOn": "2025-11-19T13:58:07Z",
+      "side": 1,
+      "message": "I am not convinced this is the right thing to do.\nThis file name is already in common/android/. Which means on NON-Android you should NOT include this header in the first place.\n\nIf I look at the BUILD file, I can see this header is only supposed to be included in Android targets.\n\nbreakpad_android -\u003e breakpad_android21_hdrs -\u003e src/common/android/include/link.h\n\nThe problem is that if you add defined(__ANDROID__) here then I\u0027d question why you are not adding it in any other file in android/",
+      "revId": "14db0d1912feef8a32cc5b8fcb914d5c5083b696",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ],
   "submitRequirementResults": [
     {
       "submitRequirement": {
