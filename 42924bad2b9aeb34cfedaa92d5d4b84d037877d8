@@ -16,6 +16,23 @@
       "message": "PTAL, thanks!",
       "revId": "42924bad2b9aeb34cfedaa92d5d4b84d037877d8",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4f30862f_2c8f56d9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1324403
+      },
+      "writtenOn": "2025-11-26T18:43:31Z",
+      "side": 1,
+      "message": "LGTM, but I don\u0027t seem to have the ability to +1 in breakpad (anymore?)",
+      "revId": "42924bad2b9aeb34cfedaa92d5d4b84d037877d8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
