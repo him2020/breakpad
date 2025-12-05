@@ -54,6 +54,7 @@
 
 #include <map>
 #include <string>
+#include <sstream>
 #include <vector>
 
 #include "common/windows/http_upload.h"
@@ -159,13 +160,61 @@ static bool DumpSymbolsToTempFile(const wchar_t* file,
 
   *temp_file_path = temp_filename;
 
-  return writer.GetModuleInfo(pdb_info);
+return GetModuleInfoFromSymFile(temp_filename, pdb_info);
+}
+
+static bool GetModuleInfoFromSymFile(const wchar_t* sym_path,
+                                     PDBModuleInfo* pdb_info) {
+  FILE* f = nullptr;
+#if _MSC_VER >= 1400  // MSVC 2005/8
+  if (_wfopen_s(&f, sym_path, L"r") != 0) {
+    return false;
+  }
+#else
+  if (!(f = _wfopen(sym_path, L"r"))) {
+    return false;
+  }
+#endif
+
+  char line_buf[2048];
+  if (!fgets(line_buf, sizeof(line_buf), f)) {
+    fclose(f);
+    return false;
+  }
+  fclose(f);
+
+  std::string module_str, os_str, cpu_str, id_str, name_str;
+  std::stringstream ss(line_buf);
+  ss >> module_str >> os_str >> cpu_str >> id_str;
+  if (module_str != "MODULE") {
+    return false;
+  }
+
+  // The rest of the line is the filename.
+  // Skip whitespace between id and filename.
+  ss >> std::ws;
+  std::getline(ss, name_str);
+
+  // trim trailing newline/carriage return
+  size_t last = name_str.find_last_not_of("\r\n");
+  if (last == std::string::npos) {
+    name_str.clear();
+  } else {
+    name_str.erase(last + 1);
+  }
+
+  pdb_info->cpu = google_breakpad::WindowsStringUtils::UTF8ToWide(cpu_str);
+  pdb_info->debug_identifier =
+      google_breakpad::WindowsStringUtils::UTF8ToWide(id_str);
+  pdb_info->debug_file =
+      google_breakpad::WindowsStringUtils::UTF8ToWide(name_str);
+  return true;
 }
 
 __declspec(noreturn) void printUsageAndExit() {
   wprintf(L"Usage:\n\n"
           L"    symupload [--i] [--timeout NN] [--product product_name] ^\n"
-          L"              <file.exe|file.dll> <symbol upload URL> ^\n"
+          L"              <file.exe|file.dll|file.sym> <symbol upload URL> ^\n"
           L"              [...<symbol upload URLs>]\n\n");
   wprintf(L"  - i: Extract inline information from pdb.\n");
   wprintf(L"  - Timeout is in milliseconds, or can be 0 to be unlimited.\n");
@@ -177,7 +226,7 @@ __declspec(noreturn) void printUsageAndExit() {
           L"        chrome.dll http://no.free.symbol.server.for.you\n");
   wprintf(L"\n");
   wprintf(L"sym-upload-v2 usage:\n"
-          L"    symupload -p [-f] <file.exe|file.dll> <API-URL> <API-key>\n");
+          L"    symupload -p [-f] <file.exe|file.dll|file.sym> <API-URL> <API-key>\n");
   wprintf(L"\n");
   wprintf(L"sym_upload_v2 Options:\n");
   wprintf(L"    <API-URL> is the sym_upload_v2 API URL.\n");
@@ -234,9 +283,23 @@ int wmain(int argc, wchar_t* argv[]) {
 
   wstring symbol_file;
   PDBModuleInfo pdb_info;
-  if (!DumpSymbolsToTempFile(module, &symbol_file, &pdb_info, handle_inline)) {
-    fwprintf(stderr, L"Could not get symbol data from %s\n", module);
-    return 1;
+  bool symbol_file_is_temporary = false;
+  const wchar_t* dot = wcsrchr(module, L'.');
+  bool is_sym_file = dot && _wcsicmp(dot, L".sym") == 0;
+
+  if (is_sym_file) {
+    if (!GetModuleInfoFromSymFile(module, &pdb_info)) {
+      fwprintf(stderr, L"Could not get module info from %s\n", module);
+      return 1;
+    }
+    symbol_file = module;
+  } else {
+    if (!DumpSymbolsToTempFile(module, &symbol_file, &pdb_info,
+                               handle_inline)) {
+      fwprintf(stderr, L"Could not get symbol data from %s\n", module);
+      return 1;
+    }
+    symbol_file_is_temporary = true;
   }
 
   wstring code_file = WindowsStringUtils::GetBaseName(wstring(module));
@@ -303,7 +366,9 @@ int wmain(int argc, wchar_t* argv[]) {
     }
   }
 
-  _wunlink(symbol_file.c_str());
+  if (symbol_file_is_temporary) {
+    _wunlink(symbol_file.c_str());
+  }
 
   fwprintf(success ? stdout : stderr,
            L"%S breakpad symbols for windows-%s/%s/%s (%s %s)\n",
