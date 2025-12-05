@@ -22,6 +22,30 @@
       },
       "revId": "71a696bd2aa5aeead24a76ebb1bd70f0e8636c4a",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "23872733_8f5d33c6",
+        "filename": "src/tools/windows/symupload/symupload.cc",
+        "patchSetId": 1
+      },
+      "lineNbr": 57,
+      "author": {
+        "id": 1533345
+      },
+      "writtenOn": "2025-12-05T17:26:37Z",
+      "side": 1,
+      "message": "Good catch. Done.",
+      "parentUuid": "64d34260_c34e022c",
+      "range": {
+        "startLine": 57,
+        "startChar": 11,
+        "endLine": 57,
+        "endChar": 12
+      },
+      "revId": "71a696bd2aa5aeead24a76ebb1bd70f0e8636c4a",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
