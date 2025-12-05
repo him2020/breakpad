@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "604da756_abd0376c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1324403
+      },
+      "writtenOn": "2025-12-05T19:31:36Z",
+      "side": 1,
+      "message": "LGTM but I still don\u0027t seem to have review permission. Adding Mike Frysinger to ask about that. @Mike is there something I need to do after the change that was made to the code review rules?",
+      "revId": "f848fc8999d2f3a82f35c51e99e3b94ffaf1d3ad",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
