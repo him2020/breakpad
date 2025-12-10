@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "175b6498_3e10cccb",
+        "filename": "src/tools/windows/symupload/symupload.cc",
+        "patchSetId": 4
+      },
+      "lineNbr": 178,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2025-12-10T19:42:30Z",
+      "side": 1,
+      "message": "do you need a 2nd stream at this point ?  can\u0027t you run the `ss` operations below directly on `f` ?",
+      "revId": "2928d3fe7cf867d2a48c49a28f72a5b162e879e9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
