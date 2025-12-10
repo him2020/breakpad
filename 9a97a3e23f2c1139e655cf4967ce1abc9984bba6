@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b624b3ec_e84fd8fa",
+        "filename": "src/tools/windows/symupload/symupload.cc",
+        "patchSetId": 5
+      },
+      "lineNbr": 183,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2025-12-10T19:45:43Z",
+      "side": 1,
+      "message": "nit\n```suggestion\n  // Trim trailing newline/carriage return.\n```",
+      "revId": "9a97a3e23f2c1139e655cf4967ce1abc9984bba6",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
