@@ -70,6 +70,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "57232d60_dd88736d",
+        "filename": "src/tools/windows/symupload/symupload.cc",
+        "patchSetId": 2
+      },
+      "lineNbr": 163,
+      "author": {
+        "id": 1533345
+      },
+      "writtenOn": "2025-12-10T18:02:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "99d920fb_103f0994",
+      "revId": "f848fc8999d2f3a82f35c51e99e3b94ffaf1d3ad",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "32dc12fb_826822fa",
@@ -87,6 +105,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "8a6f2ac8_51b31688",
+        "filename": "src/tools/windows/symupload/symupload.cc",
+        "patchSetId": 2
+      },
+      "lineNbr": 166,
+      "author": {
+        "id": 1533345
+      },
+      "writtenOn": "2025-12-10T18:02:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "32dc12fb_826822fa",
+      "revId": "f848fc8999d2f3a82f35c51e99e3b94ffaf1d3ad",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "21b5c7ee_97b16fbc",
@@ -100,6 +136,24 @@
       "writtenOn": "2025-12-10T15:41:22Z",
       "side": 1,
       "message": "while i get that file extensions are relied upon a lot more in Windows, i\u0027m not generally a fan of them as a hard restriction.  can you open the file \u0026 sniff the first few bytes ?  shouldn\u0027t sym files always start with `MODULE` ?",
+      "revId": "f848fc8999d2f3a82f35c51e99e3b94ffaf1d3ad",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c37d67d5_3a91bf46",
+        "filename": "src/tools/windows/symupload/symupload.cc",
+        "patchSetId": 2
+      },
+      "lineNbr": 288,
+      "author": {
+        "id": 1533345
+      },
+      "writtenOn": "2025-12-10T18:02:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "21b5c7ee_97b16fbc",
       "revId": "f848fc8999d2f3a82f35c51e99e3b94ffaf1d3ad",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
