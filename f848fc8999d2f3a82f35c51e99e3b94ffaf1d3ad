@@ -51,6 +51,57 @@
       "message": "@vapier@chromium.org Is there anyone else I should add other than you since Nelson LGTM\u0027d but without the Code-Review permission? Thank you",
       "revId": "f848fc8999d2f3a82f35c51e99e3b94ffaf1d3ad",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "99d920fb_103f0994",
+        "filename": "src/tools/windows/symupload/symupload.cc",
+        "patchSetId": 2
+      },
+      "lineNbr": 163,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2025-12-10T15:41:22Z",
+      "side": 1,
+      "message": "incorrect style.  you can use `clang-format` to double check your changes.",
+      "revId": "f848fc8999d2f3a82f35c51e99e3b94ffaf1d3ad",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "32dc12fb_826822fa",
+        "filename": "src/tools/windows/symupload/symupload.cc",
+        "patchSetId": 2
+      },
+      "lineNbr": 166,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2025-12-10T15:41:22Z",
+      "side": 1,
+      "message": "rather than use C APIs, can\u0027t you use wifstream to get a stream to read the file ?  seems like it\u0027d simplify the logic.",
+      "revId": "f848fc8999d2f3a82f35c51e99e3b94ffaf1d3ad",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "21b5c7ee_97b16fbc",
+        "filename": "src/tools/windows/symupload/symupload.cc",
+        "patchSetId": 2
+      },
+      "lineNbr": 288,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2025-12-10T15:41:22Z",
+      "side": 1,
+      "message": "while i get that file extensions are relied upon a lot more in Windows, i\u0027m not generally a fan of them as a hard restriction.  can you open the file \u0026 sniff the first few bytes ?  shouldn\u0027t sym files always start with `MODULE` ?",
+      "revId": "f848fc8999d2f3a82f35c51e99e3b94ffaf1d3ad",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
