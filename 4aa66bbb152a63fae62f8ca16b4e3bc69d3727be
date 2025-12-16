@@ -52,6 +52,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "27d04266_c72bde7e",
+        "filename": "src/common/windows/pdb_source_line_writer.cc",
+        "patchSetId": 2
+      },
+      "lineNbr": 218,
+      "author": {
+        "id": 1303352
+      },
+      "writtenOn": "2025-12-16T23:07:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a40a8c76_6d623281",
+      "revId": "4aa66bbb152a63fae62f8ca16b4e3bc69d3727be",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d6e1eab3_354f1442",
@@ -75,6 +93,30 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "71913513_2379d0ae",
+        "filename": "src/common/windows/pdb_source_line_writer.cc",
+        "patchSetId": 2
+      },
+      "lineNbr": 219,
+      "author": {
+        "id": 1303352
+      },
+      "writtenOn": "2025-12-16T23:07:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d6e1eab3_354f1442",
+      "range": {
+        "startLine": 219,
+        "startChar": 6,
+        "endLine": 219,
+        "endChar": 34
+      },
+      "revId": "4aa66bbb152a63fae62f8ca16b4e3bc69d3727be",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "0695ad83_bc6f47cd",
@@ -88,6 +130,30 @@
       "writtenOn": "2025-12-16T20:20:04Z",
       "side": 1,
       "message": "`wcslen` is better because you don’t have to remember to subtract.\n\nSometimes people use something like `std::size` because they’re taking the size of something that’s known at compile time, and they don’t want to waste code space or run time computing a length that can be known ahead of time. But in reality, compilers optimize the `wcslen` (or `strlen`) of the static constant string away to be the known size too.",
+      "range": {
+        "startLine": 220,
+        "startChar": 38,
+        "endLine": 220,
+        "endChar": 66
+      },
+      "revId": "4aa66bbb152a63fae62f8ca16b4e3bc69d3727be",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c8bcdfc3_aedb4471",
+        "filename": "src/common/windows/pdb_source_line_writer.cc",
+        "patchSetId": 2
+      },
+      "lineNbr": 220,
+      "author": {
+        "id": 1303352
+      },
+      "writtenOn": "2025-12-16T23:07:50Z",
+      "side": 1,
+      "message": "Done, thanks for the explanation!",
+      "parentUuid": "0695ad83_bc6f47cd",
       "range": {
         "startLine": 220,
         "startChar": 38,
