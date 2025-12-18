@@ -16,6 +16,24 @@
       "message": "Thank you!",
       "revId": "e3c7b09cb2f5bb3f4c91dbce47974c67f08e9dfa",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a2d27675_a1660a37",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 18
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2025-12-18T18:08:20Z",
+      "side": 1,
+      "message": "thx for seeing it through",
+      "parentUuid": "a1cf7f33_992feeb7",
+      "revId": "e3c7b09cb2f5bb3f4c91dbce47974c67f08e9dfa",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
