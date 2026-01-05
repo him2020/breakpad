@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e66a975c_73955997",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1001934
+      },
+      "writtenOn": "2026-01-05T20:39:37Z",
+      "side": 1,
+      "message": "Please fix or revert. I turned the auto-roller back on and https://crrev.com/c/7392920 failed to build on Windows.",
+      "revId": "d9e7473f6a2f572b6d78735199fee6f4f565554d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5c09d5de_c13dcd67",
+        "filename": "src/tools/windows/symupload/symupload.cc",
+        "patchSetId": 7
+      },
+      "lineNbr": 162,
+      "author": {
+        "id": 1001934
+      },
+      "writtenOn": "2026-01-05T20:39:37Z",
+      "side": 1,
+      "message": "This doesn\u0027t build, as GetModuleInfoFromSymFile() hasn\u0027t been declared yet.",
+      "revId": "d9e7473f6a2f572b6d78735199fee6f4f565554d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7c51f829_12c198aa",
+        "filename": "src/tools/windows/symupload/symupload.cc",
+        "patchSetId": 7
+      },
+      "lineNbr": 191,
+      "author": {
+        "id": 1001934
+      },
+      "writtenOn": "2026-01-05T20:39:37Z",
+      "side": 1,
+      "message": "UTF8ToWide() doesn\u0027t exist?",
+      "revId": "d9e7473f6a2f572b6d78735199fee6f4f565554d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
