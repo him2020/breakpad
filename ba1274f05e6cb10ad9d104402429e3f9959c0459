@@ -106,6 +106,24 @@
       "parentUuid": "c0d28dc2_8e7b65c6",
       "revId": "ba1274f05e6cb10ad9d104402429e3f9959c0459",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "48441a31_60ce96f5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2026-01-06T15:23:22Z",
+      "side": 1,
+      "message": "Mark: do you still have qualms here ?  i\u0027m not seeing why we wouldn\u0027t allow community contributions for other architectures considering we already have, and this isn\u0027t a Chromium-specific project.",
+      "parentUuid": "cc59bf5c_51108042",
+      "revId": "ba1274f05e6cb10ad9d104402429e3f9959c0459",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
