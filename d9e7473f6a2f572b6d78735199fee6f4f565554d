@@ -18,6 +18,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "67e899f2_007867db",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2026-01-06T15:10:35Z",
+      "side": 1,
+      "message": "i kicked off a manual roll to at least get us to the commit before this one",
+      "parentUuid": "e66a975c_73955997",
+      "revId": "d9e7473f6a2f572b6d78735199fee6f4f565554d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "5c09d5de_c13dcd67",
