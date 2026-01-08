@@ -33,6 +33,24 @@
       "message": "needs a rebase",
       "revId": "73bec0cbe7c6fbb99d9b00a49037b55d7932e79a",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6cc30b39_3d0abfd4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1131844
+      },
+      "writtenOn": "2026-01-08T01:19:32Z",
+      "side": 1,
+      "message": "Interesting, it tells me that \"Change is up to date with the target branch already (main)\", however I still see the \"Rebase\" button in the UI. Weird.",
+      "parentUuid": "8c43530d_4c7a2370",
+      "revId": "73bec0cbe7c6fbb99d9b00a49037b55d7932e79a",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
