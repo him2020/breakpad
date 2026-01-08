@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8078f767_bb3187ea",
+        "filename": "src/processor/minidump_stackwalk.cc",
+        "patchSetId": 3
+      },
+      "lineNbr": 174,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2026-01-08T02:02:02Z",
+      "side": 1,
+      "message": "nit: drop blank line",
+      "revId": "a8da10cea4ab8788fb225cc150a2525228a0ef3b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
