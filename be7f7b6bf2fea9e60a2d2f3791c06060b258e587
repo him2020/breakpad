@@ -1,0 +1,123 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "17d54e4a_baf42279",
+        "filename": "src/processor/minidump_stackwalk.cc",
+        "patchSetId": 9
+      },
+      "lineNbr": 144,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2026-01-09T04:54:40Z",
+      "side": 1,
+      "message": "```suggestion\n          \"  -d         Dump pointers on stack\\n\"\n```",
+      "revId": "be7f7b6bf2fea9e60a2d2f3791c06060b258e587",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1a5acb9e_6f14f8d3",
+        "filename": "src/processor/minidump_stackwalk.cc",
+        "patchSetId": 9
+      },
+      "lineNbr": 159,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2026-01-09T04:54:40Z",
+      "side": 1,
+      "message": "keep sorted ?",
+      "revId": "be7f7b6bf2fea9e60a2d2f3791c06060b258e587",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8c22827a_2e451120",
+        "filename": "src/processor/minidump_stackwalk.cc",
+        "patchSetId": 9
+      },
+      "lineNbr": 170,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2026-01-09T04:54:40Z",
+      "side": 1,
+      "message": "unrelated to this CL ?",
+      "revId": "be7f7b6bf2fea9e60a2d2f3791c06060b258e587",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d75df842_6f365868",
+        "filename": "src/processor/minidump_stackwalk.cc",
+        "patchSetId": 9
+      },
+      "lineNbr": 184,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2026-01-09T04:54:40Z",
+      "side": 1,
+      "message": "unrelated ?",
+      "revId": "be7f7b6bf2fea9e60a2d2f3791c06060b258e587",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e143d484_3bcc732a",
+        "filename": "src/processor/minidump_stackwalk.cc",
+        "patchSetId": 9
+      },
+      "lineNbr": 191,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2026-01-09T04:54:40Z",
+      "side": 1,
+      "message": "keep sorted ?",
+      "revId": "be7f7b6bf2fea9e60a2d2f3791c06060b258e587",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ceaa9da0_833089ca",
+        "filename": "src/processor/minidump_stackwalk.cc",
+        "patchSetId": 9
+      },
+      "lineNbr": 220,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2026-01-09T04:54:40Z",
+      "side": 1,
+      "message": "trim trailing blank lines",
+      "revId": "be7f7b6bf2fea9e60a2d2f3791c06060b258e587",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "77edd364_5db747ed",
+        "filename": "src/processor/stackwalk_common.cc",
+        "patchSetId": 9
+      },
+      "lineNbr": 1313,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2026-01-09T04:54:40Z",
+      "side": 1,
+      "message": "unrelated ?",
+      "revId": "be7f7b6bf2fea9e60a2d2f3791c06060b258e587",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
