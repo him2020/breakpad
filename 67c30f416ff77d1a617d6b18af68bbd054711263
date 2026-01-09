@@ -33,6 +33,24 @@
       "message": "needs a rebase",
       "revId": "67c30f416ff77d1a617d6b18af68bbd054711263",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4871659b_3413941d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 8
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1131844
+      },
+      "writtenOn": "2026-01-09T02:18:32Z",
+      "side": 1,
+      "message": "Rebased, but the UI is still complaining that a rebase in needed. Can be ignored I think.",
+      "parentUuid": "8fcd1f82_acc8c05d",
+      "revId": "67c30f416ff77d1a617d6b18af68bbd054711263",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
