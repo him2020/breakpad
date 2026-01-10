@@ -35,6 +35,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "64e59100_dd10a5f5",
+        "filename": "src/processor/stackwalk_common.cc",
+        "patchSetId": 11
+      },
+      "lineNbr": 398,
+      "author": {
+        "id": 1131844
+      },
+      "writtenOn": "2026-01-10T04:47:46Z",
+      "side": 1,
+      "message": "Good catch, fixed in another CL: https://chromium-review.googlesource.com/c/breakpad/breakpad/+/7427188",
+      "parentUuid": "315293ee_f97dd025",
+      "revId": "a37883d6a13d66eddf5325a724ca8b5a6717cf20",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "5256d9f4_38981998",
@@ -48,6 +66,24 @@
       "writtenOn": "2026-01-10T02:37:26Z",
       "side": 1,
       "message": "\u003e Calling \"GetMemoryAtAddress\" without checking return value (as is done elsewhere 16 out of 18 times).",
+      "revId": "a37883d6a13d66eddf5325a724ca8b5a6717cf20",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cbda73e6_e431f639",
+        "filename": "src/processor/stackwalk_common.cc",
+        "patchSetId": 11
+      },
+      "lineNbr": 402,
+      "author": {
+        "id": 1131844
+      },
+      "writtenOn": "2026-01-10T04:47:46Z",
+      "side": 1,
+      "message": "Same. Fixed with this one: https://chromium-review.googlesource.com/c/breakpad/breakpad/+/7427188",
+      "parentUuid": "5256d9f4_38981998",
       "revId": "a37883d6a13d66eddf5325a724ca8b5a6717cf20",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
