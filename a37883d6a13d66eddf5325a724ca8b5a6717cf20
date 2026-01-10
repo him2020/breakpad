@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a2fb3a88_b5e65d68",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 11
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2026-01-10T02:37:26Z",
+      "side": 1,
+      "message": "coverity higlighted missing return checks",
+      "revId": "a37883d6a13d66eddf5325a724ca8b5a6717cf20",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "315293ee_f97dd025",
+        "filename": "src/processor/stackwalk_common.cc",
+        "patchSetId": 11
+      },
+      "lineNbr": 398,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2026-01-10T02:37:26Z",
+      "side": 1,
+      "message": "\u003e Calling \"GetMemoryAtAddress\" without checking return value (as is done elsewhere 13 out of 15 times).",
+      "revId": "a37883d6a13d66eddf5325a724ca8b5a6717cf20",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5256d9f4_38981998",
+        "filename": "src/processor/stackwalk_common.cc",
+        "patchSetId": 11
+      },
+      "lineNbr": 402,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2026-01-10T02:37:26Z",
+      "side": 1,
+      "message": "\u003e Calling \"GetMemoryAtAddress\" without checking return value (as is done elsewhere 16 out of 18 times).",
+      "revId": "a37883d6a13d66eddf5325a724ca8b5a6717cf20",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
