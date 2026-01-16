@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "371bd358_92b4f137",
+        "filename": "src/processor/stackwalker.cc",
+        "patchSetId": 2
+      },
+      "lineNbr": 168,
+      "author": {
+        "id": 1131844
+      },
+      "writtenOn": "2026-01-16T20:17:43Z",
+      "side": 1,
+      "message": "I noticed that the indent is wrong. I updated it.",
+      "range": {
+        "startLine": 168,
+        "startChar": 8,
+        "endLine": 168,
+        "endChar": 54
+      },
+      "revId": "b30b9634e89d2f5bfa4fc5333f2af6c276fd6cd8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
