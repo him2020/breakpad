@@ -16,6 +16,40 @@
       "message": "We found this bug while building a full build of Linux Asan. I tested out my build with this fix and the issue is resolved. Can you please take a look?",
       "revId": "1616d4d053d7426c854fe2d49b7046ffe9b4d381",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "71040210_76fa3570",
+        "filename": "src/common/dwarf/dwarf2reader_die_unittest.cc",
+        "patchSetId": 1
+      },
+      "lineNbr": 992,
+      "author": {
+        "id": 1001934
+      },
+      "writtenOn": "2026-02-23T17:39:41Z",
+      "side": 1,
+      "message": "nit: Be consistent with existing code and merge this into the previous line. More below.",
+      "revId": "1616d4d053d7426c854fe2d49b7046ffe9b4d381",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a6cabc54_0848447a",
+        "filename": "src/common/dwarf/dwarf2reader_die_unittest.cc",
+        "patchSetId": 1
+      },
+      "lineNbr": 1090,
+      "author": {
+        "id": 1001934
+      },
+      "writtenOn": "2026-02-23T17:39:41Z",
+      "side": 1,
+      "message": "constexpr size_t kPaddingSize \u003d 100;",
+      "revId": "1616d4d053d7426c854fe2d49b7046ffe9b4d381",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
