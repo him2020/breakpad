@@ -35,6 +35,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "66ba60fb_64921c84",
+        "filename": "src/common/dwarf/dwarf2reader_die_unittest.cc",
+        "patchSetId": 1
+      },
+      "lineNbr": 992,
+      "author": {
+        "id": 1344611
+      },
+      "writtenOn": "2026-02-24T03:15:30Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "71040210_76fa3570",
+      "revId": "1616d4d053d7426c854fe2d49b7046ffe9b4d381",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a6cabc54_0848447a",
@@ -48,6 +66,24 @@
       "writtenOn": "2026-02-23T17:39:41Z",
       "side": 1,
       "message": "constexpr size_t kPaddingSize \u003d 100;",
+      "revId": "1616d4d053d7426c854fe2d49b7046ffe9b4d381",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0fcaed8d_35cea0bc",
+        "filename": "src/common/dwarf/dwarf2reader_die_unittest.cc",
+        "patchSetId": 1
+      },
+      "lineNbr": 1090,
+      "author": {
+        "id": 1344611
+      },
+      "writtenOn": "2026-02-24T03:15:30Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a6cabc54_0848447a",
       "revId": "1616d4d053d7426c854fe2d49b7046ffe9b4d381",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
