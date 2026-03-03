@@ -33,6 +33,24 @@
       "message": "@ivanpe@chromium.org @ivanpe@google.com\n\nHi,Thanks for the approval.\n\nIt looks like the vote was applied from your *@google.com\n account, but the assigned reviewer on this CL is *@chromium.org\n. Could you please re-apply the review using *@chromium.org\n so it is properly recorded?\n\nThanks.",
       "revId": "6fa3e3ba71bd7ca89e15f03b4e61b9bf59b54742",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4eef125e_4d74680f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1131844
+      },
+      "writtenOn": "2026-03-03T02:57:10Z",
+      "side": 1,
+      "message": "I predominantly use my google.com account. I removed the chromium.org account and reassigned to my google.com account.",
+      "parentUuid": "c2437cb0_39a21ec4",
+      "revId": "6fa3e3ba71bd7ca89e15f03b4e61b9bf59b54742",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
